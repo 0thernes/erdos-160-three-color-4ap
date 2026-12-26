@@ -1,0 +1,104 @@
+{
+  "independent_evaluations": 43294,
+  "independent_symbolic": [
+    {
+      "d": 2,
+      "n": 3,
+      "p": 3,
+      "s": 2,
+      "total": 27,
+      "zeros": 9
+    },
+    {
+      "d": 2,
+      "n": 3,
+      "p": 3,
+      "s": 2,
+      "total": 27,
+      "zeros": 3
+    },
+    {
+      "d": 2,
+      "n": 3,
+      "p": 3,
+      "s": 2,
+      "total": 27,
+      "zeros": 3
+    },
+    {
+      "d": 2,
+      "n": 3,
+      "p": 5,
+      "s": 2,
+      "total": 125,
+      "zeros": 5
+    },
+    {
+      "d": 2,
+      "n": 3,
+      "p": 5,
+      "s": 2,
+      "total": 125,
+      "zeros": 5
+    },
+    {
+      "d": 2,
+      "n": 3,
+      "p": 5,
+      "s": 2,
+      "total": 125,
+      "zeros": 5
+    },
+    {
+      "d": 1,
+      "n": 2,
+      "p": 7,
+      "s": 1,
+      "total": 49,
+      "zeros": 7
+    },
+    {
+      "d": 1,
+      "n": 2,
+      "p": 7,
+      "s": 1,
+      "total": 49,
+      "zeros": 7
+    },
+    {
+      "d": 3,
+      "n": 5,
+      "p": 5,
+      "s": 1,
+      "total": 3125,
+      "zeros": 145
+    },
+    {
+      "d": 3,
+      "n": 5,
+      "p": 5,
+      "s": 1,
+      "total": 3125,
+      "zeros": 145
+    },
+    {
+      "d": 4,
+      "n": 5,
+      "p": 7,
+      "s": 1,
+      "total": 16807,
+      "zeros": 637
+    },
+    {
+      "d": 5,
+      "n": 9,
+      "p": 3,
+      "s": 1,
+      "total": 19683,
+      "zeros": 6489
+    }
+  ],
+  "manifest_sha256": "f3046ef30e72f94a5492ce321e014efda79b7e4773e47f7b2f0ec6a25ac6eae7",
+  "source_exact_cases": 40744,
+  "source_members": 5
+}

@@ -1,0 +1,130 @@
+{
+  "source_packet": "Dot-Erdos160-ProjectionGate-2026-12-26",
+  "source_manifest_sha256": "6a787821d48edf3536d61a02c2d60234c5443eccde351718dec350c86d613a6a",
+  "original_members": {
+    "projection-gate.pdf": "70f6565c9adfcb7234cf3afa5dd723bd4a8a568ac4da1f4ac8676aac155b0140",
+    "projection-gate.tex": "6784140ef3eee200575f9920c52d5bec0b1f7ec98cbac24b6f13b99d62782589",
+    "projection.pdb": "5662485d9e22cb14097fd48f887f3216b1058feee2aa68e11cdbc81d651455dc",
+    "projection.rs": "30e2f2f4a963f910d11d1f5e77b5dd79fe7cb842457b6843120140988c293bd1",
+    "README.md": "7ad1e468f0168d33ab23795caa0e3a8d2f0bd06c80b773ae94d924493f6b6d33",
+    "result.json": "bd36f7ed737f5730814f96ee937eaad7e1618c1d9b468cda34ee2ca999d61646",
+    "search-id.txt": "886b4338502142820053e71cedff25daca7df5b073d7c3779ce9cd2127bf92f7",
+    "search-rep.txt": "5da73b4ca472c5aec517fd9025d248150fbebe2becefc5b715cd333a95cbe307",
+    "search.pdb": "9cffd7643928541402f1c5c9f0cc8383d4494b22643d93b93afb1b095ee81e1e",
+    "search.rs": "154ad9111bbf776b31c9b87cfbd0dcefa28471135490d294fe73957b1bb57b71",
+    "source-color-129-2.txt": "bd392c71bf1eb06367d4153ee961b989629cd20b5a580fed9ee9908978d811c9",
+    "source-receipt.json": "b94053639b490632bf378dd866fdea59a66a5c3235db2b0d2761d9529c94e392",
+    "survivors-id.txt": "40637232aa5098419f4112ed4fb6089fb7a46bd6a4b752b2a4293b912cc898a6",
+    "survivors-rep.txt": "db52c16e9f5c1e307251ec01e1fda82a3926fb205de3642996a32e580ecf2e93",
+    "verify.py": "5cb013bb20c0cfc390ba2f2701f19bf3add86dd4fdb6d7b0f36837e884ff7f11",
+    "witness-id.txt": "d9b6c777ad5c6370a73daef61e3d513c7db8c613f0360ae63579c66e5ce400ef",
+    "witness-rep.txt": "c25566b65422498b63929ebeb7eebb5bdb187749697ebd9469ca617b4805f85a"
+  },
+  "public_mapping": [
+    {
+      "member": "projection-gate.pdf",
+      "original_sha256": "70f6565c9adfcb7234cf3afa5dd723bd4a8a568ac4da1f4ac8676aac155b0140",
+      "public_sha256": "ed2ccb92838d258cb9ffac785dc2426bb623d1c347ab99977c34d6b35b7e7b38",
+      "change": "Recompiled exact author correction from staged TeX, no mathematical change"
+    },
+    {
+      "member": "projection-gate.tex",
+      "original_sha256": "6784140ef3eee200575f9920c52d5bec0b1f7ec98cbac24b6f13b99d62782589",
+      "public_sha256": "f3dac0f05e490501d37ee84eb97c8a09190a6798ab21f5ef028c2831420de438",
+      "change": "Correct registered author from primary Palomar registry; no mathematical change; LF normalization; terminal text whitespace normalized"
+    },
+    {
+      "member": "projection.rs",
+      "original_sha256": "30e2f2f4a963f910d11d1f5e77b5dd79fe7cb842457b6843120140988c293bd1",
+      "public_sha256": "efd3dd67e3fd65596345383b0c0881b0545ac96c699de4bfa68acf5b2301563c",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "README.md",
+      "original_sha256": "7ad1e468f0168d33ab23795caa0e3a8d2f0bd06c80b773ae94d924493f6b6d33",
+      "public_sha256": "0624424d628e48eed66282a81750c9dde4039450060f5e6034c75539a6a407ed",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "result.json",
+      "original_sha256": "bd36f7ed737f5730814f96ee937eaad7e1618c1d9b468cda34ee2ca999d61646",
+      "public_sha256": "26f229fe363b5594bfc773da6c71436a850927cd4df2579acb589a0bdac413d9",
+      "change": "Source vector digest updated solely for documented CRLF→LF normalization; all mathematical values unchanged"
+    },
+    {
+      "member": "search-id.txt",
+      "original_sha256": "886b4338502142820053e71cedff25daca7df5b073d7c3779ce9cd2127bf92f7",
+      "public_sha256": "fd33787e3701f151a2c48a98a07f0fffd9e1738d9df24d326a620aeca3f0c6f2",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "search-rep.txt",
+      "original_sha256": "5da73b4ca472c5aec517fd9025d248150fbebe2becefc5b715cd333a95cbe307",
+      "public_sha256": "e63e69e034df768fc83c011eb258b274de92b947c4222e0baaf81d467e1bae2f",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "search.rs",
+      "original_sha256": "154ad9111bbf776b31c9b87cfbd0dcefa28471135490d294fe73957b1bb57b71",
+      "public_sha256": "c32b8f52a7ea66c04534d65162c266e971ba0e5e798f8f93463bc8ea6d3173ac",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "source-color-129-2.txt",
+      "original_sha256": "bd392c71bf1eb06367d4153ee961b989629cd20b5a580fed9ee9908978d811c9",
+      "public_sha256": "0593a3e7be90e22dd8e460225922d47f9ec1e0f0ef573a211dc8c85bd8ba7fc9",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "source-receipt.json",
+      "original_sha256": "b94053639b490632bf378dd866fdea59a66a5c3235db2b0d2761d9529c94e392",
+      "public_sha256": "618e846f19e477a4077956833b4a4961b614fda2bb4f6b4730bb8f52dd0f3d95",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "survivors-id.txt",
+      "original_sha256": "40637232aa5098419f4112ed4fb6089fb7a46bd6a4b752b2a4293b912cc898a6",
+      "public_sha256": "40637232aa5098419f4112ed4fb6089fb7a46bd6a4b752b2a4293b912cc898a6",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "survivors-rep.txt",
+      "original_sha256": "db52c16e9f5c1e307251ec01e1fda82a3926fb205de3642996a32e580ecf2e93",
+      "public_sha256": "db52c16e9f5c1e307251ec01e1fda82a3926fb205de3642996a32e580ecf2e93",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "verify.py",
+      "original_sha256": "5cb013bb20c0cfc390ba2f2701f19bf3add86dd4fdb6d7b0f36837e884ff7f11",
+      "public_sha256": "ecb1d5af10f7cb8f57247d19fc7904f4e472d27e4a8126f8ed8b564f1f3057be",
+      "change": "Explicit output LF for reproducible generated witness bytes"
+    },
+    {
+      "member": "witness-id.txt",
+      "original_sha256": "d9b6c777ad5c6370a73daef61e3d513c7db8c613f0360ae63579c66e5ce400ef",
+      "public_sha256": "9b1e4944525718f9bc4e470012b674460c96058e5609a90f374078164aeb923e",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "witness-rep.txt",
+      "original_sha256": "c25566b65422498b63929ebeb7eebb5bdb187749697ebd9469ca617b4805f85a",
+      "public_sha256": "530f705a82bdd1191f2f755f0b93b0cc03b3690a3c519c889e1be7d8ffcbc833",
+      "change": "LF/BOM normalization only"
+    }
+  ],
+  "omitted": [
+    {
+      "member": "projection.pdb",
+      "sha256": "5662485d9e22cb14097fd48f887f3216b1058feee2aa68e11cdbc81d651455dc",
+      "reason": "Windows executable/debug artifact or raw external registry; fingerprint retained"
+    },
+    {
+      "member": "search.pdb",
+      "sha256": "9cffd7643928541402f1c5c9f0cc8383d4494b22643d93b93afb1b095ee81e1e",
+      "reason": "Windows executable/debug artifact or raw external registry; fingerprint retained"
+    }
+  ],
+  "terminal_whitespace_normalizations": [
+    "projection-gate.tex"
+  ]
+}

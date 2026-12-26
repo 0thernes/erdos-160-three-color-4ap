@@ -41,3 +41,4 @@ assert hashlib.sha256((root / "LICENSE").read_bytes()).hexdigest() == "cfc7749b9
 print(f"PASS: {len(listed)} exact file hashes, all finite replays, three PDF signatures, 20 initial and 35 final source receipts, parameter frontier diagnostics")
 
 subprocess.run([sys.executable, str(root / "replay-v03.py")], check=True)
+subprocess.run([sys.executable, str(root / "replay-v03-addendum.py")], check=True)

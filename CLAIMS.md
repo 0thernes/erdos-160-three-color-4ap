@@ -35,3 +35,12 @@ The exact function h(N) and the sub-square-root logarithmic coloring target rema
 | Family lens and arbitrary Q random tradeoff | scoped independent analytical proof and separate AI red-team; only high-probability original center-sampling model | research/family-lens/README.md and INDEPENDENT-REVIEW.md |
 
 Exact h asymptotics and sub-sqrtlog construction remain open. No new release or archival identifier was issued for this development.
+
+## Additional v0.3 development claims
+
+- Reflection-syndrome: exact two-pair ordinary integer AP obstruction for stipulated permutation-invariant, additive-group quadratic and separable lookup repair architectures; no true h(N) lower.
+- Higher polynomial: paired-coordinate Chevalley-Warning degree budget b_d=1 for k=1, 2k−2 otherwise, improved to k over F3; realized affine score dimension, not unrestricted palette lower.
+- Quotient degree and selected triangle-shadow degeneracy: normalized restricted source full-box obstructions and conditional zero-scale gates; dense graphs can still have small chromatic number.
+- Projection: exact forbidden line/plane characterization and conditional-expectation existence guarantee, finite witnesses 4096/8191 labels, no optimum.
+- Atom surgery: exact merge and mobility rules, conditional uniform incidence transfer, independently verified actual finite h(16641)≤140, h(66049)≤272. No best-known or asymptotic claim.
+- New exact finite controls and independent reviews are distinct from the prior hosted Lean receipts. None of these analytical claims is a new formal Lean theorem.

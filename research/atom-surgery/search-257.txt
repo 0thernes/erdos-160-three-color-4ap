@@ -1,0 +1,16 @@
+palette=4776 checks=303
+palette=4526 checks=607
+palette=4276 checks=927
+palette=4026 checks=1276
+palette=3776 checks=1627
+palette=3526 checks=2028
+palette=3276 checks=2514
+palette=3026 checks=2971
+palette=2776 checks=3492
+palette=2526 checks=4134
+palette=2276 checks=4970
+palette=2026 checks=6123
+palette=1776 checks=7897
+palette=1526 checks=13024
+palette=1276 checks=46763
+FINAL original=5026 palette=1100 merges=3926 random_checks=430289 terminal_checks=9171385 maxclass=106

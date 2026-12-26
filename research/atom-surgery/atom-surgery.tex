@@ -1,0 +1,86 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\setlength{\emergencystretch}{3em}
+\title{Exact atom-preserving recoloring surgery for Erd\H{o}s 160 palette compression}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We give exact incremental recoloring criteria for a good finite Erd\H{o}s 160 palette. Merging two classes is prevented precisely by a three-label progression containing them. A stronger operation moves a whole original source label atom into another current class, permitting escape from a complete mandatory conflict graph without splitting any source atom. Exact implementations on two prior source-style palettes compress 2,490 and 5,026 colors to 140 and 272, respectively. Independent full and pair-role checks certify the final assignments. We give a conditional uniform atom-mobility criterion for all-scale compression, without asserting that the needed asymptotic hypothesis holds.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 05C15.\quad\textbf{Keywords:} four-term arithmetic progressions, recoloring, palette quotient, finite certificate.
+\section{Definitions and exact merge surgery}
+Let $h(N)$ be the minimum number of colors for a coloring of $[0,N-1]$ in which every proper integer four-term arithmetic progression (4AP) has at least three colors. Such a coloring is called good. A proper 4AP has the form $x,x+d,x+2d,x+3d$ with $d>0$ and all four points in the interval.
+An original good coloring partitions the interval into source atoms (its nonempty color classes). A quotient assigns each atom one current color; it merges atoms but never splits one. The current quotient is required to be good.
+\begin{lemma}[Exact two-class merge]
+Two distinct current colors $a,b$ can be merged if and only if no 4AP with exactly three current colors contains both $a$ and $b$.
+\end{lemma}
+\begin{proof}
+A progression not containing both colors does not lose a color, and containing both loses exactly one. Thus a four-color AP remains good, while a three-color AP containing both becomes bad. This exhausts the original good possibilities.
+\end{proof}
+A current coloring is pairwise merge-irreducible precisely when the graph of pairs of current colors co-occurring in some three-color AP is complete. This is not a claim of optimality over other good colorings or even over arbitrary reassignments of source atoms.
+
+Each candidate merge has a complete local test. For every actual vertex $u$ in class $a$ and $v$ in class $b$, order the two vertices as $y<z$, and enumerate the six choices $0\le i<j\le3$ of their positions in a possible AP. The step equals $(z-y)/(j-i)$ and the start $y-i(z-y)/(j-i)$. Reject noninteger or out-of-range possibilities. Every newly bad AP must contain both merged colors, hence appears in this enumeration. Test all such actual APs after the candidate merge. This gives an exact termination-preserving algorithm. Replacing singleton or small atomic pairs is not required: entire large classes can be merged if this check succeeds.
+
+\section{Moving atoms, rather than whole current colors}
+Fix a good quotient $c$ of the source atoms and a nonempty atom $T$ whose current color is $a$. Consider moving every point of $T$ to another currently present color $b$. For any AP $A$ intersecting $T$, the set of colors on $A\setminus T$ has at least two elements, since all removed vertices had one color and the original AP was good. If it has three elements the move cannot cause failure there. If it has exactly two elements, the move is bad precisely when $b$ is one of those two colors. Write
+\[
+ F_c(T)=\bigcup_{\substack{A\text{ proper 4AP},\ A\cap T\ne\varnothing,\ |c(A\setminus T)|=2}}c(A\setminus T).
+\]
+\begin{theorem}[Exact atom mobility]
+The move of $T$ from $a$ to an existing color $b\ne a$ is good if and only if $b\notin F_c(T)$. Equivalently it suffices to check all actual APs containing both a point of $T$ and a point currently colored $b$, after moving every occurrence of the source atom.
+\end{theorem}
+\begin{proof}
+The first statement follows from the two cases above; APs missing $T$ are unchanged. For the second, every newly bad AP has an outside color $b$, so it contains one vertex in $T$ and another in the old class $b$. Enumerating all cross pairs and their six roles is complete. It is essential to change every vertex of $T$ in any tested AP, not merely the chosen first vertex.
+\end{proof}
+A source-atom elimination algorithm chooses one current color, attempts to move its atoms sequentially into other currently present colors, and commits the elimination only if the entire original class becomes empty. If an atom has no available destination, reverse the previously successful tentative moves. Reversal restores earlier known-good states in opposite order. Successful atom moves are allowed to increase or decrease other class sizes, and the final coloring remains a quotient of the original source atoms.
+
+This operation can escape pairwise merge-irreducibility, because it need not move two whole current color classes together. It is a reassignment of original source atoms, not a quotient of the immediate preceding current palette in the narrower merge-only sense.
+
+\section{A uniform sufficient mobility criterion and its limits}
+For a good quotient with $K$ current colors, $a\notin F_c(T)$ by goodness. Consequently if $|F_c(T)|\le K-2$ there is at least one available target color distinct from $a$. More explicitly, $F_c(T)$ consists only of the other two colors of three-label APs in which $T$ contains every vertex of its own current color on the AP. Let $b_c(T)$ count the distinct unordered pairs of such outside colors; then $|F_c(T)|\le2b_c(T)$.
+
+\begin{theorem}[Uniform mobility suffices for compression]
+Fix a finite source atom partition admitting some good quotient, and a positive target $K_0$. Suppose every good quotient with $K>K_0$ obtainable during the elimination procedure has $|F_c(T)|\le K-2$ for each source atom in its chosen class to be eliminated (the bound must remain true after each tentative move). Then the procedure reaches a good quotient with at most $K_0$ colors. In particular the stronger uniform hypothesis for all its atoms and all such good quotients suffices.
+\end{theorem}
+\begin{proof}
+Whenever $K>K_0$, move any atom of the chosen class into another current class using the theorem. Do not move atoms into the source class. Each move reduces its number of remaining atoms by one; after finitely many moves the class disappears and the palette size decreases by one. Iterate.
+\end{proof}
+This is a sufficient local incidence target, not an established asymptotic estimate. If on increasing scales $N_j\to\infty$ with bounded consecutive logarithmic ratios one can prove such a uniform mobility premise for target $K_{0,j}$ with $\log K_{0,j}=o(\sqrt{\log N_j})$, then $h(N_j)\le K_{0,j}$. A color class in the first half is 3AP-free since any proper 3AP there extends to a proper 4AP on the right in the full interval. For arbitrary $N$, choose least $j$ with $N_j\ge2N$. The richest class in the first half has density at least $1/K_{0,j}$. Partition the first half into at most $2\lfloor N_j/2\rfloor/N$ intervals of length at most $N$, and translate the richest piece into $[N]$. Thus $r_3(N)\ge N/(2K_{0,j})$, yielding zero Tao 4c coefficient by the assumed dense-log scales. No such sequence or uniform mobility bound is proved here.
+
+\paragraph{Exact obstruction at frozen states.}
+Let $w_c(b)$ be current class sizes, $M=\max_b w_c(b)$, $A_0$ the number of original source atoms, and $T_3$ the number of actual APs with exactly three colors. There is exactly one equal-color pair in any such AP. Each actual equal-color vertex pair occurs in at most six APs, so
+\[
+ T_3\le6\sum_b\binom{w_c(b)}2\le3N(M-1).
+\]
+If no pair of current colors can merge, each of the $\binom K2$ pairs occurs in at least one three-label AP; each such AP witnesses three pairs. Hence $\binom K2\le3T_3$. If no individual atom has any allowable move, each has $K-1$ forbidden colors. Each three-color AP can contribute at most two forbidden colors for each of at most three atoms (one atom can contain all the AP vertices of a given current color). Therefore
+\[
+ (K-1)A_0\le\sum_T|F_c(T)|\le6T_3.
+\]
+These are exact necessary incidence conditions for frozen or merge-irreducible states, not upper or lower bounds for the optimum. For example an elimination attempt can fail even though many individual moves exist; no completeness claim follows from the search terminating. An alternative concentration objective is $\Phi(c)=\sum_b w_c(b)^2$, with move of atom size $t$ from class $a$ to class $b$ changing $\Phi$ by $2t(w_c(b)-w_c(a)+t)$. Strictly increasing moves terminate, but need not eliminate colors or optimize $K$.
+\section{Exact finite results on existing source-style palettes}
+We reuse the two source-style full-box refined colorings and their previous finite local-lemma quotients from \cite{paired}. The original source atoms retain digit stamps and raw norm with the finite paired-edge repair. All source assignments and prior quotient vectors are hash-bound. The test scales are $N=129^2=16641$ and $N=257^2=66049$. Repeated random candidate merges followed by complete terminal scans then the atom elimination procedure give:
+\[
+\begin{array}{rrrrrr}
+ q&\text{Source atoms}&\text{Prior quotient}&\text{Merge-only}&\text{Atom surgery}&\text{Accepted atom moves}\\\hline
+ 129&16475&2490&463&140&17486\\
+ 257&64961&5026&1100&272&81584
+\end{array}
+\]
+The merge-only assignments have complete mandatory graphs (106,953 and 604,450 edges), independently verifying their pairwise irreducibility. Atom surgery eliminates 323 and 828 whole current classes respectively without splitting original atoms. The final mandatory graphs are also complete (9,730 and 36,856 edges), so further whole-class merging is impossible on these exact outputs. This does not exclude another round of atom reassignment or a different strategy.
+
+Full independent integer enumeration certifies all four intermediate/final assignments, respectively 46,145,493 and 727,045,376 APs per scale and assignment. An independent pair-role path evaluates each same-color pair and all six role assignments: the number of valid candidate APs exactly equals the independently counted three-color APs, since each good three-label AP has one equal pair. For the final two assignments these counts are 1,945,937 and 15,906,040. The Python sequence checker reconstructs both final assignments from the exact prior quotient, merge and accepted atom-move logs, checks source-atom constancy and verifies the class elimination counts. Failed tentative move sequences were rolled back before the next attempt. The search was bounded and seeded, not an exhaustive optimum computation.
+
+The resulting $140$ and $272$ are certified upper bounds at the two particular finite interval sizes, and are substantial reductions relative to our previous finite witnesses. Their growing-scale behavior is unknown; they are not asserted as best known figures in the literature. No improved global $h(N)$, no sub-square-root-log construction, and no new Tao 4c coefficient is claimed.
+
+\section{Reproducibility}
+The attached Rust implementations produce the exact assignments and an independent full plus pair-role verifier; a Python script independently reconstructs the accepted operation logs. Their results and source hashes are sealed by the manifest. The theorems above are analytical proofs; these finite checks are exact computational certificates for the actual assignments, not new Lean or Palomar verification. AI assistance supported proof development, implementation, typesetting and verification. The registered asymptotic source upper theorem is attributed to Danil Pokulevskii \cite{registered}.
+\begin{thebibliography}{9}
+\bibitem{paired} A. S. Donahue, \emph{Erd\H{o}s 160: realized base-label barriers and non-Cartesian paired-edge compression}, packet dated December 26, 2026, SHA-256 manifest a46aa8c3312a8eb68c8e6b6622fbd1c17bdc7eec2f5736b949336acf3827a57d; previous source reconstruction \href{https://github.com/0thernes/erdos-160-three-color-4ap/tree/10fa57e6dfd90b9a6a45f112895610df9aff85ed}{immutable commit}.
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}, source commit 3bba89d23510420d35233921c1bc1a0ac5fd8077.
+\end{thebibliography}
+\end{document}

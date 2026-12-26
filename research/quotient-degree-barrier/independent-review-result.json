@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "members": 8,
+  "replay": {
+    "circle_nonempty_radius_cases": 985816,
+    "gaussian_divisor_cases": 20000,
+    "source_stamp_q_cases": 255,
+    "universal_class_binary_subsets_tested": 43680,
+    "subsets_avoiding_all_equal_windows": 25770,
+    "exact_degree_rows": 6,
+    "scope": "finite diagnostics only; asymptotic proofs analytic; no h lower"
+  },
+  "independent_integer_controls": 19800
+}

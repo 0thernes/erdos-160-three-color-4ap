@@ -1,0 +1,48 @@
+{
+  "weighted_graph_controls": 248832,
+  "witness_degree_lower_bounds": [
+    {
+      "file": "color-129-2.txt",
+      "N": 16641,
+      "M": 2,
+      "proper_APs": 46145493,
+      "degeneracy_lower": 23
+    },
+    {
+      "file": "color-257-2.txt",
+      "N": 66049,
+      "M": 3,
+      "proper_APs": 727045376,
+      "degeneracy_lower": 36
+    },
+    {
+      "file": "merged-129-2.txt",
+      "N": 16641,
+      "M": 2,
+      "proper_APs": 46145493,
+      "degeneracy_lower": 23
+    },
+    {
+      "file": "merged-257-2.txt",
+      "N": 66049,
+      "M": 3,
+      "proper_APs": 727045376,
+      "degeneracy_lower": 36
+    },
+    {
+      "file": "lll-129-color.txt",
+      "N": 16641,
+      "M": 17,
+      "proper_APs": 46145493,
+      "degeneracy_lower": 8
+    },
+    {
+      "file": "lll-257-color.txt",
+      "N": 66049,
+      "M": 27,
+      "proper_APs": 727045376,
+      "degeneracy_lower": 13
+    }
+  ],
+  "scope": "analytic lower on shadow degeneracy; no chi lower or h lower"
+}

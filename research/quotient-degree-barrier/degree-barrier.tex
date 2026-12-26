@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\setlength{\emergencystretch}{3em}
+\title{A deduplicated four-color incidence barrier for source-style Erd\H{o}s 160 palette quotients}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We give an actual lower bound on the number of distinct four-label sets incident to a color in any good Erd\H{o}s 160 coloring having small maximum color class. For full-box refinements preserving the registered proof's digit stamps and exact squared norm, we bound the maximum class by elementary circle lattice geometry and a Gaussian-integer divisor argument. The resulting normalized degree-cost obstruction exceeds the current pinned 4c upper candidates for the specific source stamp; it excludes sub-square-root degree sparsity for every universal paired carry stamp preserving this full base interface. We also show that sub-square-root quotient constraint degrees would already force large 3-progression-free sets directly, even without the local lemma. These are constraints on a particular degree-based compression certificate, not a lower bound on the true minimum coloring number or an impossibility for other quotient methods.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25.\quad\textbf{Keywords:} arithmetic progressions, palette quotient, incidence, lattice circle, additive combinatorics.
+\section{Preliminaries}
+For $N\ge1$, let $h(N)$ be the least number of colors on $[N]=\{1,\ldots,N\}$ such that every nonconstant four-term arithmetic progression uses at least three colors. Let $r_3(N)$ be the maximum cardinality of a 3-AP-free set in $[N]$. We work with an arbitrary finite good coloring $c$, whose realized palette labels form a set $P$, and with
+\[
+ M=\max_{a\in P}|c^{-1}(a)|.
+\]
+For every proper 4AP let $S$ be its set of distinct labels, of size 3 or 4. The mandatory graph has vertex set $P$ and an edge between every pair of labels co-occurring in any size-three $S$. Let $\Gamma_3$ be its maximum degree. Let $\Gamma_4$ be the maximum, over labels $a\in P$, of the number of \emph{distinct} size-four sets $S$ containing $a$. This is deduplicated set incidence, not the possibly larger number of AP occurrences. Earlier work \cite{ours} proved an exact quotient certificate via the asymmetric local lemma: if
+\[
+ K\ge4,\qquad K\ge32\Gamma_3,\qquad K^2\ge224\Gamma_4,
+\]
+a quotient of the coloring into at most $K$ labels exists. The coefficient of interest for this sufficient certificate is governed by $T=\max(\Gamma_3,\sqrt{\Gamma_4})$. We now establish obstructions to making its degrees small when the original coloring retains the source full base labels.
+\section{Actual degree incidence inequalities}
+\begin{theorem}[One-start bound]
+For every good coloring of $[N]$ with $N\ge4$,
+\[
+ \Gamma_4+\binom{\Gamma_3}{2}\ge\frac{\lfloor(N-1)/3\rfloor}{3M}.
+\]
+\end{theorem}
+\begin{proof}
+Use the proper APs starting at 1, whose positive step $d$ ranges up to $\lfloor(N-1)/3\rfloor$. Fix one distinct label set $S$ encountered. It contains the start label $c(1)$ and at least two other labels. Choose any fixed $u\in S\setminus\{c(1)\}$. An AP with label set $S$ has $u$ in at least one of its three non-start positions. For each vertex $y$ with label $u$ and each position $j\in\{1,2,3\}$ there is at most one positive integer step $d=(y-1)/j$. Thus each fixed $S$ accounts for at most $3|c^{-1}(u)|\le3M$ AP steps, regardless of repeated occurrences of $u$. The size-four sets containing the start label number at most $\Gamma_4$. The size-three sets containing it specify an unordered pair of distinct neighbors in the mandatory graph, so their number is at most $\binom{\Gamma_3}{2}$. Counting all steps proves the result.
+\end{proof}
+\begin{theorem}[Pure four-label degree]\label{thm:pure}
+If $N\ge12$ and $M\le N/144$, then the actual deduplicated four-label degree satisfies
+\[
+ \Gamma_4\ge N/(144M).
+\]
+\end{theorem}
+\begin{proof}
+The total number of proper 4APs is $A_N=\sum_{d=1}^{\lfloor(N-1)/3\rfloor}(N-3d)$. Restricting to $d\le\lfloor N/6\rfloor$ gives $A_N\ge(N/12)(N/2)=N^2/24$ for $N\ge12$. Every three-label AP contains a same-color pair of vertices. Any two distinct vertices occur together in at most six proper 4APs: choose the two ordered-in-position roles among four, then the step and start are determined if integral. There are $\sum_{a\in P}\binom{|c^{-1}(a)|}{2}\le N(M-1)/2$ same-color pairs. Consequently at most $3NM\le N^2/48$ proper APs have three labels. Because the coloring is good, at least $N^2/48$ have four labels. Some starting vertex $x$ starts at least $N/48$ four-label APs, by averaging over the $N$ possible starts. The same argument as in the one-start bound shows that a fixed four-label set containing $c(x)$ accounts for at most $3M$ of these APs. Thus there are at least $N/(144M)$ distinct sets incident to $c(x)$, proving the claim.
+\end{proof}
+In particular $\sqrt{\Gamma_4}\ge\frac1{12}\sqrt{N/M}$ is a lower bound on the degree-based certificate cost regardless of the occurrence of mandatory pair constraints. No relation to the actual chromatic optimum of the quotient is asserted.
+\section{The degree-sparsity target implies large sets directly}
+Every color class of a good coloring can be split into two 3-AP-free sets by intersecting it with the first $\lceil N/2\rceil$ vertices and the remaining interval. Indeed every proper 3AP in the first interval extends right to a fourth term in $[N]$; in the latter interval reflect to apply the same argument. A monochromatic triple would make the 4AP use at most two colors. It follows that $M\le2r_3(N)$. If $N\ge4$ then $\lfloor(N-1)/3\rfloor\ge N/6$ (check $N=4,5$, and for $N\ge6$ use the three cases modulo 3). The one-start theorem gives
+\[
+ r_3(N)\ge\frac M2\ge
+ \frac{N}{36(\Gamma_4+\binom{\Gamma_3}{2})}.
+\]
+Thus for a sequence of valid colorings covering all sufficiently large $N$, a bound
+$\ln(1+\Gamma_3)=o(\sqrt{\ln N})$ and $\ln(1+\Gamma_4)=o(\sqrt{\ln N})$ would already imply $C_{4c}=0$ directly, without constructing the local-lemma quotient. The implication concerns the largest original color class; the quantitative local-lemma quotient coefficient can be stronger by a factor two in the degree exponent. A sparse sequence of sizes requires a separate coverage or interpolation argument.
+
+In fact the pure four-label theorem alone gives a stronger target. For any good coloring with $N\ge12$, if $M>N/144$ then $r_3(N)\ge M/2>N/288$. Otherwise Theorem \ref{thm:pure} yields $M\ge N/(144\Gamma_4)$, hence
+\[
+ r_3(N)\ge\frac{N}{288\max(1,\Gamma_4)}.
+\]
+Consequently sub-square-root logarithmic growth of the actual deduplicated four-label degree alone, across covered all-$N$ scales, would force $C_{4c}=0$. This implication requires no bound on the mandatory pair degree and no quotient construction. It also shows that proving such degree sparsity would already exhibit a large original color class, rather than simply optimize the local lemma.
+
+\begin{proposition}[Dense-log scale transfer]
+Suppose increasing sizes $N_j\to\infty$ admit good colorings whose actual deduplicated degrees $\Gamma_{4,j}$ satisfy $\ln(1+\Gamma_{4,j})=o(\sqrt{\ln N_j})$, and $\ln N_j/\ln N_{j-1}$ is bounded for large $j$. Then $C_{4c}=0$.
+\end{proposition}
+\begin{proof}
+Set $\delta_j=[288\max(1,\Gamma_{4,j})]^{-1}$. The preceding bound yields $r_3(N_j)\ge\delta_jN_j$, including $\Gamma_{4,j}=0$ via the large-class branch. For $N_{j-1}<N\le N_j$, partition a maximal 3-AP-free set in $[N_j]$ among $\lceil N_j/N\rceil$ contiguous intervals of length at most $N$. Some interval contains at least $\delta_j N_j/\lceil N_j/N\rceil\ge\delta_j N/2$ elements. Translation gives a 3-AP-free subset of $[N]$. Thus $\ln(N/r_3(N))\le\ln2+\ln(1/\delta_j)=o(\sqrt{\ln N_j})=o(\sqrt{\ln N})$. The last equality uses the bounded consecutive logarithmic ratio. This proves the claimed zero coefficient. For a nonzero quantitative coefficient, a ratio tending to one would retain it exactly; bounded ratio suffices for the present zero conclusion.
+\end{proof}
+
+\section{Source stamp and exact-norm class sizes}
+Take an odd radix $q\ge5$ and the full box $X=\{0,\ldots,q-1\}^D$, encoded as the interval of length $N=q^D$. Suppose the good coloring retains the digit-local stamp vector and exact raw norm $\sum x_i^2$. Let $s$ be the maximum size of a single digit stamp class. The actual registered source stamp \cite{palomar} includes $\lfloor16a/q\rfloor$ and parity $a\bmod2$ (and two additional log-boundary tags). Each coarse interval consists of consecutive digits and has at most $\lceil q/16\rceil$ elements. Parity reduces this to at most
+\[
+ s\le\left\lceil\frac{\lceil q/16\rceil}{2}\right\rceil
+ =\lceil q/32\rceil.
+\]
+The equality follows because the least integer $u$ with $2u\ge\lceil q/16\rceil$ is precisely the least integer with $32u\ge q$.
+More generally suppose the stamp satisfies the universal two-pair carry condition of the source, including the all-equal pattern. For odd $q\ge5$ set $d=(q-1)/2$. Every four-term cyclic digit window in this step is non-liftable to an ordinary integer AP, since every congruent integer step has absolute value at least $d$ and $3d>q-1$. Thus for any one stamp class, no such window has all four digits in that class. Counting its occurrences over all $q$ starting residues, each digit is counted exactly four times (each role is a translation of the cyclic group). This forces $4s\le3q$, hence $s\le3q/4$, regardless of the number of stamps.
+Given a full base label, the first $D-1$ digits have at most $s^{D-1}$ possibilities and their squared sum fixes the last nonnegative digit uniquely, if it exists. Therefore
+\[
+ M\le s^{D-1},\qquad M/N\le q^{-1}(s/q)^{D-1}.
+\]
+For $D=1$ this gives $M=1$. Along any sequence $q^D\to\infty$ with universal stamp interface, $M/N\to0$: if $q$ grows without bound use the factor $1/q$, and if $q$ is bounded then $D$ tends to infinity along that subsequence and $s/q\le3/4$. Consequently Theorem \ref{thm:pure} applies eventually along every such sequence. Additional fine labels can only shrink classes.
+\section{Two-variable norm bounds}
+\begin{lemma}[Elementary circle bound]\label{lem:circle}
+For every integer $q\ge1$ and integer $t\in[0,2(q-1)^2]$, the number of nonnegative integer pairs $(u,v)$ with $u,v<q$ and $u^2+v^2=t$ is at most $8q^{2/3}$.
+\end{lemma}
+\begin{proof}
+If $t=0$ there is one pair. Otherwise $R=\sqrt t\ge1$. Cover the nonnegative first-quadrant circle arc by at most $\lceil(\pi/2)R^{2/3}\rceil\le2R^{2/3}+1$ angular intervals of width at most $\theta=R^{-2/3}\le1$. Rotate coordinates so the midpoint angle of one such interval lies on the positive horizontal axis. Its rectangle of containment has width at most $R(1-\cos(\theta/2))\le R\theta^2/8$ and height at most $2R\sin(\theta/2)\le R\theta$. The area is at most $R^2\theta^3/8=1/8$. Any three distinct lattice points on a circle are noncollinear and form a triangle of area at least $1/2$; rotation preserves that area. Thus at most two lattice points lie in each angular interval. At most $4R^{2/3}+2\le6q^{2/3}+2\le8q^{2/3}$ points occur, since $R\le\sqrt2 q$ and $2^{1/3}<3/2$. Boundaries counted twice only enlarge the upper bound.
+\end{proof}
+\begin{lemma}[Gaussian divisor bound]\label{lem:gauss}
+For every fixed $\eta>0$ there exists an absolute-in-$q$ constant $C_\eta$ such that the same pair count is at most $C_\eta q^\eta$.
+\end{lemma}
+\begin{proof}
+The zero case is immediate. For positive $t$, work in $\mathbb Z[i]$. This is a Euclidean domain for the squared norm: division by a nonzero Gaussian integer followed by rounding each coordinate to the nearest integer gives a remainder of norm at most half the divisor's norm. The Euclidean algorithm yields Bezout identities and the prime divisor property; factorization by induction on the strictly decreasing norm is unique up to units. There are four units.
+For a rational prime $p$, any Gaussian irreducible dividing $p$ has integer norm dividing $p^2$ and greater than one, hence norm $p$ or $p^2$. Thus $p$ factors in this domain into at most two irreducibles counting multiplicity. Factors dividing distinct rational primes cannot be associates, because such an irreducible would divide the integer Bezout combination 1. If $t=\prod p^{e_p}$, there are at most two distinct Gaussian irreducibles over each $p$, each with exponent at most $2e_p$. Consequently the number of Gaussian divisors of $t$ is at most $4\prod_{p\mid t}(2e_p+1)^2$. Every solution of $u^2+v^2=t$ gives the Gaussian divisor $u+iv$ of $t$, since $(u+iv)(u-iv)=t$. Counting all Gaussian divisors is an upper bound even before restricting to the nonnegative box.
+For every $\epsilon>0$, there is a constant $C_\epsilon$ with $\prod(2e_p+1)^2\le C_\epsilon t^\epsilon$. Indeed $2e+1\le3^e$ for $e\ge1$ by induction; for $p^\epsilon\ge9$, this gives $(2e+1)^2\le p^{\epsilon e}$. For the finitely many smaller primes, the suprema over $e\ge0$ of the ratios $(2e+1)^2/p^{\epsilon e}$ are finite by exponential domination of a polynomial. Multiply these finite constants. Taking $\epsilon=\eta/2$ and $t\le2q^2$ gives the required $C_\eta q^\eta$, absorbing the factor $4\cdot2^{\eta/2}$ and the zero case into the constant.
+\end{proof}
+For $D\ge2$, fixing the first $D-2$ digits in a base class leaves a nonnegative two-square equation in the last two digits. Ignoring their stamp restrictions only enlarges the count. Lemmas \ref{lem:circle}--\ref{lem:gauss} prove respectively
+\[
+ M\le8 q^{2/3}s^{D-2},\qquad M\le C_\eta q^\eta s^{D-2}.
+\]
+\section{Normalized degree barriers}
+\begin{theorem}[Specific source stamp]
+For any sequence of good full-box refinements of the registered coarse/parity-plus-log stamp and exact raw norm, with odd $q\ge5$ and $q^D\to\infty$, one has
+\[
+ \liminf\frac{\log_2\sqrt{\Gamma_4}}{\sqrt{\log_2(q^D)}}\ge\sqrt{10}.
+\]
+The elementary circle lemma alone gives the weaker lower bound $\sqrt{20/3}$.
+\end{theorem}
+\begin{proof}
+For $D\ge2$ and sufficiently large $N$, combine Theorem \ref{thm:pure} with the Gaussian estimate:
+\[
+ \sqrt{\Gamma_4}\ge c_\eta q^{1-\eta/2}(q/s)^{(D-2)/2}
+\]
+for fixed $0<\eta<2$. Put $r=\log_2q$, so $\log_2N=Dr$. Since $s\le\lceil q/32\rceil$, as $q\to\infty$ the lower estimate $\log_2(q/s)\ge\alpha$ holds eventually for every fixed $0<\alpha<5$. We may use this fixed lower bound instead of the actual possibly larger value. Hence
+\begin{align*}
+ \log_2\sqrt{\Gamma_4}&\ge(1-\eta/2)r+(D-2)\alpha/2+O_\eta(1)\\
+ &\ge\sqrt{(2-\eta)\alpha}\sqrt{Dr}+O_{\eta,\alpha}(1)
+\end{align*}
+by AM--GM. Let $\eta\downarrow0$ and $\alpha\uparrow5$. If $D=1$ on a subsequence, $M=1$ and Theorem \ref{thm:pure} gives $\log_2\sqrt{\Gamma_4}\ge\frac12\log_2N-O(1)$, so the normalized ratio diverges. For bounded $D\ge2$ with $q\to\infty$, the term $(1-\eta/2)r$ makes the normalized ratio diverge as well. For bounded $q$ and $D\to\infty$, use $M/N\le q^{-1}(3/4)^{D-1}$ and Theorem \ref{thm:pure}; the logarithmic degree lower grows linearly with $D$, and the ratio again diverges. Every sequence can be considered along subsequences where $q$ is bounded or tends to infinity, and similarly for $D$, so the liminf is valid on all full scales. With the circle lemma replace $1-\eta/2$ by $2/3$ in the displayed argument; the same limiting optimization gives $\sqrt{20/3}$.
+\end{proof}
+Both lower coefficients exceed 2.50534: for the weaker one, $(2.50534)^2<19/3<20/3$ is an exact rational comparison. The pinned Tao 4c catalogue \cite{tao} lists the starred candidate 2.505331884734 and the listed end-to-end Mathlib upper 2.505332611 (asterisks retained). Thus even the elementary version constrains improvement by the present degree-based palette-size certificate. At the actual source dyadic choices $D\asymp (\ln N)^{3/4}(\ln\ln N)^{1/4}$, the simpler $M\le s^{D-1}$ bound already gives $\ln\sqrt{\Gamma_4}=\Omega(D)$.
+\begin{theorem}[Any universal paired no-carry stamp]
+With the same full-box refinement and exact raw squared norm, but any digit-local stamp satisfying the universal paired carry condition (including all-equal four stamps), the normalized degree coefficient obeys
+\[
+ \liminf\frac{\log_2\sqrt{\Gamma_4}}{\sqrt{\log_2(q^D)}}\ge\sqrt{2\log_2(4/3)}>0.
+\]
+\end{theorem}
+\begin{proof}
+Use the uniform $s/q\le3/4$ proved earlier, and repeat the preceding argument with $\alpha=\log_2(4/3)$ fixed. The same bounded-$q$ and bounded-$D$ subsequence arguments apply, and $\eta\downarrow0$ gives the constant.
+\end{proof}
+Thus sub-square-root degree sparsity is incompatible with the stated full-base-refinement architecture, even if the stamp alphabet is redesigned while retaining universal carry lifting. A palette quotient across base labels, a conditional carry mechanism, a different norm interface or a different proof method remains possible.
+\section{Alternative triangle-shadow gate}
+The new lower degree does not imply a high chromatic quotient. Recall the exact quotient formulation from \cite{ours}: in each realized size-four AP color set select any three labels; size-three sets force their unique triple. The union of the edges of these chosen triangles is a graph $G$ on the actual palette labels. The minimum quotient size is the minimum $\chi(G)$ over all choices, because a valid quotient distinguishes at least one triple in each size-four set and all labels in every size-three set.
+
+An alternative sufficient condition is that some such choice satisfies
+\[
+ |E(G[U])|\le K|U|\quad\hbox{for every nonempty induced vertex subset }U\subseteq P.
+\]
+Every induced subgraph then has a vertex of degree at most $\lfloor2K\rfloor$ by averaging. Greedy deletion and reverse coloring gives a quotient with at most $\lfloor2K\rfloor+1$ colors. If such choices exist at dense-log scales with $\ln(1+K)=o(\sqrt{\ln N_j})$, then via the same density route (a largest class of the quotient splits into two 3-AP-free halves) one obtains $C_{4c}=0$. This demands a small selected triangle edge shadow, not small incidence of four-label sets: one triangle can satisfy many sets, and the same edges can be reused. No such asymptotic small-shadow choice is established.
+
+Large $\Gamma_4$ cannot be a lower bound on actual quotient chromatic number. For example refine any good coloring to the injective vertex coloring. Its four-label degree is at least $\lfloor(N-1)/3\rfloor$ by the start-1 APs, yet it quotients back to the original good coloring. The registered upper already furnishes original colorings of subpower size. Thus a degree-based certificate may be much worse than a true quotient.
+
+\section{Research boundaries and finite controls}
+These theorems constrain the sufficient local-lemma threshold based on actual label-set incidence. A specific low-chromatic quotient can exist despite large conflict degree: the lower bound is not a lower bound on the best palette quotient, on $h(N)$, or on any arbitrary subinterval/restricted construction. In particular the earlier non-refinement exact finite quotients demonstrate that merging can escape the full base label architecture. An all-$N$ asymptotic estimate for their realized constraints is not established. The exact Erd\H{o}s 160 asymptotic and the sub-square-root logarithmic coloring goal remain open.
+The computational companion independently checks integer circle counts, Gaussian divisor bounds on finite ranges, coarse and universal stamp count controls, and exact degree inequalities on the earlier six full finite witness assignments. These diagnostics are not a substitute for the analytic proofs above. No fresh Lean proof is claimed for the geometry, asymptotic bounds or incidence theorems.
+\begin{thebibliography}{9}\raggedright
+\bibitem{palomar} Danil Pokulevskii, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}, archived source commit 3bba89d23510420d35233921c1bc1a0ac5fd8077, in particular E160Upper/Digits.lean.
+\bibitem{ours} Alexander Stephen Donahue, earlier private paired-edge compression packet, exact source manifest a46aa8c3312a8eb68c8e6b6622fbd1c17bdc7eec2f5736b949336acf3827a57d and source-bound public v0.2 reconstruction \href{https://github.com/0thernes/erdos-160-three-color-4ap/tree/10fa57e6dfd90b9a6a45f112895610df9aff85ed}{10fa57e6dfd90b9a6a45f112895610df9aff85ed}.
+\bibitem{tao} Terence Tao et al., \href{https://github.com/teorth/optimizationproblems/blob/0252d21c8a4dc44298e489a7945e2aa716ed4b7d/constants/4c.md}{Optimization Constants in Mathematics, 4c}, pinned catalogue snapshot 0252d21c8a4dc44298e489a7945e2aa716ed4b7d.
+\end{thebibliography}
+\paragraph{Verification and contribution.} New scoped analytical derivations and finite controls, not a universal priority claim. Research direction by Alexander Stephen Donahue; OpenAI ChatGPT/Dot assisted mathematical discovery, independent checking, finite code and typesetting. No new numerical record, DOI, complete Lean proof or official registry entry is asserted.
+\end{document}

@@ -1,0 +1,77 @@
+{
+  "counts": {
+    "lookup_collision_AP": 58279,
+    "lookup_instances": 378,
+    "lookup_subsets": 85848,
+    "negative_controls": 3,
+    "permutation_AP": 679,
+    "quadratic_collision_AP": 78386,
+    "quadratic_instances": 400,
+    "quadratic_odd_part": 87120,
+    "source_even_offsets": 126955,
+    "source_odd_radices": 2047
+  },
+  "first_witnesses": {
+    "lookup": {
+      "D": 2,
+      "f": [
+        {
+          "570": 0,
+          "574": 1,
+          "576": 0,
+          "578": 0,
+          "582": 1
+        },
+        {
+          "570": 1,
+          "574": 0,
+          "576": 1,
+          "578": 1,
+          "582": 0
+        }
+      ],
+      "integer_AP": [
+        1193088,
+        1184896,
+        1176704,
+        1168512
+      ],
+      "mod": 2,
+      "q": 2049,
+      "v": [
+        1,
+        -1
+      ]
+    },
+    "quadratic": {
+      "D": 2,
+      "a": [
+        0,
+        0
+      ],
+      "b": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "integer_AP": [
+        1193088,
+        1184896,
+        1176704,
+        1168512
+      ],
+      "mod": 2,
+      "q": 2049,
+      "v": [
+        1,
+        -1
+      ]
+    }
+  },
+  "min_R_q_ge_1025": 5
+}

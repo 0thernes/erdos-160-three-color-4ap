@@ -1,0 +1,74 @@
+{
+  "source_packet": "Dot-Erdos160-QuotientDegreeBarrier-2026-12-26/sealed",
+  "source_manifest_sha256": "b37c9cd6cb9c91454b27e070c719d482f53cb73b2429918a5593e7f0e4996d4b",
+  "original_members": {
+    "degree-barrier.pdf": "0e3dfeb78d21830bfbd1268c51ae5670bd592aaeaff67d6fe6b0e82ba4a9b53e",
+    "degree-barrier.tex": "b517401cfebd11b965dba032c1af55436a81aa29c7e1aa61fd865e7258e523cc",
+    "degree-result.csv": "6b28a15ac447c62ec315108670fcd09a0cf0878454ece55755580644b1ab251e",
+    "README.md": "3e5c85c9b3d7ece56b6833c9b408adb471c5e26b22667bd55bcc89575ae36bcf",
+    "result.json": "0c5bb71a73d4168f2a00cffa1faf7c825360e91b266fd684829faaa18a767759",
+    "source-receipts.json": "91669a7e6dfb39774822ed0e79e4dc8cddbf6100a424b1984f05ed01423e4780",
+    "verify-degrees-obstruction.rs": "4de31e3b92c7d9498d38f9cd355a07257046f671ca42b07f086930035bef0eda",
+    "verify.py": "fbf6f9ef8571c04c7c28d49ea84cbfc00570dfef12f511d1b103578237c6964e"
+  },
+  "public_mapping": [
+    {
+      "member": "degree-barrier.pdf",
+      "original_sha256": "0e3dfeb78d21830bfbd1268c51ae5670bd592aaeaff67d6fe6b0e82ba4a9b53e",
+      "public_sha256": "0e3dfeb78d21830bfbd1268c51ae5670bd592aaeaff67d6fe6b0e82ba4a9b53e",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "degree-barrier.tex",
+      "original_sha256": "b517401cfebd11b965dba032c1af55436a81aa29c7e1aa61fd865e7258e523cc",
+      "public_sha256": "b517401cfebd11b965dba032c1af55436a81aa29c7e1aa61fd865e7258e523cc",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "degree-result.csv",
+      "original_sha256": "6b28a15ac447c62ec315108670fcd09a0cf0878454ece55755580644b1ab251e",
+      "public_sha256": "7d8a1f0330bbbee6c6f59489a9358c24d085d4ac92a6ed20567ec10732190ef3",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "README.md",
+      "original_sha256": "3e5c85c9b3d7ece56b6833c9b408adb471c5e26b22667bd55bcc89575ae36bcf",
+      "public_sha256": "161586bf6016a7343d3e5604e40e60045c820968e5f824d2aa04372945543f11",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "result.json",
+      "original_sha256": "0c5bb71a73d4168f2a00cffa1faf7c825360e91b266fd684829faaa18a767759",
+      "public_sha256": "44d3f5da24193fdbace481c566b0c918e884347335b486f88eddbda916adb969",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "source-receipts.json",
+      "original_sha256": "91669a7e6dfb39774822ed0e79e4dc8cddbf6100a424b1984f05ed01423e4780",
+      "public_sha256": "91669a7e6dfb39774822ed0e79e4dc8cddbf6100a424b1984f05ed01423e4780",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "verify-degrees-obstruction.rs",
+      "original_sha256": "4de31e3b92c7d9498d38f9cd355a07257046f671ca42b07f086930035bef0eda",
+      "public_sha256": "4de31e3b92c7d9498d38f9cd355a07257046f671ca42b07f086930035bef0eda",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "verify.py",
+      "original_sha256": "fbf6f9ef8571c04c7c28d49ea84cbfc00570dfef12f511d1b103578237c6964e",
+      "public_sha256": "159dc27bd02b012724bd6e39ab8f804cd14e6d7b872f6246f82ec1427411478c",
+      "change": "LF/BOM normalization only"
+    }
+  ],
+  "omitted": [],
+  "independent_review": {
+    "artifact": "Dot-Erdos160-QuotientDegreeBarrier-IndependentReview-2026-12-26",
+    "manifest_sha256": "f6555c0945721a65adf150045ebff4d90be0b8b20fa2ca70793a8db171c70e23",
+    "original_members": {
+      "README.md": "d9c9ceafb16ffe009a7250a920573a204f6ecf61fa798a3d8808ce2ba4a2a0a5",
+      "result.json": "62911edb19bd2f9db7e8cd7cf52ff58d0d657ab81374d7367c43fe12bd50bb8b",
+      "verify.py": "90f04b68d5744383ed73540fc9a248ea16da09737f5b9260501b0cacad77b599"
+    }
+  }
+}

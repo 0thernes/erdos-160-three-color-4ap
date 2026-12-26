@@ -1,0 +1,3 @@
+round=0 palette=140 removed=323 tests=217000 tentative_moves=22097 reverted=4611
+round=1 palette=140 removed=0 tests=314767 tentative_moves=25108 reverted=7622
+FINAL initial=463 palette=140 removed=323 accepted=17486 tests=314767 reverted=7622 maxclass=128

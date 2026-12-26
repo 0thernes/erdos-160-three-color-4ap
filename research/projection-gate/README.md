@@ -1,0 +1,4 @@
+# Exact projection gate
+Private additive packet, no repository edits. Finite-field rank-one and rank-two forbidden-subspace quotient theorem, deterministic conditional expectations and actual radix129 D2 finite witness. Projection kernel dimensions 3 and 2 yield 4096 and 8191 actual colors; prior unrestricted 2490 remains stronger. Not an asymptotic improvement, optimality proof, or arbitrary chromatic lower bound.
+
+Reproduce from this directory: rustc -O projection.rs; run projection.exe source-color-129-2.txt id survivors-id.txt and similarly rep; rustc -O search.rs; run search.exe source-color-129-2.txt id survivors-id.txt and similarly rep. Independent Python verify.py rebuilds both exact chosen witness assignments and checks a complete AP candidate set via equal-color pair roles. Compare parsed result.json. Bounded heuristic search is not exhaustive; it does not establish impossibility of larger kernels. No new Lean.

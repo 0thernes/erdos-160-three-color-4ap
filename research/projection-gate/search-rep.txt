@@ -1,0 +1,4 @@
+restart=0 rank=1 basis=[17664] actual_used=16219 tests=1 pass=1
+restart=0 rank=2 basis=[17664, 25361] actual_used=8192 tests=2 pass=2
+restart=7 rank=2 basis=[32002, 20155] actual_used=8191 tests=16 pass=16
+FINAL embedding=rep n=16641 best_rank=2 basis=[32002, 20155] actual_used=8191 tests=24 passes=24

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "color-129-2.txt",
+    "original_sha256": "bd392c71bf1eb06367d4153ee961b989629cd20b5a580fed9ee9908978d811c9",
+    "public_lf_sha256": "0593a3e7be90e22dd8e460225922d47f9ec1e0f0ef573a211dc8c85bd8ba7fc9",
+    "exact_normalization": true
+  },
+  {
+    "name": "color-257-2.txt",
+    "original_sha256": "07b44f0b179e605c954ed22588e5df0119a6d0eae335e8399c7ceef4f116c3ce",
+    "public_lf_sha256": "777a041a8a5d58ec0ca945266abad043d607e1a05b9843f02f074df8fe9815c0",
+    "exact_normalization": true
+  },
+  {
+    "name": "merged-129-2.txt",
+    "original_sha256": "ca90469feeb7ed6f9e952782b72938c78f88fd602befac4ea2d1873dbe399512",
+    "public_lf_sha256": "5e944f3f255cfc5f58c605204daaf8c37230bae194d86046a29b6be2136e575c",
+    "exact_normalization": true
+  },
+  {
+    "name": "merged-257-2.txt",
+    "original_sha256": "0d66c3b6a4afa3ccbe24bdae931f00203889e976ad14034ae9f672948cce4420",
+    "public_lf_sha256": "204fa12eedc14a38f331e46c3be8f96a8d3af941181ac9e777091a0ca1b004e8",
+    "exact_normalization": true
+  },
+  {
+    "name": "lll-129-color.txt",
+    "original_sha256": "8a7f4329190fd2d06d599dba72f3fcd8e5f1c11882bf4f2167b2bb1be98de992",
+    "public_lf_sha256": "8a7f4329190fd2d06d599dba72f3fcd8e5f1c11882bf4f2167b2bb1be98de992",
+    "exact_normalization": false
+  },
+  {
+    "name": "lll-257-color.txt",
+    "original_sha256": "b9c2a93e4c3813a6bae63d27f4e27a3b1a7a1b0faa339fd4aea150bc579c04ea",
+    "public_lf_sha256": "b9c2a93e4c3813a6bae63d27f4e27a3b1a7a1b0faa339fd4aea150bc579c04ea",
+    "exact_normalization": false
+  }
+]

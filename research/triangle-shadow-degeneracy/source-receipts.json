@@ -1,0 +1,6 @@
+{
+  "prior_manifest": "b37c9cd6cb9c91454b27e070c719d482f53cb73b2429918a5593e7f0e4996d4b",
+  "input_file": "degree-result.csv",
+  "input_sha256": "6b28a15ac447c62ec315108670fcd09a0cf0878454ece55755580644b1ab251e",
+  "scope": "finite integer lower diagnostics; no computed optimum shadow"
+}

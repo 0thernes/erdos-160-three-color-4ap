@@ -1,0 +1,4 @@
+file=witness.txt N=16641 palette=463 max_class=64 AP3=609296 AP4=45536197 total=46145493 mandatory_edges=106953 possible_edges=106953 pair_count=306157 role_tests=1836942 independently_valid_APs=609296
+file=surgery-witness.txt N=16641 palette=140 max_class=128 AP3=1945937 AP4=44199556 total=46145493 mandatory_edges=9730 possible_edges=9730 pair_count=981666 role_tests=5889996 independently_valid_APs=1945937
+file=witness-257.txt N=66049 palette=1100 max_class=106 AP3=4084039 AP4=722961337 total=727045376 mandatory_edges=604450 possible_edges=604450 pair_count=2047552 role_tests=12285312 independently_valid_APs=4084039
+file=surgery-witness-257.txt N=66049 palette=272 max_class=263 AP3=15906040 AP4=711139336 total=727045376 mandatory_edges=36856 possible_edges=36856 pair_count=7991311 role_tests=47947866 independently_valid_APs=15906040

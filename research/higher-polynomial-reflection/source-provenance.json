@@ -1,0 +1,58 @@
+{
+  "source_packet": "Dot-Erdos160-HigherPolynomialReflection-r3-2026-12-26",
+  "source_manifest_sha256": "f5f37d86ab15d371b79d39b7cf132d9ad22d0cf23812dcd1f3fc40271df52745",
+  "original_members": {
+    "higher-polynomial-reflection.pdf": "99ddaad7ddf29571fe70f59d6160682dcf11e90fa19a70c18ab5b74b964b927e",
+    "higher-polynomial-reflection.tex": "7cc0bd11ee8c99648ab5ca90fbc898e902266b600b6325ec7879abe412de8aac",
+    "README.md": "c8b4e519672d30a960d58b94b16d09b205a0e190a45e16240ab831553e6598e7",
+    "result.json": "b85953286374ad13ec0ea2014a50da3d1350e9deeb2ba98964374d04d933e4fe",
+    "verify.py": "e928003e5ee36c3f9d0cb1353e7c01499606a4a570c7c8f21223435525c468c3"
+  },
+  "public_mapping": [
+    {
+      "member": "higher-polynomial-reflection.pdf",
+      "original_sha256": "99ddaad7ddf29571fe70f59d6160682dcf11e90fa19a70c18ab5b74b964b927e",
+      "public_sha256": "99ddaad7ddf29571fe70f59d6160682dcf11e90fa19a70c18ab5b74b964b927e",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "higher-polynomial-reflection.tex",
+      "original_sha256": "7cc0bd11ee8c99648ab5ca90fbc898e902266b600b6325ec7879abe412de8aac",
+      "public_sha256": "7725ceb461febb038ab6cb159b902ba259d50f74f985a2d3ea9f706c0680376f",
+      "change": "LF/BOM normalization only; terminal text whitespace normalized"
+    },
+    {
+      "member": "README.md",
+      "original_sha256": "c8b4e519672d30a960d58b94b16d09b205a0e190a45e16240ab831553e6598e7",
+      "public_sha256": "e19a862c32463193d15e41e6b8c08faec628f864c0e328e621a65eb1b0f09ea2",
+      "change": "Clarify review scope and LF only"
+    },
+    {
+      "member": "result.json",
+      "original_sha256": "b85953286374ad13ec0ea2014a50da3d1350e9deeb2ba98964374d04d933e4fe",
+      "public_sha256": "62cb39df0f8626cbea7319585ae7fcc1ae00db3df3fd87a1d09107ace00cebcc",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "verify.py",
+      "original_sha256": "e928003e5ee36c3f9d0cb1353e7c01499606a4a570c7c8f21223435525c468c3",
+      "public_sha256": "e6989e217bf359a58e8d0eab77c2f3e7a54bee082b0e0ec4ad71362d0cc717aa",
+      "change": "LF/BOM normalization only; terminal text whitespace normalized"
+    }
+  ],
+  "omitted": [],
+  "independent_review": {
+    "artifact": "Dot-Erdos160-HigherPolynomialReflection-IndependentReview-2026-12-26",
+    "manifest_sha256": "8f5637ba1e2811eaa01f5034543ce72061e700ef913fbf22bcc690d10b55e5d6",
+    "original_members": {
+      "result.json": "72395a4baafc1f3904c812b3c00a5710af7f6b742f97c2c660807b8bd0e7e2cc",
+      "REVIEW.md": "88a3d49674eedff3c61e912fe5c2ab87b0b1752205579cb4dff6f0568b7f7b44",
+      "verify.py": "8bc9b98a22fdd1e9cdc068175185fe9c9fdd5031362d0e7e6c95053720573344"
+    },
+    "portable_control_derivation": "Original sparse symbolic core preserved; original r1 external manifest check omitted; r3 separately replayed against frozen r3 JSON."
+  },
+  "terminal_whitespace_normalizations": [
+    "higher-polynomial-reflection.tex",
+    "verify.py"
+  ]
+}

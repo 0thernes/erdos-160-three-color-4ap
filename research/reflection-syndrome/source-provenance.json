@@ -1,0 +1,70 @@
+{
+  "source_packet": "Dot-Erdos160-ReflectionSyndrome-2026-12-26",
+  "source_manifest_sha256": "f66bdadffa430584f4f1853cb78e4c4eff389c769656e8a8969021a88160bba4",
+  "original_members": {
+    "CLAIMS.md": "e5ea882aa131be78d5dce83852041de452609800edffede00ea01c42c72a361a",
+    "README.md": "0cc563559b1085e7c0e63846f7fded3f2d02c72dae687c4d1925f67634bed3f5",
+    "reflection-syndrome.pdf": "15d0a070c65cce0405a28643d600d49cd963cb93b5acb5cd25c5bc85a9591721",
+    "reflection-syndrome.tex": "29394d26dcdd86d3e292045288dcda497fa891e4f3032e5d820a0344422695b4",
+    "result.json": "3ea2feed7552fef07844dd222519289f5b2c920ac61489ca04c2447337aeb985",
+    "source-receipts.json": "a44a7f655acdf923f4f0bef12f184e1f60541fb686a22b92249d92d54633d8b3",
+    "verify.py": "e18b756367a63dadf0ca369450a66aca6b2b09ce14f9122440e895c0016b5ec7"
+  },
+  "public_mapping": [
+    {
+      "member": "CLAIMS.md",
+      "original_sha256": "e5ea882aa131be78d5dce83852041de452609800edffede00ea01c42c72a361a",
+      "public_sha256": "51c83994c8539d654d6c28f59fee7448cb32f7fc556472ea7a1ad187125064e4",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "README.md",
+      "original_sha256": "0cc563559b1085e7c0e63846f7fded3f2d02c72dae687c4d1925f67634bed3f5",
+      "public_sha256": "f3eaf88605e88cf400a4e691c6abebdcad04938c1fbaedd0d407307e30512b7c",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "reflection-syndrome.pdf",
+      "original_sha256": "15d0a070c65cce0405a28643d600d49cd963cb93b5acb5cd25c5bc85a9591721",
+      "public_sha256": "ef1332c7992a95c2af55e5681c461d610f815003052c6b46a009b6ec5f3433a6",
+      "change": "Recompiled exact author correction from staged TeX, no mathematical change"
+    },
+    {
+      "member": "reflection-syndrome.tex",
+      "original_sha256": "29394d26dcdd86d3e292045288dcda497fa891e4f3032e5d820a0344422695b4",
+      "public_sha256": "7e5c529434db14b200d2552110898a1cc0d9b268af1bb36191813e2728aa32fd",
+      "change": "Correct registered author from primary Palomar registry; no mathematical change; LF normalization"
+    },
+    {
+      "member": "result.json",
+      "original_sha256": "3ea2feed7552fef07844dd222519289f5b2c920ac61489ca04c2447337aeb985",
+      "public_sha256": "9702523e6b31a99c23176bb82d6c0e86a9e604a158a65eea69733e7a19ecc3e7",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "source-receipts.json",
+      "original_sha256": "a44a7f655acdf923f4f0bef12f184e1f60541fb686a22b92249d92d54633d8b3",
+      "public_sha256": "437f4640a1a00b0d04980562850e097f3373bfe8b4220e6ee75754f65c12ff49",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "verify.py",
+      "original_sha256": "e18b756367a63dadf0ca369450a66aca6b2b09ce14f9122440e895c0016b5ec7",
+      "public_sha256": "842a91869bec65c9d80204f65b3c08279f5444432342d005738facc8d19226ab",
+      "change": "LF/BOM normalization only; terminal text whitespace normalized"
+    }
+  ],
+  "omitted": [],
+  "independent_review": {
+    "artifact": "Dot-Erdos160-ReflectionSyndrome-IndependentReview-2026-12-26",
+    "manifest_sha256": "c91d73d5b9f453bf400bf12af9358c3df1a959cc2c10240a551d0b0b907bcbf5",
+    "original_members": {
+      "README.md": "1e9c8a1c4e688fe16efef1e6d78a0e5ce88d6cc5c72aa6f6c3078e580c0a6b04",
+      "result.json": "c4a84abd5df80c24e93cacde974351c85405652ef0391f99afb085d5b3fd5f2d",
+      "verify.py": "5092d1484ccb85bbb187f170bcce15720919211647825d776eb09f67203b2a77"
+    }
+  },
+  "terminal_whitespace_normalizations": [
+    "verify.py"
+  ]
+}

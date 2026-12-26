@@ -1,0 +1,116 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\setlength{\emergencystretch}{3em}
+\title{Reflection collisions in compressed Erd\H{o}s 160 digit palettes}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+A dense low-chromatic quotient might avoid the degree and degeneracy obstructions of previous work. We isolate a different obstruction specific to digit-score quotients: reflecting around a single interior digit turns an additive difference collision into an actual ordinary four-term arithmetic progression with at most two labels. This rules out permutation-invariant scores and small joint quadratic derivative images, even with arbitrary postprocessing, retaining or merging the source stamp and norm. We also give a two-difference obstruction for arbitrary position-dependent separable lookup scores. All bounds concern score architectures, not the true minimum coloring number or arbitrary quotient chromatic numbers.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25.\quad\textbf{Keywords:} digit palettes, arithmetic progressions, quadratic forms, reflection, compression, finite abelian groups.
+\section{Definitions and an immediate collision}
+Let $h(N)$ be the least palette size for a coloring of $[N]$ in which every proper four-term arithmetic progression has at least three colors. Translation permits using $[0,N-1]$ instead. Work on the radix-$q$ digit box $\{0,\ldots,q-1\}^D$, mapped bijectively to $[0,q^D-1]$ by $I(d)=\sum_{i=0}^{D-1}q^i d_i$. A proper integer 4AP may be enumerated in decreasing rather than increasing order without affecting its label set. Write $\boldsymbol m=(m,\ldots,m)$.
+
+If $q\ge4$ and $D\ge2$, no coloring invariant under exchange of two digit positions can be good. Indeed, fix all other digits zero and take the four digit pairs $(0,3),(1,2),(2,1),(3,0)$. They map to an integer 4AP of nonzero step $q^i-q^j$ at distinct positions $i,j$. Outer and inner pairs are exchanges of coordinates, so there are at most two colors. Invariance under arbitrary coordinate permutations is more than is needed; this includes any color depending only on the digit histogram, symmetric polynomial scores, or symmetric functions of the digit multiset, unless other features break this invariance.
+
+For a stamp $\sigma$ on digits, suppose $m$ and a nonnegative integer $R$ satisfy
+\[
+ 0\le m-6R\le m+6R<q,\qquad
+ \sigma(m+2t)=\sigma(m)\quad(-3R\le t\le3R,\ t\in\mathbb Z).
+ \tag{1}
+\]
+The following argument needs no universal carry-lifting hypothesis on the stamp. It already constructs ordinary APs.
+\begin{lemma}[Interior source stamp]
+For the actual registered source stamp
+\[
+ \sigma_q(a)=\left(\left\lfloor16a/q\right\rfloor,a\bmod2,
+ \left\lfloor\log_2(a+1)\right\rfloor\bmod3,
+ \left\lfloor\log_2(q-a)\right\rfloor\bmod3\right),
+\]
+on odd $q\ge5$, there is an interval of consecutive digits of length $L\ge(q-1)/40$ on which the three non-parity components are constant. Its integer midpoint gives (1) with $R=\lfloor(L-1)/12\rfloor$. In particular for odd $q\ge1025$, $R\ge1$ and $R+1\ge q/960$.
+\end{lemma}
+\begin{proof}
+Restrict to $\lceil q/4\rceil\le a\le\lfloor3q/4\rfloor$, containing at least $(q-1)/2$ integers for odd $q$. The coarse component has at most 15 changes in the full box. On the restricted interval the positive values $a+1$ and $q-a$ respectively vary by ratios at most 3, so each logarithmic floor changes at at most two boundaries; taking residue modulo 3 does not increase the count. At most 19 boundaries partition the interval into at most 20 constant parts. Take a longest part $[l,l+L-1]$ and $m=l+\lfloor(L-1)/2\rfloor$. Since $6R\le\lfloor(L-1)/2\rfloor$, every specified even offset remains inside the part and has parity equal to $m$. Also $R+1>(L-1)/12\ge(q-41)/480\ge q/960$ for $q\ge82$, and $R\ge1$ for $q\ge1025$.
+\end{proof}
+The stamp is the exact one from the source \texttt{Digits.stamp} at the archived commit in \cite{registered}, not an invented coarse approximation.
+\section{Arbitrary joint quadratic and spectral-polynomial scores}
+Let $G$ be an abelian group, with integer multiplication understood as repeated addition, and let $Q$ be a score of the form
+\[
+ Q(d)=g_0+\sum_i d_i g_i+\sum_{i,j}d_i d_j g_{ij},\qquad g_0,g_i,g_{ij}\in G.
+\]
+Finite products of such group targets cover simultaneous linear, norm, quadratic, and cross-coordinate Gram scores. Over rings, view each coefficient module through its additive group. No division or torsion-free assumption is used. A real or integer symmetric quadratic matrix is included; arbitrary nonlinear spectral eigenvalues are not included merely by name. The raw squared norm may be included as another coordinate in $G\times\mathbb Z$.
+\begin{theorem}[Reflection derivative injection]
+Assume (1). If the digit coloring factors as an arbitrary function of the full stamp vector and $Q(d)$, and is good, then the map
+\[
+ \Delta(w)=Q(\boldsymbol m+2w)-Q(\boldsymbol m-2w),
+ \qquad w\in\{0,\ldots,R\}^{D}
+ \tag{2}
+\]
+is injective. Consequently $|\Delta(\{0,\ldots,R\}^D)|=(R+1)^D$. If $S$ is the finite realized $Q$-score range on this centered stamp fiber, then $|S|^2\ge(R+1)^D$. This is a necessary condition on the score before arbitrary postprocessing, not a lower bound on the final palette after merging scores.
+\end{theorem}
+\begin{proof}
+Expansion in the additive group gives
+\[
+ Q(\boldsymbol m+t v)-Q(\boldsymbol m-t v)=2t K(v),
+\quad K(v)=\sum_i v_i g_i+m\sum_{i,j}(v_i+v_j)g_{ij}.
+\]
+The map $K$ is additive over integer directions. If distinct $w,w'$ collide under (2), write $v=w-w'\ne0$, with entries in $[-R,R]$. Then $4K(v)=0$, hence also $12K(v)=0$. Thus the four words $\boldsymbol m-6v,\boldsymbol m-2v,\boldsymbol m+2v,\boldsymbol m+6v$ have matching outer and matching inner $Q$ scores, respectively. Every digit has the same stamp by (1), so the same pairs receive equal final colors under any postprocessing. The words are an ordinary coordinatewise AP; their images under $I$ have common difference $4\sum_i q^i v_i$. If this were zero, the inner two words would have the same integer image and hence identical digit vectors by bijectivity, contradicting $v\ne0$. The integer progression is proper and has at most two colors, contradicting goodness. Finally the values of (2) are differences of two realized scores in the same fiber, so $|S-S|\le|S|^2$.
+\end{proof}
+\begin{corollary}[Finite-group linear or quadratic repair]
+Suppose the quotient factors through the full stamp vector, raw squared norm and a group-valued quadratic score $P$, where $P$ takes values in a finite abelian group $G$. Put
+\[
+ \Delta_P(w)=P(\boldsymbol m+2w)-P(\boldsymbol m-2w).
+\]
+For a good coloring the pair map $(\sum_i w_i,\Delta_P(w))$ must be injective on $\{0,\ldots,R\}^D$, and therefore
+\[
+ |G|\ge|\operatorname{im}\Delta_P|\ge
+ \frac{(R+1)^D}{DR+1}.
+ \tag{3}
+\]
+The same lower bound holds for the actual difference image even if the underlying group is infinite. In particular any joint linear syndrome has this necessary image size, irrespective of modulo composite torsion or cross-coordinate score postprocessing.
+\end{corollary}
+\begin{proof}
+The norm difference at step $2$ is $8m\sum_iw_i$. A collision of the indicated pair map is sufficient for a collision in the full joint quadratic difference map, so is impossible. The first component has at most $DR+1$ values.
+\end{proof}
+For the source stamp and $q\ge1025$, (3) implies $\log |\operatorname{im}\Delta_P|\ge D\log(R+1)-\log(DR+1)$. Along every sequence with $q^D\to\infty$, $D\ge2$, $q\ge1025$ odd, this is super-square-root in $\log(q^D)$. Indeed if $q$ stays bounded and $D\to\infty$, $R\ge1$ gives a linear-in-$D$ lower bound minus $O(\log D)$. If $q\to\infty$, use $R+1\ge q/960$ and $DR+1\le (D+1)q$; for sufficiently large $q$ the lower bound is at least $\tfrac14 D\log q$, because $D\ge2$ and $\log(D+1)\le D$. These cases imply divergence on the entire sequence by subsequences. If $D,q\to\infty$ the lower bound divided by $D\log q$ tends to 1 from below. If the joint score itself is retained as a refinement, the theorem also forces a realized score palette of size at least $(R+1)^{D/2}$. None of these implications transfers to an arbitrary final quotient of huge scores to few labels without extra information. They do exclude any route proposing a small linear/quadratic syndrome image followed by such merging.
+\section{General position-dependent additive lookup scores}
+Assume (1) with $R\ge1$. Let
+\[
+ P(d)=\sum_i f_i(d_i),\qquad f_i:\{0,\ldots,q-1\}\longrightarrow G
+\]
+for arbitrary position-specific lookup functions into an abelian group $G$. Define two additive subset maps for binary vectors:
+\[
+ B_t(w)=\sum_i w_i\bigl[f_i(m+t)-f_i(m-t)\bigr],
+ \quad w\in\{0,1\}^D,\ t\in\{2,6\}.
+\]
+\begin{theorem}[Two-difference subset injection]
+For a good coloring factoring through the stamp vector, raw squared norm and $P$, the map $w\mapsto(\sum_i w_i,B_2(w),B_6(w))$ is injective. If $G$ is finite, then
+\[
+ (D+1)|G|^2\ge2^D.
+\]
+More precisely, $(D+1)|\operatorname{im}B_2||\operatorname{im}B_6|\ge2^D$, even in infinite $G$. If norm is instead included in the joint arbitrary additive score itself, the two-difference map without the first component is injective, and the joint realized score range $S$ on the centered stamp fiber satisfies $|S|^4\ge2^D$.
+\end{theorem}
+\begin{proof}
+If two binary subsets collide, take $v=w-w'\in\{-1,0,1\}^D$ nonzero. For $t=2,6$ the score difference $P(\boldsymbol m+t v)-P(\boldsymbol m-t v)$ equals $B_t(w)-B_t(w')$: each coordinate has $v_i=0,1,-1$ and the corresponding difference is zero, positive-direction difference, or its negative. The norm also matches the reflected pairs by $\sum_i v_i=0$. Use the same four ordinary words as above. If the norm is included in $P$, the norm equality is automatic and the count coordinate can be omitted. Each $B_t$ is a difference of two actual scores in the fiber, hence has at most $|S|^2$ values.
+\end{proof}
+This extends the obstruction to nonlinear position-dependent digit lookups, but the cost lower bound is weaker than (3): it is exponential only in $D$, not in $D\log q$. It does not rule out growing-radix, low-dimensional regimes or scores with genuine nonseparable higher-order interactions. The quadratic expansion is essential for the single-difference argument: a cubic score has an additional odd third-order term, and matching the inner antisymmetric value alone does not imply matching the outer one.
+
+\section{A precise dense-quotient escape gate}
+The obstruction is stronger than a degree or degeneracy lower because it applies directly to any postprocessing of the stated small score image, without a sparse graph assumption. Yet the source full palette can have a huge derivative image, and an arbitrary low-color quotient of it remains possible in principle. For any proposed good final coloring $c$, an equivalent collision condition on each proper integer AP $(a,a+d,a+2d,a+3d)$ is
+\[
+ \sum_{0\le i<j\le3}{\bf1}\{c(a+id)=c(a+jd)\}\le1.
+\]
+Indeed a four-label AP has zero equal pairs and a three-label AP has exactly one; every AP with at most two colors has at least two equal pairs. A genuine dense quotient construction must satisfy this condition on all integer APs, including the reflected subfamilies above and non-reflected/carry APs. The reflection theorem pinpoints why merely applying a small additive or quadratic signature cannot be that certificate. Controlling arbitrary higher-order or genuinely coupled features, or constructing a direct low-color partition satisfying the full collision condition, is not settled. No new upper bound on $h(N)$, no lower bound on its optimum, and no improved Tao 4c bound follow from this paper.
+
+\section{Verification and source scope}
+The attached deterministic Python check independently enumerates central source stamp runs and reflected AP collisions over composite moduli, including cross-coordinate quadratic forms, arbitrary lookup functions, permutation-invariant examples and negative controls. These are exact finite arithmetic regression checks; the general claims above are analytical proofs, not Lean certificates or new Palomar verification. AI assistance supported derivation, typesetting, and computational checks; source authorship and registration remain attributed to the source.
+\begin{thebibliography}{9}
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, Palomar entry \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}; source \href{https://github.com/PalomarArchive/555tery--palomar-formalization--eba4f302fba2/blob/3bba89d23510420d35233921c1bc1a0ac5fd8077/erdos160-upper/E160Upper/Digits.lean}{Digits.lean}, commit 3bba89d23510420d35233921c1bc1a0ac5fd8077. Git blob cac66cedaca27c65df2adf2b2939b5e1d6a30477.
+\bibitem{ours} A. S. Donahue, \emph{Erd\H{o}s 160: three-color four-term arithmetic progressions}, \href{https://github.com/0thernes/erdos-160-three-color-4ap/tree/10fa57e6dfd90b9a6a45f112895610df9aff85ed}{source-bound reconstruction and parameter frontier}, immutable commit 10fa57e6dfd90b9a6a45f112895610df9aff85ed.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,216 @@
+{
+  "source_packet": "Dot-Erdos160-GreedyQuotient-2026-12-26",
+  "source_manifest_sha256": "ecb01ee35821b09e28bc568732a902c8284d6a6967982716bb472af9127e3289",
+  "original_members": {
+    "atom-surgery.pdf": "d5d3258b9f3862c3232dca2552c3ac0ebb3b9327c9af2794214194d9ca32cbd2",
+    "atom-surgery.tex": "01b06e2d2db85d90aaba0e093154026d25f81c58b28b427f99ee4d737d9dc1be",
+    "ATTRIBUTION-ERRATUM.md": "99eaa36199eca888a176ed4fde7568fcd259573eaaff817c28fccd216f55ab56",
+    "base-129.txt": "bd392c71bf1eb06367d4153ee961b989629cd20b5a580fed9ee9908978d811c9",
+    "base-257.txt": "07b44f0b179e605c954ed22588e5df0119a6d0eae335e8399c7ceef4f116c3ce",
+    "full-replay.txt": "63a784e4ec230bf507044458914a21ea0ce118e3d2a256be2ae1bcc02d00cf86",
+    "initial-129.txt": "8a7f4329190fd2d06d599dba72f3fcd8e5f1c11882bf4f2167b2bb1be98de992",
+    "initial-257.txt": "b9c2a93e4c3813a6bae63d27f4e27a3b1a7a1b0faa339fd4aea150bc579c04ea",
+    "merge.pdb": "3cf0dfa5cc8e18b3524ad1358f2507c4c689568ed3a3949f56909a093f1d3d58",
+    "merge.rs": "e4ecdcd233f66773733a4ae499eb95d46ccb41974135a5f093e2b614bdb13945",
+    "merges-257.txt": "da944157ebf27ca58e0b1f71c287ec489dd55ae56525dff0b62502f5264beb26",
+    "merges.txt": "36a69e98cf71348e04abd799852595010b6abe04f6309b1600e4ab414318f8d7",
+    "README.md": "19b68c0f798d61e694f203c7bfd9075a666f4dc52d766c2134497adc98c91238",
+    "registry-PALOMAR-160.json": "d9df5a82a5eb56ceda8109f214af92300b51066e49f38bfcedb50eaed2785fbd",
+    "result.json": "dcd9b9c4fa967539f08008b133d1b558f119909cc046656701cf18a9e3fdae0c",
+    "search-257.txt": "e8ce757c3a681c026b834dfb1bf4134350de2be03abc7d384e35089320fd0640",
+    "search.txt": "e94ba4d147afd928786192b3c1bacde13417e19273d63d56f50631d76513328a",
+    "surgery-moves-257.txt": "46f017997c68c6956bd3e063b9b15687145eac07ddf9bdfa51f4838c9cedd2a0",
+    "surgery-moves.txt": "d65fcb854727e9840e66336c79ca9ce7c382123f32c689461630146962db32ad",
+    "surgery-search-257.txt": "9af9fbf8578d3f7ce731c259558e0e3f78c80c5a53be94f1f5ea2b2f41d1abeb",
+    "surgery-search.txt": "31ad8dcad39da4ac3b3f0c89367dc43375238ba85935722341137fabbe070fd1",
+    "surgery-witness-257.txt": "7f2a1256a18169b504cabeef8c94edae00fdcc5c36f3ccc3c77bf439be9052f3",
+    "surgery-witness.txt": "7a0c1fb4bd8fdb34db6aa539678398105442f185cce51d6d5596582212c98117",
+    "surgery.pdb": "8c28c5d7fc5f52201706df1e43e4d941d39446ac55db607808ef5d1c2cfb8fe9",
+    "surgery.rs": "0229be08d693bfa9fd6c0bcba115e09bf28224fa588c17cbd38d36ccb958ab77",
+    "verify-full.pdb": "77f029e4c8426be9b18e9e0d9a3471fcf1efcb3b47b5ff53dcddad4f4cfda1a4",
+    "verify-full.rs": "43ab234c1058fe7249a87a65b74e541ba2f35f727a92fabec3df704a21a0da35",
+    "verify-sequences.py": "68ff446b9644e858f0c122a4f6427d71a2bfa046fc8bc557ed142d0799f41a45",
+    "witness-257.txt": "ac90c9485c73484cac642c30e67184b0db9562bae710cbc0430142dac3f24a05",
+    "witness.txt": "efc3b5b0d3871198f9c821094c6d251a1f2f85cd6e0cf1480dc1b716b962138e"
+  },
+  "public_mapping": [
+    {
+      "member": "atom-surgery.pdf",
+      "original_sha256": "d5d3258b9f3862c3232dca2552c3ac0ebb3b9327c9af2794214194d9ca32cbd2",
+      "public_sha256": "d5d3258b9f3862c3232dca2552c3ac0ebb3b9327c9af2794214194d9ca32cbd2",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "atom-surgery.tex",
+      "original_sha256": "01b06e2d2db85d90aaba0e093154026d25f81c58b28b427f99ee4d737d9dc1be",
+      "public_sha256": "22d58c44983339d504f8320b0e41b4adb2e1b63d3e393574ddbf4853785ad13f",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "ATTRIBUTION-ERRATUM.md",
+      "original_sha256": "99eaa36199eca888a176ed4fde7568fcd259573eaaff817c28fccd216f55ab56",
+      "public_sha256": "e49ba40337e72542b8ae8e9951afed35e0290555679ce3d0b6e3a65294c2ebee",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "base-129.txt",
+      "original_sha256": "bd392c71bf1eb06367d4153ee961b989629cd20b5a580fed9ee9908978d811c9",
+      "public_sha256": "0593a3e7be90e22dd8e460225922d47f9ec1e0f0ef573a211dc8c85bd8ba7fc9",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "base-257.txt",
+      "original_sha256": "07b44f0b179e605c954ed22588e5df0119a6d0eae335e8399c7ceef4f116c3ce",
+      "public_sha256": "777a041a8a5d58ec0ca945266abad043d607e1a05b9843f02f074df8fe9815c0",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "full-replay.txt",
+      "original_sha256": "63a784e4ec230bf507044458914a21ea0ce118e3d2a256be2ae1bcc02d00cf86",
+      "public_sha256": "afd48c4dbf0d425dfce68a44ad96f7aba2c419f151de12b1e1b65bcd78ad476c",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "initial-129.txt",
+      "original_sha256": "8a7f4329190fd2d06d599dba72f3fcd8e5f1c11882bf4f2167b2bb1be98de992",
+      "public_sha256": "8a7f4329190fd2d06d599dba72f3fcd8e5f1c11882bf4f2167b2bb1be98de992",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "initial-257.txt",
+      "original_sha256": "b9c2a93e4c3813a6bae63d27f4e27a3b1a7a1b0faa339fd4aea150bc579c04ea",
+      "public_sha256": "b9c2a93e4c3813a6bae63d27f4e27a3b1a7a1b0faa339fd4aea150bc579c04ea",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "merge.rs",
+      "original_sha256": "e4ecdcd233f66773733a4ae499eb95d46ccb41974135a5f093e2b614bdb13945",
+      "public_sha256": "8748b583c8195df59959a205326d17da83bc20f4826f2c6f333280ee74805c57",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "merges-257.txt",
+      "original_sha256": "da944157ebf27ca58e0b1f71c287ec489dd55ae56525dff0b62502f5264beb26",
+      "public_sha256": "da944157ebf27ca58e0b1f71c287ec489dd55ae56525dff0b62502f5264beb26",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "merges.txt",
+      "original_sha256": "36a69e98cf71348e04abd799852595010b6abe04f6309b1600e4ab414318f8d7",
+      "public_sha256": "36a69e98cf71348e04abd799852595010b6abe04f6309b1600e4ab414318f8d7",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "README.md",
+      "original_sha256": "19b68c0f798d61e694f203c7bfd9075a666f4dc52d766c2134497adc98c91238",
+      "public_sha256": "d64fb45252a9c67b9bddffb3bfa0355197a7883b1ddbc232cd22fb7f1e2f0f35",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "result.json",
+      "original_sha256": "dcd9b9c4fa967539f08008b133d1b558f119909cc046656701cf18a9e3fdae0c",
+      "public_sha256": "7e8861b25d94310a7ef3c01f15fd39c9a60bf02fe9147dcf7a94422d90017c90",
+      "change": "Base vector digests updated solely for documented CRLF→LF normalization; all mathematical values unchanged"
+    },
+    {
+      "member": "search-257.txt",
+      "original_sha256": "e8ce757c3a681c026b834dfb1bf4134350de2be03abc7d384e35089320fd0640",
+      "public_sha256": "ac2fcfd31cc45ddf20f9689bae6c7d8a918a2a3810d93a4c3cb51874478a606b",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "search.txt",
+      "original_sha256": "e94ba4d147afd928786192b3c1bacde13417e19273d63d56f50631d76513328a",
+      "public_sha256": "733912d72003f0ba9af8e0a7259e64c7a40fc8648b1dbbf6507312cbdefe27fe",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "surgery-moves-257.txt",
+      "original_sha256": "46f017997c68c6956bd3e063b9b15687145eac07ddf9bdfa51f4838c9cedd2a0",
+      "public_sha256": "46f017997c68c6956bd3e063b9b15687145eac07ddf9bdfa51f4838c9cedd2a0",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "surgery-moves.txt",
+      "original_sha256": "d65fcb854727e9840e66336c79ca9ce7c382123f32c689461630146962db32ad",
+      "public_sha256": "d65fcb854727e9840e66336c79ca9ce7c382123f32c689461630146962db32ad",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "surgery-search-257.txt",
+      "original_sha256": "9af9fbf8578d3f7ce731c259558e0e3f78c80c5a53be94f1f5ea2b2f41d1abeb",
+      "public_sha256": "212ed27b176b54a442b21b450b3706bc46a0782d14b1d471aeb0d38c5b6dc5d8",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "surgery-search.txt",
+      "original_sha256": "31ad8dcad39da4ac3b3f0c89367dc43375238ba85935722341137fabbe070fd1",
+      "public_sha256": "cc80f25fe14a43c0e2998e9a147f6ea30feda41b48559feb53ceb552c455d3de",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "surgery-witness-257.txt",
+      "original_sha256": "7f2a1256a18169b504cabeef8c94edae00fdcc5c36f3ccc3c77bf439be9052f3",
+      "public_sha256": "7f2a1256a18169b504cabeef8c94edae00fdcc5c36f3ccc3c77bf439be9052f3",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "surgery-witness.txt",
+      "original_sha256": "7a0c1fb4bd8fdb34db6aa539678398105442f185cce51d6d5596582212c98117",
+      "public_sha256": "7a0c1fb4bd8fdb34db6aa539678398105442f185cce51d6d5596582212c98117",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "surgery.rs",
+      "original_sha256": "0229be08d693bfa9fd6c0bcba115e09bf28224fa588c17cbd38d36ccb958ab77",
+      "public_sha256": "46b576619f9dc604ec253c2f851f8759c18287026639552100b1a8fc414b41b7",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "verify-full.rs",
+      "original_sha256": "43ab234c1058fe7249a87a65b74e541ba2f35f727a92fabec3df704a21a0da35",
+      "public_sha256": "fa983997f7467593d1c61be5faf1c7aac42804fa3a8b1db7bfbe827cc09a0b02",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "verify-sequences.py",
+      "original_sha256": "68ff446b9644e858f0c122a4f6427d71a2bfa046fc8bc557ed142d0799f41a45",
+      "public_sha256": "489d48111fe7d26a0846cdcab08897759ed992e7ed692ba271f8c9ba7df79102",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "witness-257.txt",
+      "original_sha256": "ac90c9485c73484cac642c30e67184b0db9562bae710cbc0430142dac3f24a05",
+      "public_sha256": "ac90c9485c73484cac642c30e67184b0db9562bae710cbc0430142dac3f24a05",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "witness.txt",
+      "original_sha256": "efc3b5b0d3871198f9c821094c6d251a1f2f85cd6e0cf1480dc1b716b962138e",
+      "public_sha256": "efc3b5b0d3871198f9c821094c6d251a1f2f85cd6e0cf1480dc1b716b962138e",
+      "change": "exact original bytes"
+    }
+  ],
+  "omitted": [
+    {
+      "member": "merge.pdb",
+      "sha256": "3cf0dfa5cc8e18b3524ad1358f2507c4c689568ed3a3949f56909a093f1d3d58",
+      "reason": "Windows executable/debug artifact or raw external registry; fingerprint retained"
+    },
+    {
+      "member": "registry-PALOMAR-160.json",
+      "sha256": "d9df5a82a5eb56ceda8109f214af92300b51066e49f38bfcedb50eaed2785fbd",
+      "reason": "Windows executable/debug artifact or raw external registry; fingerprint retained"
+    },
+    {
+      "member": "surgery.pdb",
+      "sha256": "8c28c5d7fc5f52201706df1e43e4d941d39446ac55db607808ef5d1c2cfb8fe9",
+      "reason": "Windows executable/debug artifact or raw external registry; fingerprint retained"
+    },
+    {
+      "member": "verify-full.pdb",
+      "sha256": "77f029e4c8426be9b18e9e0d9a3471fcf1efcb3b47b5ff53dcddad4f4cfda1a4",
+      "reason": "Windows executable/debug artifact or raw external registry; fingerprint retained"
+    }
+  ]
+}

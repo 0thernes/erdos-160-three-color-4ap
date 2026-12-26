@@ -1,0 +1,9 @@
+palette=2240 checks=279
+palette=1990 checks=578
+palette=1740 checks=889
+palette=1490 checks=1242
+palette=1240 checks=1686
+palette=990 checks=2262
+palette=740 checks=3389
+palette=490 checks=30689
+FINAL original=2490 palette=463 merges=2027 random_checks=92224 terminal_checks=421099 maxclass=64

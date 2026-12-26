@@ -1,0 +1,34 @@
+{
+  "N": 16641,
+  "finite_gate_checks": 8064,
+  "source_APs": 46145493,
+  "source_palette": 16475,
+  "source_sha256": "0593a3e7be90e22dd8e460225922d47f9ec1e0f0ef573a211dc8c85bd8ba7fc9",
+  "witnesses": [
+    {
+      "all_checked": true,
+      "basis": [
+        29201,
+        6840,
+        13896
+      ],
+      "candidate_APs": 38841,
+      "embedding": "id",
+      "equal_pairs": 25609,
+      "palette": 4096,
+      "role_tests": 153654
+    },
+    {
+      "all_checked": true,
+      "basis": [
+        32002,
+        20155
+      ],
+      "candidate_APs": 9004,
+      "embedding": "rep",
+      "equal_pairs": 8871,
+      "palette": 8191,
+      "role_tests": 53226
+    }
+  ]
+}

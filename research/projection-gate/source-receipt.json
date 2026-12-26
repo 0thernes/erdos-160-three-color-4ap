@@ -1,0 +1,8 @@
+{
+  "source_packet_manifest_sha256": "a46aa8c3312a8eb68c8e6b6622fbd1c17bdc7eec2f5736b949336acf3827a57d",
+  "source_member": "color-129-2.txt",
+  "source_member_sha256": "bd392c71bf1eb06367d4153ee961b989629cd20b5a580fed9ee9908978d811c9",
+  "source_repository": "0thernes/erdos-160-three-color-4ap",
+  "source_reconstruction_commit": "10fa57e6dfd90b9a6a45f112895610df9aff85ed",
+  "scope": "exact source-style finite refined palette from prior paired-edge source packet; no new global h or 4c bound."
+}

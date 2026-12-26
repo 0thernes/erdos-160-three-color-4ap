@@ -1,0 +1,1 @@
+Independent mathematical review PASS: exact kernel exclusion and conditional expectations, finite xor sieve and bounded-log scale transfer. Independent exact Python witness reconstruction, complete equal-pair role candidate checks, not unrestricted chromatic or asymptotic improvement. Danil Pokulevskii attribution corrected in public TeX.

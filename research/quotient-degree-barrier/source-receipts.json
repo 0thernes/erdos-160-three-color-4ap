@@ -1,0 +1,42 @@
+{
+  "prior_witness_manifest": "a46aa8c3312a8eb68c8e6b6622fbd1c17bdc7eec2f5736b949336acf3827a57d",
+  "input_files": [
+    {
+      "name": "color-129-2.txt",
+      "sha256": "bd392c71bf1eb06367d4153ee961b989629cd20b5a580fed9ee9908978d811c9"
+    },
+    {
+      "name": "color-257-2.txt",
+      "sha256": "07b44f0b179e605c954ed22588e5df0119a6d0eae335e8399c7ceef4f116c3ce"
+    },
+    {
+      "name": "merged-129-2.txt",
+      "sha256": "ca90469feeb7ed6f9e952782b72938c78f88fd602befac4ea2d1873dbe399512"
+    },
+    {
+      "name": "merged-257-2.txt",
+      "sha256": "0d66c3b6a4afa3ccbe24bdae931f00203889e976ad14034ae9f672948cce4420"
+    },
+    {
+      "name": "lll-129-color.txt",
+      "sha256": "8a7f4329190fd2d06d599dba72f3fcd8e5f1c11882bf4f2167b2bb1be98de992"
+    },
+    {
+      "name": "lll-257-color.txt",
+      "sha256": "b9c2a93e4c3813a6bae63d27f4e27a3b1a7a1b0faa339fd4aea150bc579c04ea"
+    }
+  ],
+  "external_source": {
+    "repo": "PalomarArchive/555tery--palomar-formalization--eba4f302fba2",
+    "commit": "3bba89d23510420d35233921c1bc1a0ac5fd8077",
+    "path": "erdos160-upper/E160Upper/Digits.lean",
+    "git_blob": "cac66cedaca27c65df2adf2b2939b5e1d6a30477"
+  },
+  "catalogue": {
+    "repo": "teorth/optimizationproblems",
+    "commit": "0252d21c8a4dc44298e489a7945e2aa716ed4b7d",
+    "path": "constants/4c.md",
+    "git_blob": "b4e192ea7e37f898b02c1a492a5393810d01c7b4",
+    "sha256": "3f3d9b0ca35139be97e757067f20c2d2efeef9d6493dbab8cfe0c7265063f93f"
+  }
+}

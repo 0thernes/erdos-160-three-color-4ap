@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "members": 7,
+  "replay_counts": {
+    "lookup_collision_AP": 58279,
+    "lookup_instances": 378,
+    "lookup_subsets": 85848,
+    "negative_controls": 3,
+    "permutation_AP": 679,
+    "quadratic_collision_AP": 78386,
+    "quadratic_instances": 400,
+    "quadratic_odd_part": 87120,
+    "source_even_offsets": 126955,
+    "source_odd_radices": 2047
+  },
+  "source_manifest": "f66bdadffa430584f4f1853cb78e4c4eff389c769656e8a8969021a88160bba4"
+}

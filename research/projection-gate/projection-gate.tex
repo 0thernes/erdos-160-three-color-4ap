@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\setlength{\emergencystretch}{3em}
+\title{A finite-field forbidden-subspace certificate for dense Erd\H{o}s 160 palette quotients}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We give an exact linear-projection quotient criterion for any good finite Erd\H{o}s 160 palette whose labels are embedded in a finite vector space. It deduplicates bad-event constraints globally as forbidden subspaces of dimension one or two; it uses neither a bound on maximum event degree nor on triangle-shadow degeneracy. A union bound and conditional expectations give an explicit sufficient projection dimension, and an exact kernel characterization enables direct construction. Two finite examples on an existing source-style radix-129 coloring are certified by independent enumeration. They are not optimal or new global bounds.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 15A03.\quad\textbf{Keywords:} arithmetic progressions, palette quotient, finite vector spaces, linear projection.
+\section{Exact criterion}
+A good coloring of $[N]$ gives at least three distinct labels on every proper integer four-term arithmetic progression (4AP). Write $P$ for its realized palette, and inject it into a vector space $V=\mathbb F_p^s$ at any prime $p$, via $e:P\hookrightarrow V$. A linear projection $L:V\to\mathbb F_p^k$ produces a quotient color $L(e(c(x)))$. This is allowed to merge across all original base labels.
+
+For every 4AP whose original label set has size three, include the line spanned by each of the three nonzero pair differences of embedded labels. For every 4AP whose original label set $S$ has size four, enumerate all seven unordered bipartitions $S=A\dot\cup B$ into nonempty blocks. Include the subspace spanned by all differences between labels within either block, equivalently differences from one fixed representative per block to the other members of that block. Remove all duplicate subspaces globally. Denote by $\mathcal U_i$ the resulting family of distinct dimension-$i$ subspaces, and $a_i=|\mathcal U_i|$, for $i=1,2$. No zero-dimensional subspaces arise because the embedding is injective; every four-label bipartition has exactly two generating differences.
+\begin{theorem}[Exact kernel exclusion]
+The quotient is good if and only if $U\not\subseteq\ker L$ for all $U\in\mathcal U_1\cup\mathcal U_2$.
+\end{theorem}
+\begin{proof}
+For a size-three original set, fewer than three quotient labels are equivalent to some pair having zero projected difference. For a size-four original set, having at most two quotient labels is equivalent to being constant on the two blocks of some nontrivial bipartition; in the one-label case any bipartition works. Constancy on both blocks is exactly vanishing of the generating differences. Thus a bad progression is equivalent to containing one recorded forbidden subspace in the kernel. Deduplication preserves the equivalence.
+\end{proof}
+The criterion is an alternative to counting local constraint degrees. It depends on the embedding $e$; arbitrary embeddings can encode arbitrary quotient maps with enough dimensions, so optimizing without an actual structural embedding is not itself a proof of compression.
+
+\begin{theorem}[Global subspace count certificate]
+If
+\[
+ a_1p^{-k}+a_2p^{-2k}<1,
+\tag{1}
+\]
+there exists a good projected quotient with at most $p^k$ colors. A deterministic conditional-expectation choice of rows of $L$ attains this guarantee.
+\end{theorem}
+\begin{proof}
+Choose each of $k$ rows independently uniformly from the dual vector space $V^*$. For a fixed dimension-$i$ subspace $U$, a row annihilates it with probability $p^{-i}$ (the annihilator has codimension $i$). Thus the expected number of forbidden subspaces contained in the kernel is $a_1p^{-k}+a_2p^{-2k}<1$; nonnegativity and integrality imply some choice gives zero. For deterministic choice, after $j$ rows retain the subspaces not yet eliminated and assign weight $p^{-i(k-j)}$ to each dimension-$i$ survivor. Averaging over all possible next rows leaves the expected sum unchanged, since a survivor persists with probability $p^{-i}$ and its next weight is multiplied by $p^i$. Choose a row with sum no greater than this average. After $k$ choices the sum is the actual integer number of surviving forbidden spaces, still below one and hence zero. This is an existence algorithm, without any claim of efficient enumeration of a huge dual space.
+\end{proof}
+Equivalently one may find any subspace $K\subseteq V$ containing no forbidden subspace, then color by cosets of $K$ using at most $p^{s-\dim K}$ labels. This is an exact optimization formulation for the given embedding, not necessarily an optimum over unrestricted colorings. Candidate $K$ can be built by adjoining independent vectors while testing actual 4AP collisions. A linear map with a kernel avoiding the forbidden lines need not avoid the forbidden planes, so checking only lines is insufficient unless $\dim K\le1$. Distinct dimension-two subspaces need not be enumerated if every actual AP is checked directly.
+
+In characteristic two, a four-distinct-label set contributes a rank-one forbidden subspace exactly from a two-pair bipartition whose two pair xor differences agree. The singleton/triple bipartitions always span a plane, because their two nonzero differences are distinct in $\mathbb F_2$. All three two-pair bipartitions have equal respective xor differences when the sum of the four label vectors is zero; otherwise each spans a plane. This yields an exact cheap line sieve.
+\section{Actual source-style finite witness}
+We reuse the exact radix-$129$, two-digit refined coloring from \cite{paired}, whose full source box has $N=16641$, with 16,475 realized labels and original label-index order as in the attached source file. Its labels retain the source stamps and raw norm with the finite paired-edge repair. The original is checked by exact full enumeration: 833 three-label and 46,144,660 four-label APs, totaling 46,145,493. Two injective embeddings of its labels into $\mathbb F_2^{15}$ are tested: their original consecutive IDs, and the integer index of the first occurrence of each label.
+\[
+\begin{array}{lrrr}
+ \text{Embedding}&\text{Forbidden lines}&\dim K&\text{Actual quotient labels}\\\hline
+ \text{Consecutive IDs}&13253&3&4096\\
+ \text{First occurrence}&10308&2&8191
+\end{array}
+\]
+The explicit xor bases for $K$ are $(29201,6840,13896)$ and $(32002,20155)$ respectively, where integers denote their binary vectors. These are finite search outcomes, with no optimality assertion. Both quotient vectors are stored exactly. The full enumeration verifier tested the successful candidates against every original AP. Independently, the attached Python verifier enumerates each equal-quotient-color vertex pair and all six possible assignments to increasing roles in a four-term progression. For pair $x<y$ at roles $i<j$, the step must be $(y-x)/(j-i)$ and the start $x-i(y-x)/(j-i)$, so at most one proper integer AP is possible. Every bad AP contains an equal-color pair; the resulting candidate list is complete. This independently checks 38,841 and 9,004 distinct APs for the respective witnesses and rejects any with fewer than three quotient colors. The same logic is checked against 8,064 small exhaustive label-set and linear-map instances.
+
+These quotients are weaker than the prior unrestricted local-lemma-based finite quotient of 2,490 actual labels on this same source. They show that actual non-refinement linear merging can succeed even though earlier sparse-degree and degeneracy approaches have barriers; they do not improve the finite or asymptotic global record.
+\section{Scale-transfer target and limitations}
+If along scales $N_j\to\infty$ with bounded $\log N_{j+1}/\log N_j$ one could construct good palette embeddings with $k_j\log p_j=o(\sqrt{\log N_j})$ by this kernel criterion, the quotients would give $h(N_j)\le p_j^{k_j}$ and imply the zero Tao 4c coefficient. Indeed restricting any color class to the first half of $[N_j]$ produces a 3AP-free set: every proper 3AP there extends right to a proper 4AP inside $[N_j]$. Thus at least one class in the first half has size at least $\lfloor N_j/2\rfloor/p_j^{k_j}$. For an arbitrary large $N$, take the least $j$ with $N_j\ge2N$ along increasing scales. Put $M_j=\lfloor N_j/2\rfloor\ge N$. Partition $[M_j]$ into $\lceil M_j/N\rceil\le2M_j/N$ intervals of length at most $N$, and translate the richest intersection into $[N]$. Its size is at least $N/(2p_j^{k_j})$. Since $N_{j-1}<2N$, bounded log-scale ratio preserves an exponent of order $o(\sqrt{\log N})$. No such scalable embedding or kernel sequence has been established. A source-specific reflected-AP obstruction additionally rules out using merely small quadratic digit-score images as the full intermediate signature; the arbitrary label embedding used here is not a small digit-polynomial signature. The correct open target is global forbidden-subspace compression or direct kernel avoidance in a genuinely coupled embedding, not small local degrees, nor a claim that a dense graph has high chromatic number.
+
+\section{Evidence and attribution}
+The proof is elementary linear algebra and finite counting; no new Lean proof or Palomar registration is claimed. The attached Rust and Python controls and exact source vectors are reproducible. AI assistance supported derivation, typesetting and exact computations. Prior registered source work retains its original attribution.
+
+\begin{thebibliography}{9}
+\bibitem{paired} A. S. Donahue, \emph{Erd\H{o}s 160: realized base-label barriers and non-Cartesian paired-edge compression}, source packet dated December 26, 2026, SHA-256 manifest a46aa8c3312a8eb68c8e6b6622fbd1c17bdc7eec2f5736b949336acf3827a57d. Earlier source-bound reconstruction: \href{https://github.com/0thernes/erdos-160-three-color-4ap/tree/10fa57e6dfd90b9a6a45f112895610df9aff85ed}{immutable repository commit}.
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}; source digit stamp at archived commit 3bba89d23510420d35233921c1bc1a0ac5fd8077.
+\end{thebibliography}
+\end{document}

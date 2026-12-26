@@ -1,0 +1,51 @@
+{
+  "source_packet": "Dot-Erdos160-TriangleShadow-Degeneracy-2026-12-26/sealed",
+  "source_manifest_sha256": "eb4d821732c6fa84a8e676dbc494e207cf00bd13c9390aa1161134e7fd4f3f13",
+  "original_members": {
+    "README.md": "007612c5a957791fab1f9176b9a86611e0f205b32642d6a7b8f69167327ea81a",
+    "result.json": "d1be41238ddb2a5475e7194db5ebc653a1068892e3d7132614334feddab85f2f",
+    "source-receipts.json": "01007c16bd5373ad0f738eec4d9f1cd52c2cab7cfc2ca65f4cc8fa93ca61e455",
+    "triangle-shadow.pdf": "cf918b0a0013128eb87746d4138648e1a3bcc91c3130ab384e9c2bc25d138f52",
+    "triangle-shadow.tex": "c9be4de9de461096b9b26bac8b6715a82171124a174dcd8a102c8b6212b5f2ef",
+    "verify.py": "8dd7facb409ca649c499d4020469c4ce540c74201082cef85e5a64230e53e877"
+  },
+  "public_mapping": [
+    {
+      "member": "README.md",
+      "original_sha256": "007612c5a957791fab1f9176b9a86611e0f205b32642d6a7b8f69167327ea81a",
+      "public_sha256": "0f542010bb04fa25c4c758fab790468d66eef7b5f21d0fbf12525dddbe421c5a",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "result.json",
+      "original_sha256": "d1be41238ddb2a5475e7194db5ebc653a1068892e3d7132614334feddab85f2f",
+      "public_sha256": "e968783f936a08f0ba11427bf5be3eab84ef70de659300da551b9eb1a3d0c08b",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "source-receipts.json",
+      "original_sha256": "01007c16bd5373ad0f738eec4d9f1cd52c2cab7cfc2ca65f4cc8fa93ca61e455",
+      "public_sha256": "d0f2f9ec4806eef5b98b429b0b513a48acbe4ff10bef58acf968f20492a7ee0b",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "triangle-shadow.pdf",
+      "original_sha256": "cf918b0a0013128eb87746d4138648e1a3bcc91c3130ab384e9c2bc25d138f52",
+      "public_sha256": "cf918b0a0013128eb87746d4138648e1a3bcc91c3130ab384e9c2bc25d138f52",
+      "change": "exact original bytes"
+    },
+    {
+      "member": "triangle-shadow.tex",
+      "original_sha256": "c9be4de9de461096b9b26bac8b6715a82171124a174dcd8a102c8b6212b5f2ef",
+      "public_sha256": "6aeb3d29807e048c2306127c7d81ea8d9f0411669f9ddb678a52e0dc259d1f87",
+      "change": "LF/BOM normalization only"
+    },
+    {
+      "member": "verify.py",
+      "original_sha256": "8dd7facb409ca649c499d4020469c4ce540c74201082cef85e5a64230e53e877",
+      "public_sha256": "4c14d38edc8ae8d4d4b5e54a338e0c096bdfc4103d574d7b724fc24f7f492870",
+      "change": "LF/BOM normalization only"
+    }
+  ],
+  "omitted": []
+}

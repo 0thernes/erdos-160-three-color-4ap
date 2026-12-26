@@ -1,0 +1,32 @@
+[
+  {
+    "N": 16641,
+    "accepted_atom_moves": 17486,
+    "base_sha256": "0593a3e7be90e22dd8e460225922d47f9ec1e0f0ef573a211dc8c85bd8ba7fc9",
+    "eliminated_classes": 323,
+    "final_palette": 140,
+    "final_sha256": "7a0c1fb4bd8fdb34db6aa539678398105442f185cce51d6d5596582212c98117",
+    "initial_palette": 2490,
+    "initial_sha256": "8a7f4329190fd2d06d599dba72f3fcd8e5f1c11882bf4f2167b2bb1be98de992",
+    "merge_palette": 463,
+    "merge_sha256": "efc3b5b0d3871198f9c821094c6d251a1f2f85cd6e0cf1480dc1b716b962138e",
+    "merges": 2027,
+    "q": 129,
+    "source_atoms": 16475
+  },
+  {
+    "N": 66049,
+    "accepted_atom_moves": 81584,
+    "base_sha256": "777a041a8a5d58ec0ca945266abad043d607e1a05b9843f02f074df8fe9815c0",
+    "eliminated_classes": 828,
+    "final_palette": 272,
+    "final_sha256": "7f2a1256a18169b504cabeef8c94edae00fdcc5c36f3ccc3c77bf439be9052f3",
+    "initial_palette": 5026,
+    "initial_sha256": "b9c2a93e4c3813a6bae63d27f4e27a3b1a7a1b0faa339fd4aea150bc579c04ea",
+    "merge_palette": 1100,
+    "merge_sha256": "ac90c9485c73484cac642c30e67184b0db9562bae710cbc0430142dac3f24a05",
+    "merges": 3926,
+    "q": 257,
+    "source_atoms": 64961
+  }
+]
