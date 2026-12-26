@@ -1,0 +1,10 @@
+N=16641 K=139 AP3=1960414 AP4=44185079 total=46145493 pair_count=989141 role_checks=5934846 equal_APs=1960414 frozen_vertices=438 classes_with_frozen=138 all_lists_match=true
+N=16641 K=138 AP3=1974850 AP4=44170643 total=46145493 pair_count=996484 role_checks=5978904 equal_APs=1974850 frozen_vertices=527 classes_with_frozen=138 all_lists_match=true
+N=66049 K=265 AP3=16327622 AP4=710717754 total=727045376 pair_count=8203074 role_checks=49218444 equal_APs=16327622 frozen_vertices=658 classes_with_frozen=243 all_lists_match=true
+N=66049 K=264 AP3=16390592 AP4=710654784 total=727045376 pair_count=8234485 role_checks=49406910 equal_APs=16390592 frozen_vertices=737 classes_with_frozen=246 all_lists_match=true
+N=66049 K=263 AP3=16454791 AP4=710590585 total=727045376 pair_count=8266884 role_checks=49601304 equal_APs=16454791 frozen_vertices=832 classes_with_frozen=248 all_lists_match=true
+N=66049 K=262 AP3=16520826 AP4=710524550 total=727045376 pair_count=8300134 role_checks=49800804 equal_APs=16520826 frozen_vertices=944 classes_with_frozen=252 all_lists_match=true
+N=66049 K=261 AP3=16587515 AP4=710457861 total=727045376 pair_count=8333880 role_checks=50003280 equal_APs=16587515 frozen_vertices=1051 classes_with_frozen=254 all_lists_match=true
+N=66049 K=260 AP3=16655211 AP4=710390165 total=727045376 pair_count=8368425 role_checks=50210550 equal_APs=16655211 frozen_vertices=1179 classes_with_frozen=258 all_lists_match=true
+N=66049 K=259 AP3=16724034 AP4=710321342 total=727045376 pair_count=8403370 role_checks=50420220 equal_APs=16724034 frozen_vertices=1314 classes_with_frozen=258 all_lists_match=true
+N=66049 K=258 AP3=16793259 AP4=710252117 total=727045376 pair_count=8438668 role_checks=50632008 equal_APs=16793259 frozen_vertices=1496 classes_with_frozen=258 all_lists_match=true

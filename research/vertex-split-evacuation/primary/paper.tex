@@ -1,0 +1,55 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\title{Exact vertex-split evacuation of a color class in good four-progression colorings}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\ORCID 0009-0006-8168-9648}
+\date{26 December 2026}
+\begin{document}\maketitle
+\begin{abstract}
+For a coloring of $[N]$ in which every proper four-term arithmetic progression uses at least three colors, we characterize exactly when one specified color class can be deleted by arbitrary pointwise reassignment into the other colors while all outside points stay fixed. The finite constraint system has only unary exclusions and binary forbidden rectangles. Applying it to two prior full-interval witnesses yields actual palettes of size 138 on $[16641]$ and 258 on $[66049]$, improving our previous internal 139 and 265 witnesses. Exact independent full AP scans and per-class frozen-vertex certificates accompany the construction. The latter prove local impossibility of further single-class deletion in these exact maps, not a lower bound on the unrestricted coloring number.
+\end{abstract}
+\section{Exact local constraint theorem}
+Let $h(N)$ be the least number of colors in a coloring $c:[N]\to[K]$ for which each proper 4AP $(a,a+d,a+2d,a+3d)$, $d>0$, has at least three distinct colors. Fix a color $r$ and its entire nonempty class $S=c^{-1}(r)$. We seek $\ell:S\to[K]\setminus\{r\}$, leaving $c$ unchanged on $[N]\setminus S$. The actual class may be split arbitrarily; no source atom, norm-level label, coordinate pairing or product factor is preserved.
+
+\textbf{Theorem.} For each $x\in S$, remove from its allowed list $L_x$ both colors $s,t$ whenever a proper AP containing $x$ has exactly one point in $S$ and its other three points use exactly two distinct colors $s,t$. For each two-point pair $x,y\in S$ occurring in a proper AP whose other two points have colors $s,t$, forbid the rectangle
+\[
+(\ell(x),\ell(y))\in\{s,t\}\times\{s,t\}.
+\tag{1}
+\]
+Here $s\ne t$ automatically. Then the class can be evacuated if and only if this finite list/binary constraint system is satisfiable.
+
+\textit{Proof.} Every old AP has three or four labels. Thus it contains at most two points of $S$; three occurrences of $r$ would have given at most two old labels. An AP with no point of $S$ is unchanged. With one such point, if the other three labels are distinct no new color can destroy their three-label property. Otherwise the remaining labels are exactly two, so the new color must differ from both, exactly the list exclusion. With two points of $S$, their other two labels are distinct. The new four labels involve only these two colors exactly when both changed colors lie in their two-element set, and have at least three otherwise. This is (1). These exhaustive cases prove necessity and sufficiency.\hfill$\square$
+
+A four-label old AP imposes no restriction in any single-class evacuation. A three-label old AP has exactly one equal pair, with duplicate color $r'$ and singleton colors $s,t$. For deletion of $s$ at its unique point, it forbids $r',t$; for deletion of $t$, it forbids $r',s$; for deletion of $r'$, it imposes one rectangle. Thus a single whole-interval AP scan computes every class's unary exclusions. Alternately enumerate every unordered equal-color vertex pair and each of its six increasing AP position pairs. The step is forced if integral, the start is then forced, and check endpoints $1\le a$ and $a+3d\le N$. Every old three-label AP is enumerated exactly once, and no four-label AP contributes. This provides an independent index-order replay of the lists.
+
+For a selected class, one-hot variables $X_{x,u}$ for $u\in L_x$ yield exactly-one clauses per point. For each rectangle, include $\neg X_{x,u}\lor\neg X_{y,v}$ for $u\in L_x\cap\{s,t\}$, $v\in L_y\cap\{s,t\}$. Empty intersections create no clauses. This is an exact SAT reduction, not a randomized heuristic. If every list has at most two elements, one variable per two-element list reduces the constraints to 2-SAT (singleton lists constants), and each forbidden pair is a binary clause or a forced/constant condition. General larger lists need not have this simplification.
+
+\section{Actual whole-interval improvements}
+The source maps are our previously published internal finite witnesses at exact repository revision
+\begin{center}\texttt{924e273346d6f80a0c8604c193061ffe5d913a0b}.\end{center}
+They are copied byte-for-byte and pinned. For $N=16641$, the old 139-label map has 438 frozen vertices but one class without a frozen vertex. Its label91 (zero-based) has 115 points. Its exact SAT instance has 889 Boolean variables, 5690 clauses, 13476 two-point APs and 13447 distinct rectangle products, of which 133 binary clauses are nonvacuous under the actual unary lists. A complete reassignment deletes this class, yielding a normalized 138-label coloring. The next unary scan finds every class frozen.
+
+For $N=66049$, start at the previous 265-label map. A bounded sequence of seven successful exact evacuations deletes current zero-based classes (after canonical renumbering at each step):
+\[
+241,149,139,198,251,187,17.
+\]
+The changed point counts are respectively
+\[
+238,241,245,247,247,250,268.
+\]
+Each step changes only the selected color class, then renumbers all labels bijectively. The final actual map has 258 colors. Every intermediate map is reproducible from the recorded point reassignment, and all maps pass an independent full proper AP scan and equal-pair role census. Thus
+\[
+\boxed{h(16641)\le138,\qquad h(66049)\le258.}
+\]
+These improve only the cited internal finite witnesses. They do not establish the optimum of either unrestricted problem, an asymptotic improvement, a cyclic coloring, or a Cartesian paired-subbox result. In particular no tensor product or all-$N$ transfer is inferred.
+
+\section{Frozen obstruction for the exact final maps}
+If $L_x=\varnothing$ in a class $S$, deleting that class is impossible with all outside points fixed, even with arbitrary simultaneous splitting of all its other vertices. Explicitly, for every alternative label $t\ne c(x)$, a proper AP contains $x$ as its unique point in $S$ and its other three colors are exactly two including $t$. Recoloring $x$ to $t$ would leave only two labels regardless of assignments elsewhere in $S$. Such an AP is an exact local witness.
+
+For each final label choose one frozen point and record one start and step for each alternative label. These finite certificates contain $138\cdot137=18906$ and $258\cdot257=66306$ rows. They replay simply by the actual four integer positions and original final colors; no solver or search required. Every class has such a proof, so no single entire class can be deleted while maintaining all current outside colors fixed. This does not rule out coordinated changes in multiple classes, an entirely different coloring with fewer labels, or a nonlocal construction.
+
+\section{Reproducibility and scope}
+The public-safe archive includes the exact old and new maps, eight move witnesses, per-step hashes and SAT discovery receipts, independent finite verification code, and explicit frozen certificates. The portable replay needs only Python and Rust; the SAT solver is not required to check any declared mathematical result. Its optional discovery script is separate. No new Lean declaration, external acceptance, priority, or global upper/lower asymptotic claim.
+
+MSC2020: 05C15, 05D10, 11B25.
+\end{document}

@@ -1,0 +1,21 @@
+{
+  "repo": "0thernes/erdos-160-three-color-4ap",
+  "commit": "924e273346d6f80a0c8604c193061ffe5d913a0b",
+  "source_paths": {
+    "multi-129.txt": {
+      "path": "research/mobility-multiclass/multiclass-support/multi-129.txt",
+      "sha256": "e8ab1e94b54b9d037d535a081c7036378621f995864ac67129b66d47cfaee28c",
+      "copy": "initial-multi-129.txt",
+      "git_blob": "c524045e2a05a75195714cd37dc39f41acaa664e",
+      "bytes": 53363
+    },
+    "multi-257.txt": {
+      "path": "research/mobility-multiclass/multiclass-support/multi-257.txt",
+      "sha256": "7faef8bda863012717e2d08d3335a709accf558bf9219e7d574ae178acd617b1",
+      "copy": "initial-multi-257.txt",
+      "git_blob": "2e82637dd464e04628791d07d17c49bb8778ef91",
+      "bytes": 236728
+    }
+  },
+  "scope": "exact original already public whole-interval witnesses, no protected external data"
+}

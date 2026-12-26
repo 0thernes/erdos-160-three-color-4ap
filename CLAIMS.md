@@ -132,3 +132,13 @@ Prior ternary additive D<=7 and fixed-summary D12/fixed-table D9 obstructions re
 
 - [Fixed duplicated old affine-half gate layers](research/duplicate-layer-gate/README.md), manifest `214b0d3d51127be3a87bd0652a188b969ab85d4bef7e4d163f5d44183a1e480b`: D5 constant-root nonlinear table admits no D6 extension preserving its old gate vectors in both new mask layers with constant full root. Arbitrary new coordinate gate bits, merged constants and completely nonlinear complementary splits are allowed in this interface. Crossed conditional-edge triangle forces lower bit one; outgoing one-sided witness contradicts it. All54 motifs,3456 local merged-half assignments and13824 proper physical APs independently checked. Not arbitrary D6 ternary impossibility.
 - [Quantitative shadows, rich rows and reduced diagram](research/ternary-quantitative-rich/README.md), manifest `8a4c7a469d0b78791b2ead2cb702295324a1a0e173140f8934590243ae5aa4c1`: odd labeled dependency diagram gives equality mass k*sum e>=1, reduced diagram improves to (k-1)*sum e>=1, with strict robust shadow threshold 1/[K(K-1)]. Rootconstant full paired ternary weighted min-endpoint mass >=binom(D,5)/16 and unweighted >=D(D-1)/320; separate distinct missed-edge count >= r*binom(q+1,2)+(4-r)*binom(q,2) for D=4q+r. Any nonconstant row with >1/4 always-cut directions has unique gate/even equality density >=1/2. Strict >3/8 richness across nonconstant rows gives affine-half/binary reduction, not at boundary. Even in-span mass >=1/r for even shortest representation length r, not outside span. Exact primary and three second-review replays. No universal ternary dimension/current rate/global h(N) or 4c result, no new Lean.
+
+## Whole-interval vertex-split evacuation development
+
+| Claim | Scope |
+|---|---|
+| h(16641) ≤ 138; h(66049) ≤ 258 | Exact ordinary proper 4AP good4 maps; eight full-class vertex-split moves from prior own internal139,265. Two independent exact scans and all intermediate bytes verified. Finite internal improvement, no best-known/global rate claim. |
+| Frozen local single-class deletion | Each class in both exact final maps has one vertex whose every alternative label violates a witnessed 4AP with no other vertex of that class, outside fixed. Explicit18,906 and66,306 certificates. No arbitrary simultaneous multi-class or global lower-bound result. |
+| Exact local constraint theorem | Unary exclusions and binary forbidden rectangles necessary/sufficient for split evacuation; 2-SAT only when all lists have size≤2. No new Lean. |
+
+See [exact proof and portable receipts](research/vertex-split-evacuation/README.md).

@@ -142,3 +142,9 @@ for packet_name, packet_hash, member_count in (('duplicate-layer-gate', '214b0d3
     subprocess.run([sys.executable, str(packet / "replay-all.py")], check=True)
     for name, expected in rows.items():
         assert hashlib.sha256((packet / name).read_bytes()).hexdigest() == expected
+
+# Whole-interval finite vertex-split evacuation, primary and independent replay.
+packet=root/"research"/"vertex-split-evacuation"
+assert hashlib.sha256((packet/"MANIFEST.sha256").read_bytes()).hexdigest()=="bc3ac1cf52aaf5a60492dba92db037e0184966cf0a733bdf7b45466446f5b6e7"
+assert len((packet/"MANIFEST.sha256").read_text().splitlines())==44
+subprocess.run([sys.executable,"-B",str(packet/"replay-all.py")],check=True)

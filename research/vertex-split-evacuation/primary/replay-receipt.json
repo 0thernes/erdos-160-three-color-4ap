@@ -1,0 +1,16 @@
+{
+  "portable_replay_exit": 0,
+  "maps": 10,
+  "all_AP_checks_each_direct_scan": 5908653994,
+  "frozen_certificate_rows": {
+    "138": 18906,
+    "258": 66306
+  },
+  "full_final_maps_sha256": {
+    "138": "22e6bc76ec7f2145fc5921e9d17f946822f6e8c510540909cab152f6406bd1b4",
+    "258": "07b8b186ef34aa39a23dafb2ac5828b59ed9aff015cb0ee5c32c3414f461d120"
+  },
+  "all_unary_masks_match": true,
+  "optional_solver_required_for_replay": false,
+  "scope": "whole interval finite constructions, no global or priority; single-class frozen obstruction for fixed outside labels only"
+}

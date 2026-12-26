@@ -1,0 +1,18 @@
+{
+  "n": 66049,
+  "k": 260,
+  "target": 187,
+  "vertices": 250,
+  "pair_APs": 62450,
+  "distinct_binary_products": 62353,
+  "variables": 2673,
+  "clauses": 24647,
+  "active_binary_clauses": 341,
+  "sat": true,
+  "solver_stats": {
+    "restarts": 1,
+    "conflicts": 0,
+    "decisions": 2396,
+    "propagations": 2674
+  }
+}
