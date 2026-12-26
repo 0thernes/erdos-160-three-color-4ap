@@ -1,0 +1,5 @@
+width2 safe configurations 10 edges 20 max horizon 2 witness [((0, 0), (0, 0), (0, 0), (1, 0)), ((0, 1), (0, 1), (1, 0), (1, 0))]
+stationary 2 {1: 64, 2: 192}
+stationary 3 {1: 144, 2: 600, 4: 168, 3: 384}
+{'permutation_interval_controls': 64, 'group_interval_controls': 64, 'class2_pairs': 64, 'class1_pairs': 25}
+PASS exact finite-state controls; analytic architecture lower, no unrestricted optimum

@@ -1,0 +1,4 @@
+glue 1 total 243 core 231 left 27 right 30
+glue 2 total 59049 core 53361 left 729 right 900
+hedge compatible pairs 64
+PASS exact core hedge and pruning tensorization; full extension unresolved

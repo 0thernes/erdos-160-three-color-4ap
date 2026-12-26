@@ -1,0 +1,21 @@
+{
+  "status": "PASS fixed-copy sign-linear nonextension",
+  "primary_manifest": "1d5de0c337f86158b69234be840e26fb8d94451b3e5e2beaa822f4ddb62ef8b5",
+  "source_members": 9,
+  "cnf_sha256": "78079fb48ed162b5a8eac5ff3bdff169b7528708eb723ddc011b0104e5eaed34",
+  "archive_sha256": "6a4bd688d1b2b5a76e1225d91cf7e691ffdc06f6519ae59033f811e9056ded27",
+  "raw_sha256": "3c416f16b261db5a28bbaeae8b551b2679312a9cd25a656e4c2cdfdb583b70c8",
+  "original_edges": 59049,
+  "core_left": 729,
+  "core_right": 900,
+  "core_edges": 53361,
+  "independent_prune_rounds": 1,
+  "literal_symmetry_clauses": 64764,
+  "anchor_unit": -3,
+  "cnf_clauses": 64765,
+  "rup_additions": 140562,
+  "skipped_deletions": 121576,
+  "empty_line": 262138,
+  "isolated_replay_seconds": 31.22,
+  "unrestricted_d11": "NOT CLAIMED"
+}

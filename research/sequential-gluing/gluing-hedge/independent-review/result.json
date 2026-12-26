@@ -1,0 +1,23 @@
+{
+  "status": "PASS scoped math",
+  "source_manifest": "e5639ed5fde15d844b954101ed5126b7286454ed846a7c24256acb4ff3293479",
+  "source_members": 3,
+  "independent_one_copy_assignments": 128,
+  "independent_one_copy_solutions": 0,
+  "independent_hedge_pairs": 64,
+  "base_core": [
+    27,
+    30,
+    231
+  ],
+  "product_core": [
+    729,
+    900,
+    53361
+  ],
+  "synchronous_rounds": [
+    1,
+    1
+  ],
+  "full_extension": "UNKNOWN"
+}

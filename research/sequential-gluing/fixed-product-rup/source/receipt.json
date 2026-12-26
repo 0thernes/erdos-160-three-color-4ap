@@ -1,0 +1,17 @@
+{
+  "raw_proof_sha256": "3c416f16b261db5a28bbaeae8b551b2679312a9cd25a656e4c2cdfdb583b70c8",
+  "raw_proof_bytes": 33342541,
+  "archive_sha256": "6a4bd688d1b2b5a76e1225d91cf7e691ffdc06f6519ae59033f811e9056ded27",
+  "archive_bytes": 9630344,
+  "cnf_sha256": "78079fb48ed162b5a8eac5ff3bdff169b7528708eb723ddc011b0104e5eaed34",
+  "cnf_bytes": 948481,
+  "clauses": 64765,
+  "variables": 8192,
+  "proof_lines": 262138,
+  "rup_additions": 140562,
+  "skipped_deletions": 121576,
+  "empty_clause_line": 262138,
+  "generator_solver": "Glucose3 (proof logging)",
+  "independent_checker_1": "standalone Rust watched-literal unit propagation PASS",
+  "independent_checker_2": "Minisat22 unit propagation only PASS"
+}

@@ -76,3 +76,10 @@ Exact h asymptotics and sub-sqrtlog construction remain open. No new release or 
 - Direction-only cubic discrepancy, five-coordinate bit construction, block-separable compression barriers, and direct bounded-degree sign-linear sharpness r=1,2,3 are restricted paired comparable-mask AP results.
 - Full-box actual palette amplification assumes norm-level separable exact/injectively recoded group scores and complete spheres; no selected subfibre or lossy-recoding claim.
 - Five reviewed exact finite certificates; no unrestricted good4, global h(N), 4c, Lean or new external acceptance.
+
+## Sequential-state and fixed-summary gluing development
+
+- Sequential-state bounds require the stated stationary/nonstationary group or permutation and output assumptions.
+- One-copy local core UNSAT; all 64 two-copy hedge pairs pass. Tensor pruning does not imply tensor UNSAT.
+- Fixed sign-linear product gluing CNF 64765 clauses, 140562 RUP; nonlinear fixed-summary readout CNF 63189 clauses, 95842 RUP; exact empty clauses and invalid-proof controls.
+- Nonlinear readout necessity established by 23424 concrete source AP injection gadgets and independent ordered replay. No unrestricted D11, full good4, h(N) or 4c claim.

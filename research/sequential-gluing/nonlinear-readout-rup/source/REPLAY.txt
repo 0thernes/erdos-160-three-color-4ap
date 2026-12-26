@@ -1,0 +1,15 @@
+{'injective_masks': 976, 'actual_one_sided_AP_checks': 23424, 'core_left': 721, 'core_right': 876, 'core_edges': 52009, 'clauses': 63189}
+PASS exact actual injectivity gadgets, independent CNF clause multiset and symmetry
+checked 10000
+checked 20000
+checked 30000
+checked 40000
+checked 50000
+checked 60000
+checked 70000
+checked 80000
+checked 90000
+EMPTY verified at line 171179: 95842 RUP additions, 75337 skipped deletions, 63189 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+PASS negative invalid-proof control rejected
+PASS archived proof exact and independent encoding/RUP verification

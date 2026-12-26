@@ -1,0 +1,15 @@
+{
+  "raw_proof_sha256": "c37d390e53bef0f54e166898bb73e3037b16a19b63b9c24aa167e12e0b12269f",
+  "raw_proof_bytes": 20690168,
+  "archive_sha256": "a3205763aa3b04045e616dab36f0d395bf51d6a4c5f3ae6f3ef545973313a296",
+  "archive_bytes": 5954388,
+  "cnf_sha256": "561a80bc6c0019f9c2506731e0d0aee8f3eadee36953ee96909c593f24dac3cf",
+  "cnf_bytes": 926016,
+  "clauses": 63189,
+  "variables": 8192,
+  "proof_lines": 171179,
+  "rup_additions": 95842,
+  "skipped_deletions": 75337,
+  "empty_clause_line": 171179,
+  "generator_solver": "Glucose3 proof logging"
+}

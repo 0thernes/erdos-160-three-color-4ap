@@ -1,0 +1,10 @@
+{
+  "status": "PASS scoped mathematical",
+  "source_manifest": "62a8e8a2fc1576a3b64c2e1c58dc9f40ee1e6f06fb3b1fbd860ebc2051a8e9f8",
+  "source_members": 3,
+  "unquotiented_width2_configs": 10,
+  "unquotiented_width2_edges": 20,
+  "max_horizon": 2,
+  "independent_class3_pairs": 4096,
+  "primary_replay": true
+}

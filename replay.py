@@ -63,3 +63,5 @@ subprocess.run([sys.executable, str(root / "research" / "reverse-refinement" / "
 subprocess.run([sys.executable, str(root / "research" / "norm-pair-conflict" / "replay.py")], check=True)
 
 subprocess.run([sys.executable, str(root / "research" / "mask-architecture" / "replay.py")], check=True)
+
+subprocess.run([sys.executable, str(root / "research" / "sequential-gluing" / "replay.py")], check=True)

@@ -1,0 +1,15 @@
+{
+  "primary": "9991a7d931896ebb8503ff80025f85f700650c10625101f54baeb26623519f23",
+  "source": "ce85e6fc33dae6f7c1065a897f546065369a68acddd987d030ef0c146f92477a",
+  "independent_ordered_gadgets_base11": 46848,
+  "injective_masks": 976,
+  "core": [
+    721,
+    876,
+    52009
+  ],
+  "clauses": 63189,
+  "rup": 95842,
+  "final_empty": 171179,
+  "isolated_replay_exit": 0
+}

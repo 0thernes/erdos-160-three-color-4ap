@@ -36,3 +36,7 @@ The scale-chain structure by itself does not bound the chromatic costs of classw
 
 ## Mask architecture scope clarification
 The former direction-only cubic bound does not exclude general mask-dependent labels; the five-coordinate sign-linear example escapes that interface. The present bounded-degree and factorized-block lower bounds are scoped method obstructions, not unrestricted mask-dependent or global lower bounds. No conclusion extends to arbitrary growing-degree global nonlinear labels. No prior frozen publication changes.
+
+## Sequential and gluing scope clarification
+
+The two-copy local hedge is not a full extension. Both later UNSAT proofs concern fixed D5-bit summaries only; the stronger arbitrary nonlinear readout is still denied access to other old signs and assumes at most four labels across extra signs per fixed full mask. No unrestricted D11/global lower bound is claimed. Historical prior packet statements remain unchanged.

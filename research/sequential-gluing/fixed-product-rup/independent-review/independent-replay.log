@@ -1,0 +1,20 @@
+PASS independent synchronous source/core regeneration, exact clause multiset, block-swap anchor symmetry
+{'clauses': 64765, 'left': 729, 'right': 900, 'edges': 53361, 'variables': 8192}
+checked 10000
+checked 20000
+checked 30000
+checked 40000
+checked 50000
+checked 60000
+checked 70000
+checked 80000
+checked 90000
+checked 100000
+checked 110000
+checked 120000
+checked 130000
+checked 140000
+EMPTY verified at line 262138: 140562 RUP additions, 121576 skipped deletions, 64765 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+PASS negative invalid-proof control rejected
+PASS archived proof exact and independent encoding/RUP verification
