@@ -1,0 +1,128 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newcommand{\R}{\mathbb R}
+\setlength{\emergencystretch}{3em}
+\title{A sharp parameter frontier for the registered Erd\H{o}s 160 thin-shell palette}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We isolate the quantitative bottleneck of the actual registered thin-shell coloring architecture for Erd\H{o}s Problem 160. Under its published sufficient center, mixing, hitting-list and Cartesian-palette counting requirements, no choice of parameters improves the $3/4$ logarithmic exponent or its $(\log\log N)^{1/4}$ factor. This is a lower bound on the advertised palette count of that proof mechanism, not on the true minimum $h(N)$ or on the number of colors actually used. We give a variable-scale extension, an absolute fine-label rank obstruction, and precise compression targets which would be necessary for a new structural improvement.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25.\quad\textbf{Keywords:} arithmetic progressions, coloring, thin shells, parameter optimization, formal verification.
+\section{Pinned source and scope}
+The registered Pokulevskii theorem \cite{palomar} states $h(N)\le\exp(C(\ln N)^{3/4}(\ln\ln N)^{1/4})$ eventually. The source commit is \texttt{3bba89d23510420d35233921c1bc1a0ac5fd8077}. The accompanying prior proof dossier \cite{ours} reconstructed its actual H=3 architecture: sign mixing, shell centers, near-center hashes, a shared list, fine absolute quantization and all-scale interpolation. We now analyze its parameters, not the general fixed-span theorem, not a fresh kernel replay and not a universal impossibility result. The lower bound is on the complete Cartesian palette size certified by its budget lemma. The map into that palette may use substantially fewer labels.
+\section{Preliminaries and exact architecture cost}
+Use $q\ge3$, $r=\ln q$, integer $n,m\ge1$, $D=mn$, and $X=\ln(q^D)=Dr$. Write $k\ge1$ for the small-step scale parameter, $\delta=1/(10000k^2)$, and $\rho=\sqrt n$. The actual source's inner and query radii are
+\[
+ \rho_i=\rho\sqrt{1-\delta/2},\qquad
+ \rho_R=\rho(1+3\sqrt{512}/k).
+\]
+Let $T$ be the number of geometric scales, $L_0$ the number of center families, $F$ the number of hash choices, $B$ the near-center multiplicity budget, $J$ the dangerous-family limit, $\ell$ the shared-list length, $Q$ the fine-bin alphabet, and $S_0\ge1$ the number of systems.
+The actual sufficient inequalities from \texttt{CentreBounds}, \texttt{Centres}, \texttt{BudgetParameters}, and \texttt{LocalLabels} include
+\begin{align}
+ (\rho_i/\rho)^n&\le e^{-2500},&
+ 1001(\rho_R/\rho)^n&\le B/8, \label{eq:radius}\\
+ q^D e^{-10mJ}&<1,& TJ e^{-\ell/32}&<1, \label{eq:list}\\
+ Q&=2\cdot10^6 k^2q D^2+1\ge q,&q^D&<2^F. \label{eq:bins}
+\end{align}
+The first inequality in (\ref{eq:list}) is implied by the source's joint error bound, which sums three nonnegative terms. Replacing it with an entirely different probabilistic mechanism would change the framework. To cover every $S=\|h\|^2\in[1,Dq^2]$, the source's ratio-16 normalization intervals in $S$ give $T\ln16\ge\ln(Dq^2)\ge2r$. In particular $T\gg r$.
+The complete declared palette, including digit stamps and digit norm, is
+\[
+ P=288^D(Dq^2+1)
+ \left[(L_0(F\cdot2B)^m)^T(mQ^n)^\ell\right]^{S_0}.
+\]
+Its logarithm $A=\ln P$ is the sum of nonnegative component budgets; in particular
+\[
+ A\ge D\ln288,\qquad A\ge Tm\ln B,\qquad A\ge n\ell\ln Q.
+\]
+\begin{theorem}[Sharp Cartesian-palette parameter barrier]\label{thm:sharp}
+For any choices satisfying (\ref{eq:radius})--(\ref{eq:bins}) and the ratio-16 normalization coverage, the declared palette has
+\[
+ A\ge c X^{3/4}(\ln X)^{1/4}
+\]
+for some absolute $c>0$ and all sufficiently large $X$. The source's dyadic construction attains the same asymptotic order for its full budget. Thus tuning parameters within this proof certificate cannot achieve a sub-$\sqrt{\ln N}$ palette bound.
+\end{theorem}
+\begin{proof}
+Let $u=\delta/2\le1/20000$. Since $-\ln(1-u)\le2u=\delta$, the inner ratio inequality forces $2500\le n\delta/2$ and hence $n\ge5\cdot10^7 k^2\ge k^2$. The query constraint gives $\ln B\ge n\ln(1+3\sqrt{512}/k)\gg n/k$, by concavity $\ln(1+a/k)\ge k^{-1}\ln(1+a)$ for $k\ge1$. Then
+\[
+ A\gg D,\qquad A\gg Dr/k\ge X/\sqrt n,\qquad
+ A\ge n\ell r=n\ell X/D.
+\]
+The error gate in (\ref{eq:list}) forces $J>Dr/(10m)=nr/10$; the list gate forces $\ell>32\ln(TJ)$, so for large $r$, $\ell\gg\ln r$.
+Write $H=X^{3/4}(\ln X)^{1/4}$. If $D\ge H$ the first lower bound suffices. Otherwise $r=X/D>X^{1/4}(\ln X)^{-1/4}$, hence $\ln r\ge(1/8)\ln X$ for large $X$ and $\ell\gg\ln X$. Since $D\ll A$, the fine term gives $A^2\gg nX\ln X$, while the coarse term gives $A^2\gg X^2/n$. Multiplication yields $A^4\gg X^3\ln X$.
+For matching upper order take the actual source choices $k=2^j$, $r\asymp k$, $n=10^8k^2$, $m=kj\asymp k\ln k$. Thus $X\asymp k^4\ln k$ and $D\asymp k^3\ln k$, and the source's palette lemma gives $A=O(D)$. Conversely $A\gg D$ from digit labels, so this is matching order. Every statement uses the declared codomain, not the number of distinct realized labels.
+\end{proof}
+\section{Why changing the scale spacing does not suffice}
+The actual scale selection normalizes a squared step $S$ to within a factor $16$. Allow an arbitrary family of positive normalization intervals $[a_s,b_s]$ with ratio $\beta_s=b_s/a_s\ge1$, covering $[1,Dq^2]$. The sum of their logarithmic lengths is at least $\ln(Dq^2)$. Suppose the same inner ratio fixes $\delta\asymp1/k^2$ and the same broad moderate-energy upper/radius method uses query expansion proportional to $\sqrt{\beta_s}/k$ at each scale, with a uniform positive proportionality constant. In particular the query radius is at least $\rho(1+c_0\sqrt{\beta_s}/k)$; the source with ratio 16 is a special case.
+\begin{proposition}[Heterogeneous scale coarse cost]
+If each scale retains the Cartesian family/hash labels and its center volume ratio budget, the total coarse cost is $\gg Dr/k$, regardless of unequal scale widths.
+\end{proposition}
+\begin{proof}
+For $u=\ln\beta_s\ge0$ and $k\ge1$, concavity gives
+\[
+ \ln(1+c_0e^{u/2}/k)\ge k^{-1}\ln(1+c_0e^{u/2})
+ \ge \frac{c_0}{2(1+c_0)}\frac{u}{k}.
+\]
+The final bound follows by differentiating $\ln(1+c_0e^{u/2})$; its derivative is increasing and at $u=0$ equals $c_0/(2(1+c_0))$. The source volume query budget requires $\ln B_s\ge n\ln(\rho_{R,s}/\rho)$. Summing $m\ln B_s$ across scales and using $\sum_su_s\ge2r$ proves the claim. This covers even a single extremely wide interval, provided its larger radius is actually used. The unchanged common-list requirement and dangerous-family bound still give the fine cost $n\ell r$ and force $\ell\gg\ln r$ for large $r$. Therefore the proof of Theorem \ref{thm:sharp} applies with heterogeneous scales as well. The assumptions are explicit: changing the geometric identification or abandoning full per-scale stored labels is outside this proposition.
+\end{proof}
+\section{Why naive radius shrinkage fails}
+The bound $R=\rho+3\sqrt{C_0}$ is used to ensure the near center of the second point is included in the first point's candidate neighborhood. Merely substituting an expansion of order $1/k^2$ for the source's order $1/k$ is not sound in general.
+\begin{lemma}[Sharp triangle-radius obstruction]
+For any $\rho>0$ and $a>0$, there exist collinear points $x,w,v$ with $\|w-x\|=a$, $\|w-v\|=\rho$ and $\|x-v\|=\rho+a$. Consequently $R<\rho+a$ cannot guarantee inclusion of every center near $w$ into the radius-$R$ query at $x$.
+\end{lemma}
+\begin{proof}
+Take $x=0,w=a e_1,v=(a+\rho)e_1$. The equalities follow immediately. If the good-family condition only excludes centers closer than $\rho_i<\rho$ to $x$, this chosen $v$ is not excluded. More strongly, include also the center $v_x=-\rho e_1$. Both vertices then have a center at radius $\rho$ and no center below $\rho_i$. For $\rho\le R<\rho+a$, each radius-$R$ query contains only its own center. A hash assigning both centers the same value isolates each within its own query but fails the shared-center conclusion. This tests the exact local hash argument; it does not assert that every such collinear configuration occurs in a chosen full random family.
+\end{proof}
+In the source $a$ may be $\Theta(\rho/k)$, so shrinking $R-\rho$ to $O(\rho/k^2)$ requires genuinely new center-index matching or additional hypotheses, not algebraic tuning of the existing bound.
+\section{A rank obstruction to absolute fine-label compression}
+Each source row has coefficients $\pm1/\sqrt D$. Let $V:\R^D\to\R^n$ be any such block map of rank $s$. Suppose a fine labeling on the full digit box has the unconditional property that equal labels imply
+\[
+ \|Vx-Vy\|\le\delta\sqrt n/(48D),
+\]
+the unscaled tolerance corresponding to the source's smallest scale $W=1/D$. This is stronger than strictly necessary on every actual pair, but it is the uniform fine-label certificate being replaced.
+\begin{proposition}[Absolute-code rank barrier]
+Such a labeling must have at least $q^s$ distinct labels. In a mixing stack satisfying the source's uniform lower energy inequality on every set of $512m$ blocks, more than half the $1024m$ blocks have rank at least $n/512$.
+\end{proposition}
+\begin{proof}
+If $Vx\ne Vy$, some coordinate differs by a nonzero integer multiple of $1/\sqrt D$. Since $n\le D$, the allowed tolerance is at most $\delta/(48\sqrt D)<1/\sqrt D$. Equal labels therefore imply exact equality of block images. Vary the digits of $s$ independent columns with all other digits zero: these yield $q^s$ distinct images, proving the label bound.
+For the second claim, any set of $512m$ blocks has a concatenated linear map with trivial kernel, since every nonzero vector has strictly positive total energy on that set. Thus the sum of the ranks of these blocks is at least $D=mn$. If there were $512m$ blocks with rank $<n/512$, their sum would be $<mn$, a contradiction. This proves the result.
+\end{proof}
+The result constrains a universal independent code per block. It is not a lower bound on how often a particular high-rank block occurs in an optimally chosen vertex-dependent list, or on a conditional code that uses coarse labels and actual active scales. Precisely those correlations are potential escape routes.
+\section{Quantified improvement requirements}
+Consider hypothetical replacements in a generalized palette accounting. Keep the $\ln P\gg D$ digit budget and $n\gg k^2$ shell thickness. Suppose one could improve the center radius term from $D r/k$ to $D r/k^\alpha$ with $0<\alpha\le2$, and compress fine labels from $n r$ to $n r^\gamma$ per list entry, $0\le\gamma\le1$. These are hypothetical scaling laws, not achieved constructions. If the resulting declared budget still includes these costs as lower bounds (ignore logarithmic factors), then
+\[
+ A\gg D,\quad A\gg X/n^{\alpha/2},\quad A\gg n(X/D)^\gamma.
+\]
+Eliminating $D,n$ gives
+\[
+ A\gg X^{\frac{2/\alpha+\gamma}{1+2/\alpha+\gamma}}.
+\]
+Indeed $D\ll A$ implies $n\ll A^{1+\gamma}X^{-\gamma}$, while the coarse term forces $n\gg(X/A)^{2/\alpha}$. The idealized exponents are matched within these three terms by $k\asymp r^{1/\alpha}$, $n\asymp k^2$, $m\asymp r^\gamma$ (allow polylogarithmic factors for the actual list and hash overhead). This is a power-counting target, not an upper proof, and additional constraints may be worse.
+\begin{center}
+\begin{tabular}{lccc}
+Mechanism & $\alpha$ & $\gamma$ & ideal power \\ \hline
+Actual proof & 1 & 1 & $3/4$ \\
+Fine compression only & 1 & 0 & $2/3$ \\
+Center quadratic query only & 2 & 1 & $2/3$ \\
+Both ideal compressions & 2 & 0 & $1/2$
+\end{tabular}
+\end{center}
+Even both ideal changes do not yield sub-square-root logarithmic growth in this model; additional changes to the digit budget, shell-thickness requirement, or correlated label accounting would be needed. We do not claim either change is possible. In particular the triangle and rank lemmas block the most naive replacements.
+\section{Exact research gate connecting 160 to 4c}
+The earlier dossier gives $\chi_3(N)\le2h(N)$ and hence $C_{4c}\le\limsup \log_2h(N)/\sqrt{\log_2N}$. Therefore any true all-$N$ $h(N)=\exp(o(\sqrt{\ln N}))$ construction would prove $C_{4c}=0$. Theorem \ref{thm:sharp} shows why optimizing the currently certified full palette is not such a construction.
+A more targeted escape is to replace the global Euclidean-identification gate by a conditional directional certificate. For the eventual hit center $v$, let $y$ be its inner vertex and $h=z-y$ the scaled progression step. From $\|y-v\|^2\le(1-\delta)n$, it suffices to certify
+\[
+ -2\langle y-v,h\rangle+\|h\|^2<\delta n/2
+\]
+to get $\|x-v\|^2<(1-\delta/2)n$, contradicting the outer good family. This exact one-sided gate can be weaker than requiring all coordinates of $h$ tiny. The difficult quantifiers are that the hit center belongs to the outer vertex's family, depends on the actual progression, and need not be in an initially moderate block. A label that proves this condition for all relevant centers and scales at sublinear information cost is open. No label construction is asserted here.
+\begin{thebibliography}{9}\raggedright
+\bibitem{palomar} Danil Pokulevskii, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{Palomar record PALOMAR-2026-12-18-000083-v1}, exact source archived commit 3bba89d23510420d35233921c1bc1a0ac5fd8077, in particular CentreBounds, Scale, Palette, BudgetParameters, Nested, SignExtend.
+\bibitem{ours} Alexander S. Donahue, \href{https://github.com/0thernes/erdos-160-three-color-4ap/tree/a6c4d2c1a4741e96c299bf06936d5f054100e4ec}{source-bound reconstruction dossier}, full-proof.tex and source-index.json.
+\end{thebibliography}
+\paragraph{Status.} New scoped analytical parameter-barrier derivation relative to the explicit source mechanism, not a literature priority claim, not a fresh Lean proof, and not a lower bound on $h(N)$. Research direction by Alexander Stephen Donahue; OpenAI ChatGPT/Dot contributed mathematical derivation, typesetting and exact checks.
+\end{document}

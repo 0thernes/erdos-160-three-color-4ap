@@ -1,0 +1,161 @@
+name: Manual pinned Lean replay
+on:
+  workflow_dispatch:
+    inputs:
+      lane:
+        description: Select exact proof source to rebuild
+        type: choice
+        required: true
+        default: all
+        options: [all, external, own, arithmetic]
+permissions:
+  contents: read
+concurrency:
+  group: manual-lean-replay
+  cancel-in-progress: false
+jobs:
+  external:
+    if: inputs.lane == 'all' || inputs.lane == 'external'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: PalomarArchive/555tery--palomar-formalization--eba4f302fba2
+          ref: 3bba89d23510420d35233921c1bc1a0ac5fd8077
+          path: external-src
+          sparse-checkout: erdos160-upper
+          persist-credentials: false
+      - name: Verify exact archived source bytes
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/erdos160-external"
+          python3 verify-lean-source-pins.py external external-src source-index.json | tee "$RUNNER_TEMP/erdos160-external/source.txt"
+      - name: Install pinned elan binary
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl -fsSL https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o elan.tgz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tgz' | sha256sum -c -
+          tar -xzf elan.tgz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify locked dependencies and build exact Solution
+        working-directory: external-src/erdos160-upper
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/erdos160-external"
+          lean --version | tee "$out/lean-version.txt"
+          grep -E 'version 4\.35\.0([, ]|$)' "$out/lean-version.txt"
+          lake exe cache get 2>&1 | tee "$out/cache.txt"
+          python3 "$GITHUB_WORKSPACE/verify-lean-source-pins.py" external-dependencies "$GITHUB_WORKSPACE/external-src" "$GITHUB_WORKSPACE/source-index.json" | tee "$out/dependencies.txt"
+          lake build Solution 2>&1 | tee "$out/build.txt"
+          printf '%s\n' 'import Solution' '#print axioms E160Upper.erdos160_upper' > Audit160.lean
+          lake env lean Audit160.lean 2>&1 | tee "$out/axioms.txt"
+          python3 "$GITHUB_WORKSPACE/verify-lean-source-pins.py" axioms "$out/axioms.txt" E160Upper.erdos160_upper
+          lake env leanchecker --fresh Solution 2>&1 | tee "$out/fresh.txt"
+          python3 "$GITHUB_WORKSPACE/verify-lean-source-pins.py" external-dependencies "$GITHUB_WORKSPACE/external-src" "$GITHUB_WORKSPACE/source-index.json" | tee "$out/post-dependencies.txt"
+          echo 'fresh checker exit zero' > "$out/fresh-status.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: external-replay-logs
+          path: ${{ runner.temp }}/erdos160-external/
+          if-no-files-found: warn
+  own:
+    if: inputs.lane == 'all' || inputs.lane == 'own'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: 0thernes/erdos-142-unconditional-analytic-crowns
+          ref: c9108b495baa4848452c7e10135c2bf1ce915886
+          path: own-src
+          sparse-checkout: |
+            /UncondCrowns/Erdos160SubSqrtColoring.lean
+            /lakefile.toml
+            /lake-manifest.json
+            /lean-toolchain
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Verify exact own source and configuration
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/erdos160-own"
+          python3 verify-lean-source-pins.py own own-src source-index.json | tee "$RUNNER_TEMP/erdos160-own/source.txt"
+      - name: Install pinned elan binary
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl -fsSL https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o elan.tgz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tgz' | sha256sum -c -
+          tar -xzf elan.tgz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify own target on exact toolchain
+        working-directory: own-src
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/erdos160-own"
+          lean --version | tee "$out/lean-version.txt"
+          grep -E 'version 4\.36\.0([, ]|$)' "$out/lean-version.txt"
+          lake build UncondCrowns.Erdos160SubSqrtColoring 2>&1 | tee "$out/build.txt"
+          printf '%s\n' 'import UncondCrowns.Erdos160SubSqrtColoring' '#print axioms UncondCrowns.Erdos160.erdos160_all_N_quarter_plus_little_o' > Audit160.lean
+          lake env lean Audit160.lean 2>&1 | tee "$out/axioms.txt"
+          python3 "$GITHUB_WORKSPACE/verify-lean-source-pins.py" axioms "$out/axioms.txt" UncondCrowns.Erdos160.erdos160_all_N_quarter_plus_little_o
+          lake env leanchecker --fresh UncondCrowns.Erdos160SubSqrtColoring 2>&1 | tee "$out/fresh.txt"
+          python3 "$GITHUB_WORKSPACE/verify-lean-source-pins.py" own "$GITHUB_WORKSPACE/own-src" "$GITHUB_WORKSPACE/source-index.json" | tee "$out/post-source.txt"
+          echo 'fresh checker exit zero' > "$out/fresh-status.txt"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: own-replay-logs
+          path: ${{ runner.temp }}/erdos160-own/
+          if-no-files-found: warn
+
+  arithmetic:
+    if: inputs.lane == 'all' || inputs.lane == 'arithmetic'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install pinned elan binary
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl -fsSL https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o elan.tgz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tgz' | sha256sum -c -
+          tar -xzf elan.tgz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Replay standalone exact parameter arithmetic
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/erdos160-arithmetic"
+          mkdir -p "$out"
+          echo 'a7bcd1308ebfb2072f0bd8a322c3d53a8c0999b44d29a40071bdb70cf90b4b96  ParameterArithmetic.lean' | sha256sum -c -
+          cp ParameterArithmetic.lean "$out/"
+          cd "$out"
+          elan run leanprover/lean4:v4.36.0 lean --version | tee lean-version.txt
+          grep -E 'version 4\.36\.0([, ]|$)' lean-version.txt
+          elan run leanprover/lean4:v4.36.0 lean -o ParameterArithmetic.olean ParameterArithmetic.lean 2>&1 | tee axioms.txt
+          for name in palette_quartic_budget abstract_power_elimination radius_constant; do
+            python3 "$GITHUB_WORKSPACE/verify-lean-source-pins.py" axioms axioms.txt "Erdos160.ParameterFrontier.$name"
+          done
+          LEAN_PATH="$out" elan run leanprover/lean4:v4.36.0 leanchecker --fresh ParameterArithmetic 2>&1 | tee fresh.txt
+          echo 'fresh checker exit zero' > fresh-status.txt
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: arithmetic-replay-logs
+          path: ${{ runner.temp }}/erdos160-arithmetic/*.txt
+          if-no-files-found: warn

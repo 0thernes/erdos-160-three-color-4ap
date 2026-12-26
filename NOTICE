@@ -1,0 +1,15 @@
+Erdős Problem 160: three colors on every four-term arithmetic progression
+Copyright 2026 Alexander Stephen Donahue
+
+The Apache License 2.0 applies to original materials authored for this repository.
+References to the external registered proof by Danil Pokulevskii, Shi–Dong, prior
+source authors, and Arhan Canli's externally credited finite coloring witness
+preserve their attribution. Third-party source files are not republished here
+and any external materials retain their own applicable terms; no license to
+third-party work is asserted. Bibliographic facts, hashes and mathematical
+statements are identified with their sources.
+
+Research direction: Alexander Stephen Donahue, Independent Researcher, Spokane,
+Washington; ORCID 0009-0006-8168-9648.
+AI assistance: OpenAI ChatGPT/Dot assisted source audit, analytical reconstruction,
+new scoped parameter-arithmetic derivations, exact checks, and typesetting.

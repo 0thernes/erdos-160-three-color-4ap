@@ -1,0 +1,24 @@
+# Claims and evidence status
+
+Author: Alexander Stephen Donahue, Independent Researcher, Spokane, Washington. ORCID 0009-0006-8168-9648. MSC2020: 05D10, 11B25. AI-assisted research: OpenAI ChatGPT/Dot contributed mathematical reconstruction, independent scoped derivations, exact scripts, source audit, LaTeX and red-team checks. Upstream theorem authors and finite witnesses remain credited separately. No DOI, SWHID, priority claim, peer review or exact global solution is asserted.
+
+| Statement | Scope / status | Evidence |
+|---|---|---|
+| Pokulevskii bound h(N)<=exp(C (ln N)^3/4 (ln ln N)^1/4) eventually | Registered external Lean theorem, H=3 only, single absolute C; registry verification not a fresh independent replay by this project | [PALOMAR-2026-12-18-000083-v1](https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json); archived source exact 35-file index |
+| Full source-bound thin-shell proof exposition | Analytical reconstruction of registered statement, including independent sign moments; independently reviewed; not an independent fresh kernel replay | full-proof.tex/pdf, reconstruction.md, source-index.json |
+| Own earlier N^(1/4+1/q) upper for each q>=1 | Exact pinned Lean source theorem and historical CI; external stronger registered bound; no new fresh replay here | c9108b495baa4848452c7e10135c2bf1ce915886, target erdos160_all_N_quarter_plus_little_o |
+| Earlier explicit 9N^(29/49) upper | Exact older pinned source and historical CI; weaker than both preceding bounds | 1f04550f03996f35bb7157eeead2a8c8041ce66f |
+| Prefix and same-scale 3AP-coloring bridges, pair-union r4 bound | Analytic exact finite inequalities; independent finite partition checks; no new asymptotic h bound | bridge.tex/pdf, verify.py |
+| C4c <= limsup log2 h(N)/sqrt(log2 N) | Analytic one-way transfer; sub-sqrt log h would force C4c=0; converse not established | bridge.tex/pdf |
+| Canli h(77)<=7 | Earlier external witness, all 950 proper 4APs independently checked; M(6)=53 lower proof not freshly repeated | h77-witness.txt and exact-result.json |
+| h(78) exploratory search | No valid witness, best one bad AP, no lower or upper improvement | search.rs/log, h78-seed.txt |
+| Declared Cartesian palette sharp Ω((ln N)^3/4(ln ln N)^1/4) | New scoped analytical lower barrier under actual sufficient radius, center, list and continuum scale coverage gates; independent math review PASS; **not** lower bound on h(N) or realized labels | parameter-frontier.tex/pdf, verify-parameter-frontier.py |
+| Heterogeneous normalization width lower coarse cost | Scoped analytic result assuming volume-query expansion proportional to sqrt(width)/k and full per-scale labels; does not preclude different geometry | parameter-frontier.tex/pdf |
+| Two-center query radius counterexample | Exact scoped local counterexample to naively shrinking query radius while preserving same hash isolation implication; not a disproof of full theorem | parameter-frontier.tex/pdf, parameter-frontier-result.json |
+| Fine-code rank barrier q^rank, >half of blocks rank >=n/512 | Scoped exact analytical bound for universal unconditional fine-code closeness at smallest scale, not actual chosen lists/conditional codes | parameter-frontier.tex/pdf |
+| Generalized exponent law (2/alpha+gamma)/(1+2/alpha+gamma) | Hypothetical lower budget law with explicitly assumed modified costs, not a new constructive upper; ideal alpha=2,gamma=0 only reaches 1/2 within model | parameter-frontier.tex/pdf |
+| Directional score criterion | Exact sufficient inequality at a selected center, no low-information label realization established | parameter-frontier.tex/pdf |
+| New parameter arithmetic Lean support | See Lean arithmetic receipt; finite algebraic lemmas only, not formalization of real/log/measure/asymptotic parameter theorem | ParameterArithmetic.lean, ARITHMETIC-RECEIPT.md |
+| Manual exact external and own Lean replay workflow | Source-pinned candidate, static Bash syntax and parser checks; not dispatched, no result yet; no official Palomar re-registration | .github/workflows/lean-replay.yml, verify-lean-source-pins.py |
+
+The exact function h(N) and the sub-square-root logarithmic coloring target remain open. The above palette analysis is not an external priority claim. The original upstream proofs and citations retain their respective authors.

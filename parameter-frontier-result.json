@@ -1,0 +1,18 @@
+{
+  "exact_power_count_cases": 7644,
+  "scale_log_surrogate_cases": 936,
+  "rank_matrix_cases": 64,
+  "query_radius_negative_control": {
+    "k": 100,
+    "x_query": [
+      0
+    ],
+    "w_query": [
+      1
+    ],
+    "same_hash": 0,
+    "different_centres": true
+  },
+  "source_parameter_cases": 51,
+  "scope": "finite algebraic diagnostics; the parameter barrier theorem is analytic; no h(N) lower or fresh Lean claim"
+}

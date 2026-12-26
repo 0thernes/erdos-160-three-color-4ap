@@ -5,9 +5,27 @@
   "description": "Source-bound audit and elementary coloring bridges to Roth/Behrend and integer four-term progression bounds. Includes finite exact replay, immutable external and own source pins, and an explicit distinction between source inspection and independent formal verification. No new asymptotic record or exact solution claimed. AI tools assisted with source audit, mathematical reconstruction, scripts, and typesetting.",
   "creators": [
     {
-      "name": "Donahue, Alexander S.",
-      "orcid": "0009-0006-8168-9648"
+      "name": "Donahue, Alexander Stephen",
+      "orcid": "0009-0006-8168-9648",
+      "affiliation": "Independent Researcher, Spokane, Washington"
     }
   ],
-  "keywords": ["Erdos Problem 160", "arithmetic progressions", "additive combinatorics", "coloring", "Roth", "Behrend"]
+  "keywords": [
+    "Erdos Problem 160",
+    "arithmetic progressions",
+    "additive combinatorics",
+    "coloring",
+    "Roth",
+    "Behrend"
+  ],
+  "version": "0.2.0",
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/0thernes/erdos-160-three-color-4ap",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
 }

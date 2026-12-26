@@ -3,7 +3,10 @@ message: "Please cite this research dossier for its source audit and elementary 
 title: "Erdos Problem 160: three colors on every four-term arithmetic progression"
 authors:
   - family-names: Donahue
-    given-names: Alexander S.
+    given-names: Alexander Stephen
+    affiliation: "Independent Researcher, Spokane, Washington"
     orcid: "https://orcid.org/0009-0006-8168-9648"
-version: 0.1.0
+version: 0.2.0
 type: software
+license: Apache-2.0
+repository-code: "https://github.com/0thernes/erdos-160-three-color-4ap"
