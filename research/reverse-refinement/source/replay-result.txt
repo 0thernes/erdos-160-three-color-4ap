@@ -1,0 +1,2 @@
+n=16641 k=139 oldtests=1960414 tests=1959970 bad=1160 pattern={"0010": 203, "0011": 273, "0100": 204, "0101": 232, "0110": 248} delta=8 partners=11 directions=1013 moved=507 marker_remaining=17 edge_max=2 aux=3 refined=255 endtests=1850308
+n=66049 k=265 oldtests=16327622 tests=16329059 bad=5925 pattern={"0010": 1040, "0011": 1312, "0100": 994, "0101": 1294, "0110": 1285} delta=11 partners=14 directions=5023 moved=2303 marker_remaining=103 edge_max=2 aux=3 refined=585 endtests=15276792

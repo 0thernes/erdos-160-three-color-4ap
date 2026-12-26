@@ -1,0 +1,2 @@
+{'comparable_pairs': 301, 'paired_progressions': 7966, 'cube_edges': 129, 'scale_parity_pairs': 780, 'scale_chain_edges': 11, 'polynomial_evaluations': 109}
+PASS: finite exact controls; no global or formal theorem claim

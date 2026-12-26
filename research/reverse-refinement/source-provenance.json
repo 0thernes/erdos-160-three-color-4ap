@@ -1,0 +1,30 @@
+[
+  {
+    "manifest_sha256": "0924d272d2130c7ff2e58855be61db2d9d96f34fa936f7b31cd193ce9c9fc218",
+    "members": {
+      "README.md": "7c050225308a95824e9eb29d5e63169eda2ace8faf55046f97cc9c4f8fe74a9a",
+      "final-129.txt": "b98039557aac66f2fa7b5fb23f06a7f593bafacfaa45ee9b92d1980582bce03d",
+      "final-257.txt": "40f5348741afce288ced5d16848c6aad0f6f47095dab020747e8cd7cede87082",
+      "independent-result.txt": "814f2b77d37f86fa78b0065cf01d4bffc57d8a0915c0403edc8c518dc62fc03d",
+      "independent.rs": "c5aa9e31268b83febc1adba157470c1f6e97ad07b075b5fbb6d6d5be64a2d91f",
+      "refined-129.txt": "e1723412649e3b9681528fcf294321ebd1ca764b36cb820dbbb225b827874100",
+      "refined-257.txt": "c9e9fa14d4d93dc8d9e2312bd57f9ddd36343844bfe14114fb72b04e548503fb",
+      "replay-result.txt": "27b346e7819c869f30e8d777d3cfd70f3eec6eb4ff0b77c68f021e484e34ea9d",
+      "replay.rs": "3d2d00a56f9e2a43d779a9da57ae4c1f650b9cf504cfd8cdc42c3eda0b3a0a3c",
+      "small-controls.py": "ee867be27dcf8999fce34026844e2ef4b8aaac5a68a516dcd9b1b8bb8e6a24b9",
+      "small-result.txt": "f05e877866db5c20387a0a1a5f39a86e76d64105ab1322e5e80ca98f166446cb",
+      "source-129.txt": "e8ab1e94b54b9d037d535a081c7036378621f995864ac67129b66d47cfaee28c",
+      "source-257.txt": "7faef8bda863012717e2d08d3335a709accf558bf9219e7d574ae178acd617b1",
+      "source-binding.json": "f46b266cf52a85e02a09d0ddf35c3eb8c6c60e142ed064f0fd9a65ce3f582449"
+    },
+    "source": "Dot-Erdos160-From3AP-Refinement-2026-12-26"
+  },
+  {
+    "manifest_sha256": "8a102437816c080a008bfce8c72b480a4385e1a6460e22cd056d2e2a69ca64c3",
+    "members": {
+      "README.md": "cdb321307c0d94e588d8118219b05d253f54b48a04ded01a3f0f6f9190ae4a4e",
+      "result.json": "527a3d9c03daec23cb7cc26e12ac5c2560fbf67fd30c0d46e7c98db60536dcae"
+    },
+    "source": "Dot-Erdos160-From3AP-Refinement-IndependentReview-2026-12-26"
+  }
+]

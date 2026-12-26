@@ -1,0 +1,19 @@
+[
+  {
+    "manifest_sha256": "e9299051f012a53e984fd6a7d2e45f854e2164c47527ba35f456a51a71fa1850",
+    "members": {
+      "README.md": "d83b748aa633392c504ee018dc876a5425660e005328f0f1da888ac381b76f22",
+      "RESULT.txt": "ea3be39965253edbf2975999520933ef9945004430b481c6b7aa24bc70e423a7",
+      "check.py": "ec45f63ae19fe196a505fb1bc6e3c8c42859b4b73480926c9e2bcaf1fa14318c"
+    },
+    "source": "Dot-Erdos160-NormPairConflict-2026-12-26"
+  },
+  {
+    "manifest_sha256": "337a891b9fc3edb7571fe08a73408e72d5d3b602bb2bb6349beafccc32d1afce",
+    "members": {
+      "README.md": "cc21c6a50e084f81eadc8c646af145d3915731f0ef3fd25b5beea1f5d7d4616f",
+      "result.json": "528c26349c9cbef7983d2be889a4e337ae52e5479be700ed19dbd74b7290a665"
+    },
+    "source": "Dot-Erdos160-NormPairConflict-IndependentReview-2026-12-26"
+  }
+]

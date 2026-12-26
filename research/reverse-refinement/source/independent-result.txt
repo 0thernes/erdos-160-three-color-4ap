@@ -1,0 +1,2 @@
+n=16641 full_4AP=46145493 all_3AP_endpoint_pairs=988009 bad_g=1160 bad_mark=17 bad_old=0 bad_refined=0 realized=255
+n=66049 full_4AP=727045376 all_3AP_endpoint_pairs=8198160 bad_g=5925 bad_mark=103 bad_old=0 bad_refined=0 realized=585

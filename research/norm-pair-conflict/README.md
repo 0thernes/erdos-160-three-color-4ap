@@ -1,0 +1,7 @@
+# No-carry norm-pair conflict development
+
+The exact reviewed [source analysis](source/README.md) identifies the scale-three path conflict graph for squared-norm colorings of a genuine no-carry box. It proves an exponential obstruction for fixed/random parity selections, sharp full-coordinate projection cost on the paired-digit subfamily, and a Frankl–Wilson lower bound for arbitrary nonlinear norm-level mask-independent sign maps and finite-group norm-level separable lookup scores with the stated combined syndrome cardinality bound. The Hales–Jewett result is only an unbounded fixed-palette obstruction for unrestricted maps, not an exponential lower bound.
+
+The [independent review](independent-review/README.md) checks the exact mathematical hypotheses and direct enumeration of every conflict edge in 24 small boxes (717 edges). The packet is complementary to the [reverse-refinement theorem](../reverse-refinement/README.md), whose exact source and independent review are pinned below. No general mask-dependent, nonseparable, selected-subfiber, global h(N), or 4c lower bound follows. No new Lean, Palomar, DOI, priority, or release claim.
+
+Original analysis and review bytes are preserved, including their original historical scope labels. All mathematical source material here is original project analysis or citation, not a copy of third-party papers. Run python replay.py for the exact finite standard-library checks; no network, solver discovery or Lean.

@@ -1,0 +1,10 @@
+{
+  "primary": "e9299051f012a53e984fd6a7d2e45f854e2164c47527ba35f456a51a71fa1850",
+  "members": 3,
+  "replay": true,
+  "paired_AP": 7966,
+  "comparable_pairs": 301,
+  "independent_box_cases": 24,
+  "independent_chain_edges": 717,
+  "scope": "exact paired-subfamily exposure; restricted auxiliary barriers and unbounded HJ only"
+}

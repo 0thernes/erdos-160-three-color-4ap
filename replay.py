@@ -57,3 +57,7 @@ for line in (packet / "MANIFEST.sha256").read_text(encoding="utf-8").splitlines(
 assert len(rows) == 171
 assert hashlib.sha256((packet / "MANIFEST.sha256").read_bytes()).hexdigest() == "a261c9956ebbc8e1b536c24e6fe110959d469d5d1b85a288ceb29ecfcb674a54"
 subprocess.run([sys.executable, str(packet / "replay.py")], check=True)
+
+subprocess.run([sys.executable, str(root / "research" / "reverse-refinement" / "replay.py")], check=True)
+
+subprocess.run([sys.executable, str(root / "research" / "norm-pair-conflict" / "replay.py")], check=True)

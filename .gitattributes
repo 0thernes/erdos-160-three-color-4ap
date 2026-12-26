@@ -6,3 +6,9 @@ research/scale-nonlocal-spill/** -text whitespace=cr-at-eol,-blank-at-eof
 # Exact sealed source files containing three original trailing-space lines.
 research/scale-nonlocal-spill/spill-absorption/absorption.tex whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 research/scale-nonlocal-spill/spill-bridge/enumerate-cyclic.rs whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Preserve exact reviewed reverse refinement source bytes.
+research/reverse-refinement/** -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve exact reviewed norm-pair conflict packet bytes.
+research/norm-pair-conflict/** -text whitespace=cr-at-eol,-blank-at-eof

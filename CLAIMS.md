@@ -59,3 +59,15 @@ Exact h asymptotics and sub-sqrtlog construction remain open. No new release or 
 - Ordinary fixed-source quotient optima 322/5713; cyclic fixed-source optima 324/5830/104643, exact independent carry and residual tests; no unrestricted chromatic optimum. Valid cyclic blocks compose to weaker fixed-power families, no asymptotic record.
 - Ordered-thirds 3AP-free extraction and exact spill/absorption finite chi3 palettes under actual moduli; absorption does not imply preservation of the original good-4AP coloring. No new h(N) or 4c estimate.
 - Five independent reviews and exact portable replays; no new Lean or official registry approval.
+
+## Reverse refinement development
+
+- Exact classwise chromatic-cost pair transversal optimization for a fixed 3AP-free coloring, not an unrestricted h(N) optimum.
+- Conditional LLL and residual sparse-direction repair; large repeated incidence alone cannot force large auxiliary alphabet. Universal source-independent filter obstruction; support-localized construction.
+- Two exact good4 refinements 255/585 from the absorbed 139/265 palettes, worse than the original good4; no claim of optimum or better asymptotic. Exact independent review and full finite ordinary scans. No new global h/4c/Lean/DOI.
+
+## No-carry norm-pair conflict development
+
+- Exact ABBA reduction and scale-three chain vertex-cover interface; graphical coloring consistency remains necessary.
+- Deterministic and independent-phase parity costs; sharp paired-subfamily full-coordinate projection, not arbitrary compressed projections or the full box.
+- Frankl–Wilson exponential obstruction restricted to norm-level mask-independent sign functions and norm-level separable finite-group scores under the explicit syndrome-size condition. Hales–Jewett only excludes bounded auxiliary palettes on the paired subfamily. Independent analytical and exact finite review, no global h/4c or selected-subfiber lower bound.

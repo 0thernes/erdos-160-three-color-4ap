@@ -1,0 +1,32 @@
+{
+  "primary": "0924d272d2130c7ff2e58855be61db2d9d96f34fa936f7b31cd193ce9c9fc218",
+  "members": 14,
+  "source_arrays": 4,
+  "fresh_rustc": 2,
+  "byte_equal_refinements": 2,
+  "full_4AP": [
+    46145493,
+    727045376
+  ],
+  "input_3AP_pairs": [
+    988009,
+    8198160
+  ],
+  "input_bad": [
+    1160,
+    5925
+  ],
+  "marked_bad": [
+    17,
+    103
+  ],
+  "final_bad": [
+    0,
+    0
+  ],
+  "realized_labels": [
+    255,
+    585
+  ],
+  "independent_exact_minima_partitions": 201
+}
