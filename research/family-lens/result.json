@@ -1,0 +1,7 @@
+{
+  "source_delta_n": 10000,
+  "raw_exponent_per_m_upper": "-5573/16",
+  "arbitrary_draw_tradeoff_exponent_per_m_upper": "-2163/8",
+  "ratio_controls": 100,
+  "scope": "random family-only alignment obstruction; no universal h lower"
+}

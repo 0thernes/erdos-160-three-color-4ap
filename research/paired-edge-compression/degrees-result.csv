@@ -1,0 +1,5 @@
+file,N,palette,three_color_APs,four_color_APs,mandatory_pair_max_degree,four_set_incidence_upper,LLL_palette_upper
+color-129-2.txt,16641,16475,833,46144660,12,27722,2492
+color-257-2.txt,66049,64961,5673,727039703,22,112767,5026
+merged-129-2.txt,16641,11149,16808,46128685,17,27725,2493
+merged-257-2.txt,66049,44184,68002,726977374,29,112764,5026

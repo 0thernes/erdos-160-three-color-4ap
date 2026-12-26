@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - name: Verify sealed file bytes and exact arithmetic results
-        run: python3 replay.py
+        run: |
+          rustc --version
+          python3 replay.py

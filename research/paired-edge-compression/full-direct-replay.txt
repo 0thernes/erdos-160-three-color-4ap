@@ -1,0 +1,7 @@
+color-129-2.txt: N=16641; every proper 4AP checked=46145493
+color-257-2.txt: N=66049; every proper 4AP checked=727045376
+merged-129-2.txt: N=16641; every proper 4AP checked=46145493
+merged-257-2.txt: N=66049; every proper 4AP checked=727045376
+lll-129-color.txt: N=16641; every proper 4AP checked=46145493
+lll-257-color.txt: N=66049; every proper 4AP checked=727045376
+total: 2319572607

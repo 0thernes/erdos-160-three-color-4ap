@@ -4,9 +4,9 @@ Author: Alexander Stephen Donahue, Independent Researcher, Spokane, Washington. 
 
 | Statement | Scope / status | Evidence |
 |---|---|---|
-| Pokulevskii bound h(N)<=exp(C (ln N)^3/4 (ln ln N)^1/4) eventually | Registered external Lean theorem, H=3 only, single absolute C; registry verification not a fresh independent replay by this project | [PALOMAR-2026-12-18-000083-v1](https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json); archived source exact 35-file index |
-| Full source-bound thin-shell proof exposition | Analytical reconstruction of registered statement, including independent sign moments; independently reviewed; not an independent fresh kernel replay | full-proof.tex/pdf, reconstruction.md, source-index.json |
-| Own earlier N^(1/4+1/q) upper for each q>=1 | Exact pinned Lean source theorem and historical CI; external stronger registered bound; no new fresh replay here | c9108b495baa4848452c7e10135c2bf1ce915886, target erdos160_all_N_quarter_plus_little_o |
+| Pokulevskii bound h(N)<=exp(C (ln N)^3/4 (ln ln N)^1/4) eventually | Registered external Lean theorem, H=3 only, single absolute C; registry verification plus independent source-pinned hosted Lean build and fresh checker on v0.2 | [PALOMAR-2026-12-18-000083-v1](https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json); archived source exact 35-file index |
+| Full source-bound thin-shell proof exposition | Independently reviewed analytical reconstruction of registered statement, including independent sign moments; underlying pinned external target independently hosted fresh-replayed, not this exposition as a Lean theorem | full-proof.tex/pdf, reconstruction.md, source-index.json |
+| Own earlier N^(1/4+1/q) upper for each q>=1 | Exact pinned Lean source theorem and historical CI; external stronger registered bound; v0.2 hosted fresh replay passed | c9108b495baa4848452c7e10135c2bf1ce915886, target erdos160_all_N_quarter_plus_little_o |
 | Earlier explicit 9N^(29/49) upper | Exact older pinned source and historical CI; weaker than both preceding bounds | 1f04550f03996f35bb7157eeead2a8c8041ce66f |
 | Prefix and same-scale 3AP-coloring bridges, pair-union r4 bound | Analytic exact finite inequalities; independent finite partition checks; no new asymptotic h bound | bridge.tex/pdf, verify.py |
 | C4c <= limsup log2 h(N)/sqrt(log2 N) | Analytic one-way transfer; sub-sqrt log h would force C4c=0; converse not established | bridge.tex/pdf |
@@ -19,6 +19,19 @@ Author: Alexander Stephen Donahue, Independent Researcher, Spokane, Washington. 
 | Generalized exponent law (2/alpha+gamma)/(1+2/alpha+gamma) | Hypothetical lower budget law with explicitly assumed modified costs, not a new constructive upper; ideal alpha=2,gamma=0 only reaches 1/2 within model | parameter-frontier.tex/pdf |
 | Directional score criterion | Exact sufficient inequality at a selected center, no low-information label realization established | parameter-frontier.tex/pdf |
 | New parameter arithmetic Lean support | See Lean arithmetic receipt; finite algebraic lemmas only, not formalization of real/log/measure/asymptotic parameter theorem | ParameterArithmetic.lean, ARITHMETIC-RECEIPT.md |
-| Manual exact external and own Lean replay workflow | Source-pinned candidate, static Bash syntax and parser checks; not dispatched, no result yet; no official Palomar re-registration | .github/workflows/lean-replay.yml, verify-lean-source-pins.py |
+| Manual exact external and own Lean replay workflow | Source-pinned hosted run 51882309412 on exact v0.2 HEAD: all three lanes success, no official Palomar re-registration | .github/workflows/lean-replay.yml, verify-lean-source-pins.py |
 
 The exact function h(N) and the sub-square-root logarithmic coloring target remain open. The above palette analysis is not an external priority claim. The original upstream proofs and citations retain their respective authors.
+
+## v0.3 additive development
+
+| Statement | Scope/status | Evidence |
+|---|---|---|
+| Hosted external registered target E160Upper.erdos160_upper | exact archived source and dependency pins, Lean4.35, permitted axioms, fresh checker zero; independent hosted source replay distinct from Palomar re-registration | research/hosted-replay-10fa57e/hosted-replay.json |
+| Hosted own quarter-plus target and prior parameter arithmetic | exact v0.2 manual workflow and sources, fresh exit zero; not the new v0.3 geometry theorems | same hosted receipt |
+| Binary stamp no-carry obstruction and actual base label bound | new scoped analytical theorem, separate independent AI review; odd q>=5 universal paired no-carry interface; full-box liminf base-preserving only, palette averaging route only | research/paired-edge-compression/paired-edge-compression.tex |
+| Orientation/quotient exact finite optimization and LLL degree gate | analytical reductions; no coarsening asymptotics or h lower; actual finite quotients verified, not records | research/paired-edge-compression/CLAIMS.md |
+| Four new natural-number support lemmas | local exact standalone Lean4.36 build & fresh zero; not full analytical theorem | research/paired-edge-compression/BaseStampArithmetic.lean and LEAN-RECEIPT.md |
+| Family lens and arbitrary Q random tradeoff | scoped independent analytical proof and separate AI red-team; only high-probability original center-sampling model | research/family-lens/README.md and INDEPENDENT-REVIEW.md |
+
+Exact h asymptotics and sub-sqrtlog construction remain open. No new release or archival identifier was issued for this development.

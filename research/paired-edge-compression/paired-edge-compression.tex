@@ -1,0 +1,105 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\setlength{\emergencystretch}{3em}
+\title{Erd\H{o}s 160: realized base-label barriers and non-Cartesian paired-edge compression}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We prove a bound on the actual range of any full-box coloring that retains a digit-local stamp vector and exact Euclidean norm. A binary stamp cannot satisfy the registered Erd\H{o}s 160 proof's universal two-pair carry-lifting requirement on an odd radix. Consequently even an optimally small stamp alphabet and free residual-pair repair cannot produce a coloring coefficient below $2\sqrt{\log_2 3}$ within that refinement architecture, which is larger than the current starred Tao 4c coefficient. We also derive an exact paired-edge orientation formulation for optimal refinements, a constrained quotient formulation which permits merging across original labels, and two exact finite compression demonstrations. The results are scoped, not lower bounds on the true $h(N)$ or new asymptotic records.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25.\quad\textbf{Keywords:} arithmetic progressions, coloring, digit carries, graph coloring, palette compression.
+\section{Preliminaries}
+Let $h(N)$ be the minimum number of colors on $[N]$ such that every proper four-term arithmetic progression uses at least three colors. The registered Pokulevskii theorem \cite{palomar} gives $h(N)\le\exp(C(\ln N)^{3/4}(\ln\ln N)^{1/4})$ eventually. Our prior parameter-frontier note established a matching lower order for its declared Cartesian palette under explicit sufficient constraints, not for the true chromatic number. Here we isolate an obstruction to retaining even the \emph{actual} base labels, and derive an alternative finite compression formulation. The source interfaces are \texttt{Digits.stamp}, \texttt{Digits.disjoint}, \texttt{Digits.digitColoring}, at archived commit 3bba89d23510420d35233921c1bc1a0ac5fd8077.
+For odd radix $q$, a digit-local stamp is an arbitrary map $\sigma:\{0,\ldots,q-1\}\to\mathcal T$. Its universal two-pair carry property says that any modular 4AP of digits satisfying the stamp pattern AABB, ABAB or ABBA (including equality of the two indicated letters) is an ordinary integer 4AP. This is a deliberately strong source-style interface: it covers all modular digit 4APs, not merely those realized by a chosen surviving color class. The base label on the full box is
+\[
+ b(x)=\big((\sigma(x_i))_{i=1}^D,\;\sum_{i=1}^D x_i^2\big).
+\]
+Any coloring that retains $b$ as a component is called a base-preserving refinement.
+\section{No binary stamp with the universal pair-carry interface}
+\begin{theorem}
+If $q\ge5$ is odd, any stamp satisfying the universal pair-carry property has at least three distinct values.
+\end{theorem}
+\begin{proof}
+Take $d=(q-1)/2>0$. For every residue $a$, the four elements $a,a+d,a+2d,a+3d\pmod q$ are distinct, since $\gcd(d,q)=1$ and $q\ge5$. They cannot form an ordinary integer 4AP in $[0,q-1]$ in that order: any possible common integer step $s\equiv d\pmod q$ has $|s|\ge d$ and thus $3|s|\ge3d>q-1$.
+If the stamp were binary, every such cyclic window with an even number of ones would obey one of the three two-pair patterns (zero, two or four ones). Thus each window would have odd parity. Sum the parity equations over all $q$ starting residues. Each digit is counted exactly four times, giving an even sum, while $q$ odd windows give an odd sum. Contradiction.
+\end{proof}
+The conclusion does not say that three stamps suffice. It rules out binary digit-local stamps that must certify the universal pair-carry property; a replacement that changes the interface or restricts relevant configurations is outside the theorem.
+\section{Actual realized base range}
+\begin{theorem}
+Let $q\ge2,D\ge1$ and $t=|\operatorname{range}\sigma|$. The base label $b$ on the entire $q^D$ box has at least $q t^{D-1}$ distinct realized values.
+\end{theorem}
+\begin{proof}
+Fix one representative digit per stamp. In coordinates $2,\ldots,D$ choose these representatives independently, giving $t^{D-1}$ choices with distinct remaining stamp vectors. For each such choice vary the first digit over all $q$ possibilities. The raw exact squared norm strictly increases with this first digit, while the other digits are fixed. Hence each choice yields $q$ distinct realized labels, and labels arising from different remaining stamp vectors cannot coincide.
+\end{proof}
+For any fixed $t_0\le t$, AM--GM now gives
+\[
+ \frac{\log_2|\operatorname{range}b|}{\sqrt{\log_2(q^D)}}
+ \ge 2\sqrt{\log_2 t_0}-
+ \frac{\log_2 t_0}{\sqrt{\log_2(q^D)}}.
+\]
+In particular every base-preserving full-box refinement with the universal pair-carry stamp on odd $q\ge5$ has asymptotic normalized coefficient at least $2\sqrt{\log_2 3}>2.50534$. The strict comparison is exact: $3^{12}>2^{19}$, so $4\log_2 3>19/3>2.50534^2$. Already this exceeds the pinned starred Tao 4c upper candidate $2.505331884734$ and the listed end-to-end Mathlib upper $2.505332611$ (asterisk retained), at the exact catalogue snapshot in \cite{tao}. For the actual source stamp, its 16 coarse intervals each contain at least two consecutive integers for $q\ge33$, so the coarse component together with parity alone has at least 32 distinct values. Hence the actual source base range gives at least $2\sqrt5$ instead. These are lower bounds on the number of distinct labels of the given architecture \emph{on its full box}, not lower bounds on $h(N)$, nor on arbitrary restrictions to smaller intervals. In particular they do not by themselves rule out that a specially chosen proper subinterval or a non-refinement construction produces much fewer labels.
+To improve C4c through a palette-size/averaging upper-bound argument on these full scales (for example, a good coloring of $[2N]$ restricts to 3-AP-free classes of $[N]$, so $r_3(N)\ge N/h(2N)$), one must change the base interface or merge its labels, not merely remove the extra nested-pair palette. The actual largest color class may outperform this averaging bound; we do not exclude that route. Fixing $t_0=3$ makes the subtracted correction tend to zero, so the liminf lower bound holds along every sequence of $q^D\to\infty$ satisfying the stated hypotheses, not automatically along every interval size. An all-$N$ upper would separately require scale coverage/interpolation. The finer 3/4 Cartesian budget barrier and this realized-label barrier are distinct.
+\section{Exact paired-edge orientation reduction}
+Suppose a finite base coloring $B$ eliminates all proper 4APs with at most two colors except strict ABBA configurations with two distinct base colors. Let $F$ be any fine coloring for which $(B,F)$ is good. An original bad 4AP $(x,y,z,w)$ has $B(x)=B(w)=a$, $B(y)=B(z)=b$, $a\ne b$. Its two pairs of fine variables are
+\[
+ ((a,F(x)),(a,F(w)))\quad\hbox{and}\quad((b,F(y)),(b,F(z))).
+\]
+At least one pair is unequal because $(B,F)$ is good. A compression assigns a new local color to each realized fine-label variable, separately for each base class, then uses the tuple of base class and local color.
+\begin{theorem}[Exact refinement optimization]
+For every bad 4AP orient it to one of its unequal fine-label pairs; if there is only one, that choice is forced. For each base class $a$, form the graph $G_a$ of all its realized fine variables, with an edge for each oriented pair. The minimum total number of colors of any such compressed refinement is precisely
+\[
+ \min_{\text{orientations}}\sum_{a}\chi(G_a).
+\]
+\end{theorem}
+\begin{proof}
+Given orientations, properly color each graph and use disjoint local palettes for different base classes. Each bad AP has an oriented pair with distinct local colors, and every previously good AP remains good because base colors are preserved. Conversely, any valid refinement must distinguish at least one unequal pair on each bad AP; orient to such a pair. Its local color maps are proper colorings of the resulting graphs. Taking both minima proves equality.
+\end{proof}
+In particular, one may choose whole base classes in which to retain the original fine label. Type-I events (only one unequal pair) force the corresponding class; type-II events give an edge between their two possible classes. A vertex cover after accounting for forced classes suffices to refine only selected classes. This yields a precise sparse-refinement bound using a sum of local palette sizes, rather than their worst-case Cartesian product.
+\paragraph{Probabilistic quotient within the base.}
+Deduplicate events as constraints on the realized label variables. Let $\Delta_1,\Delta_2$ be the maximum number of one-pair and two-pair constraints, respectively, incident to any variable. Assign each variable independently a uniform label in $[K]$. The failure probabilities are $K^{-1}$ and $K^{-2}$ respectively; the two pairs in a type-II event use four distinct variables because the two base classes are distinct. By the asymmetric local lemma with weights $2/K,2/K^2$, it suffices that $K\ge4$, $K\ge32\Delta_1$, $K^2\ge32\Delta_2$: any event touches no more than four variables, and the sum of its neighbors' weights is at most $8\Delta_1/K+8\Delta_2/K^2\le1/2$, hence the product of their complementary weights is at least $1/2$. This is an exact compression criterion if the actual constraint degrees can be bounded. Use the logarithm of the maximum of each degree and 1 if a degree is zero. No such asymptotic bound is established here, and any base-preserving compression still obeys the base-range theorem.
+\section{Non-refinement quotients}
+To escape that actual base-range barrier, one must allow merges across base labels (or replace the base itself). Here is an exact formulation. For any already-good finite coloring $c$ with palette $P$, associate to every proper 4AP its set $E\subset P$ of three or four colors. A quotient $\phi:P\to P'$ is valid if and only if $|\phi(E)|\ge3$ for each such $E$. For each $E$ of size 3 fix the unique triple $E$; for size 4 choose any three of its elements. Form a graph of palette labels by making every chosen triple a clique.
+\begin{proposition}
+The minimum number of colors among quotients of $c$ equals the minimum chromatic number of these graphs over all triple choices.
+\end{proposition}
+\begin{proof}
+A proper graph coloring makes the chosen triple in every $E$ have three colors. Conversely, a valid quotient allows one to choose three distinct-image elements for each $E$, giving a graph properly colored by the quotient.
+\end{proof}
+This reduction is not a complexity shortcut by itself. It identifies constraints on actual realized labels and allows exact optimization without assuming the full Cartesian palette must survive.
+\paragraph{A quantitative non-refinement degree gate.}
+Deduplicate all mandatory pair constraints imposed by three-color APs, and all four-label sets. Write $\Gamma_3,\Gamma_4$ for the maximum number of these pair constraints and four-label sets incident to any realized palette label. Randomly quotient each label independently to $[K]$. A mandatory pair fails with probability $1/K$. A four-label set takes at most two quotient colors only if it is constant on the two parts of one of its seven nontrivial bipartitions, so its failure probability is at most $7/K^2$ (the monochromatic event is included). Use asymmetric local lemma weights $2/K$ and $14/K^2$. It suffices that
+\[
+ K\ge4,\qquad K\ge32\Gamma_3,\qquad K^2\ge224\Gamma_4.
+\]
+Indeed each event involves at most four palette variables, so its neighbor-weight sum is at most $8\Gamma_3/K+56\Gamma_4/K^2\le1/2$. The complementary product is at least $1/2$, verifying the local lemma. This yields a genuine upper bound on a compressed coloring independent of the raw Cartesian palette size, and unlike the previous refinement result can merge across base labels. If on sufficiently dense all-$N$ scales the source realized constraint degrees obey $\ln\Gamma_3=o(\sqrt{\ln N})$ and $\ln\Gamma_4=o(\sqrt{\ln N})$, this criterion gives the missing sub-square-root coloring bound and, through the palette-size bridge, forces $C_{4c}=0$. With the degree constants $c_3,c_4$ instead of little-o, its logarithmic palette coefficient is bounded by $\max(c_3,c_4/2)$ in the same log convention. Use the logarithm of the maximum of each degree and 1 if a degree is zero. Establishing either degree estimate is an open mathematical task, not a property verified in the original proof or the finite examples below.
+
+A simpler certified operation is a matching of safe merges: a candidate pair must not occur together in any three-color AP, and two chosen disjoint merge pairs must not both occur in the color set of one four-color AP. These conditions are sufficient: each three-color AP loses no distinct colors, and each four-color AP loses at most one. The following special case gives a constructive finite quotient.
+\begin{lemma}[Singleton adjacent merges]
+In any good coloring, take disjoint pairs of adjacent vertices whose colors are singleton classes, whose starting positions differ by at least three, and which lie together only in four-color 4APs. Merge the two colors of each chosen pair. The result remains good.
+\end{lemma}
+\begin{proof}
+Both singleton colors occur together only in 4APs containing the two adjacent vertices. Any such AP has step 1. It originally has four colors by hypothesis. A length-four unit-step window cannot contain two complete chosen adjacent pairs whose starts differ by at least three. Thus the number of distinct colors decreases by at most one, and no originally three-color AP loses a color.
+\end{proof}
+These quotients deliberately do not preserve the original base stamp/norm labels.
+\section{Finite exact checks and limitations}
+Use the actual source stamp $\big(\lfloor16a/q\rfloor,a\bmod2,\lfloor\log_2(a+1)\rfloor\bmod3,\lfloor\log_2(q-a)\rfloor\bmod3\big)$, squared norm, and the prior cubic-norm ABBA-free fine coloring over a prime fourth-power modulus \cite{ours}. For $D=2$, the complete bad-AP list is computed by enumerating equal-base inner pairs $y,z$ and checking the unique outer points $2y-z,2z-y$; the source carry result makes this an exhaustive list. The two tested radices have disjoint base-class supports among all these events. Thus each event requires at least one extra color in one of its distinct local classes, and an orientation assigning a single pair per event attains this minimum. Then apply singleton adjacent merges with starts divisible by three. The final assignments are independently checked against every proper integer 4AP.
+\begin{center}
+\begin{tabular}{rrrrrr}
+$q$ & $N=q^2$ & base labels & bad events & refined & merged quotient\\\hline
+129 & 16641 & 16456 & 19 & 16475 & 11149\\
+257 & 66049 & 64771 & 190 & 64961 & 44184
+\end{tabular}
+\end{center}
+The direct integer checker evaluated 46,145,493 and 727,045,376 progressions per witness, respectively; all pass. There are 19 type-II events in the first instance and 189 type-II plus one type-I in the second. The base-preserving optima above are exact for those base classes only, not global $h(N)$ optima. The non-refinement quotients are much weaker than known global bounds and do not change the asymptotic frontier. For the non-refinement local-lemma criterion, the direct integer enumeration also gives exact maximum degree of mandatory pairs $\Gamma_3=12,22$ on the refined witnesses, and upper bounds $\Gamma_4\le27722,112767$ by counting occurrences (deduplication can only decrease incidence). The stated local-lemma inequalities then certify existence of quotients with 2492 and 5026 colors respectively. The finite existence bounds were also realized by a deterministic resampling search on the actual original palette labels. At K=2492 the first quotient uses 2490 colors after 56 resampling steps; at K=5026 the second uses 5026 after 194 steps. Exact maps and full integer assignments were preserved, and every proper integer 4AP was checked independently for both. This is an explicit finite construction, not a competitive global record or an asymptotic degree estimate. They demonstrate that counting the Cartesian labels, or even their raw realized base range, is not an obstruction once one can merge across base classes. A scalable bound on the quotient graph constraints, or a new base/carry interface, remains the necessary research step.
+\begin{thebibliography}{9}\raggedright
+\bibitem{palomar} Danil Pokulevskii, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}; archived source commit 3bba89d23510420d35233921c1bc1a0ac5fd8077.
+\bibitem{tao} Terence Tao et al., \href{https://github.com/teorth/optimizationproblems/blob/0252d21c8a4dc44298e489a7945e2aa716ed4b7d/constants/4c.md}{Optimization Constants in Mathematics, 4c}, pinned catalogue snapshot 0252d21c8a4dc44298e489a7945e2aa716ed4b7d.
+\bibitem{ours} Alexander Stephen Donahue, \href{https://github.com/0thernes/erdos-160-three-color-4ap/tree/10fa57e6dfd90b9a6a45f112895610df9aff85ed}{Erdos 160 source-bound reconstruction and parameter frontier}, exact pinned revision 10fa57e6dfd90b9a6a45f112895610df9aff85ed.
+\end{thebibliography}
+\paragraph{Verification and contribution status.} The new main theorems are analytical and finite computational. Four limited natural-number support lemmas (span, parity-count contradiction, and two exact numerical comparisons) have a clean local Lean 4.36.0 build and fresh checker; the cyclic counting, full label theorem, graph results, probabilistic claims and asymptotics are not formalized. The registered source result remains attributed to its author, and the prior cubic-norm proof to Shi--Dong and the pinned reconstruction. Research direction by Alexander Stephen Donahue; OpenAI ChatGPT/Dot assisted mathematical discovery, red-team checks, finite reproducibility and typesetting. No general lower bound on $h(N)$, new record upper, exact asymptotic or DOI is asserted.
+\end{document}

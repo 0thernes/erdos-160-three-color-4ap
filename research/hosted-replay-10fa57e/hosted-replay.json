@@ -1,0 +1,151 @@
+{
+  "repository": "0thernes/erdos-160-three-color-4ap",
+  "run_id": 51882309412,
+  "head": "10fa57e6dfd90b9a6a45f112895610df9aff85ed",
+  "workflow": "Manual pinned Lean replay",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "arithmetic",
+      "job_id": 160404297033,
+      "artifact_id": 17886695919,
+      "artifact_sha256": "6a511ece8c3f50e01b5ace9fe19dd91f61d9d3e4ec42b4cd0c3e535d326583a1",
+      "artifact_bytes": 749,
+      "members": [
+        {
+          "name": "axioms.txt",
+          "bytes": 241,
+          "sha256": "b83fd71cd4fa04d41da9ec6a3048b77340631491779883ee420b991fbda6aa2f",
+          "text": "'Erdos160.ParameterFrontier.palette_quartic_budget' depends on axioms: [propext]\n'Erdos160.ParameterFrontier.abstract_power_elimination' depends on axioms: [propext]\n'Erdos160.ParameterFrontier.radius_constant' does not depend on any axioms"
+        },
+        {
+          "name": "fresh-status.txt",
+          "bytes": 24,
+          "sha256": "c8d36019bb740c888cd0e35dd4454d5b0fe821c8a72b7f450259ddd3835712eb",
+          "text": "fresh checker exit zero"
+        },
+        {
+          "name": "fresh.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "name": "lean-version.txt",
+          "bytes": 106,
+          "sha256": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+          "text": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+        }
+      ]
+    },
+    {
+      "name": "own",
+      "job_id": 160404297372,
+      "artifact_id": 17885854723,
+      "artifact_sha256": "b377f87759e6f403bf6666102559e458cb59bb17c3615e93b3b9d006c9a9ea9b",
+      "artifact_bytes": 1229,
+      "members": [
+        {
+          "name": "axioms.txt",
+          "bytes": 120,
+          "sha256": "57ee67fa0a14932e25846efa53892a7fc6400c551dba9f18f3e2408d2a928d28",
+          "text": "'UncondCrowns.Erdos160.erdos160_all_N_quarter_plus_little_o' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "name": "build.txt",
+          "bytes": 98,
+          "sha256": "446ffae7c010764640de86173f1ab0cb06c074e2d07ff0215137a13ac2b307b0"
+        },
+        {
+          "name": "fresh-status.txt",
+          "bytes": 24,
+          "sha256": "c8d36019bb740c888cd0e35dd4454d5b0fe821c8a72b7f450259ddd3835712eb",
+          "text": "fresh checker exit zero"
+        },
+        {
+          "name": "fresh.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "name": "lean-version.txt",
+          "bytes": 106,
+          "sha256": "01f8629898949bce2261924a9749745e5434241a5957e710f418ad7aff6dc7a2",
+          "text": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+        },
+        {
+          "name": "post-source.txt",
+          "bytes": 27,
+          "sha256": "8e24e1283cbc77de47747f9663e8ca2740f2149bf51ce06d7fdf713ad4fb408c",
+          "text": "OWN SOURCE AND CONFIG PASS"
+        },
+        {
+          "name": "source.txt",
+          "bytes": 27,
+          "sha256": "8e24e1283cbc77de47747f9663e8ca2740f2149bf51ce06d7fdf713ad4fb408c",
+          "text": "OWN SOURCE AND CONFIG PASS"
+        }
+      ]
+    },
+    {
+      "name": "external",
+      "job_id": 160404297296,
+      "artifact_id": 17885589408,
+      "artifact_sha256": "35c1e09ad09e2df351f57ac4286a0c582e05ebe9ce206fc0e97ee52c44fca7ba",
+      "artifact_bytes": 4388,
+      "members": [
+        {
+          "name": "axioms.txt",
+          "bytes": 86,
+          "sha256": "5fdeda9accb69da5973215b3f9f59bfdbad42808f3dee768b06fc8a39534ed36",
+          "text": "'E160Upper.erdos160_upper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "name": "build.txt",
+          "bytes": 3734,
+          "sha256": "3f628e1255f01a30e5ea46944288169930f2d4114e2b7de448567b3a5286107c"
+        },
+        {
+          "name": "cache.txt",
+          "bytes": 9134,
+          "sha256": "b9da52593850b2d06f899f14c31380a52d85530d59f5e86c25d587101dac19fd"
+        },
+        {
+          "name": "dependencies.txt",
+          "bytes": 22,
+          "sha256": "00ea91baaa2d542adc3acd96fa0ce4ffb28c63d1d6097cd93cdc176c9cfd5032",
+          "text": "DEPENDENCY PIN PASS 9"
+        },
+        {
+          "name": "fresh-status.txt",
+          "bytes": 24,
+          "sha256": "c8d36019bb740c888cd0e35dd4454d5b0fe821c8a72b7f450259ddd3835712eb",
+          "text": "fresh checker exit zero"
+        },
+        {
+          "name": "fresh.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "name": "lean-version.txt",
+          "bytes": 106,
+          "sha256": "eb22144228dd41cd51a0c84af4f976cd0cef473102dcf99b60be756b11f2b95a",
+          "text": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+        },
+        {
+          "name": "post-dependencies.txt",
+          "bytes": 22,
+          "sha256": "00ea91baaa2d542adc3acd96fa0ce4ffb28c63d1d6097cd93cdc176c9cfd5032",
+          "text": "DEPENDENCY PIN PASS 9"
+        },
+        {
+          "name": "source.txt",
+          "bytes": 23,
+          "sha256": "386f24f70bc24952d27205a614e03513b754586205b09ebc13e691a1fbc4f3f3",
+          "text": "ARCHIVE SOURCE PASS 35"
+        }
+      ]
+    }
+  ],
+  "scope": "Source-pinned hosted Lean build, target axiom audit, fresh leanchecker exit and source/dependency pin recheck. Distinct from new official Palomar registration, con-ron/nanoda or external peer review. Only v0.2 target artifacts; not the v0.3 analytic paired-edge/lens theorems."
+}

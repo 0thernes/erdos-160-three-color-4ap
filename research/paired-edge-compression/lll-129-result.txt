@@ -1,0 +1,1 @@
+N=16641, input_palette=16475, K=2492, actual_colors=2490, initial_bad=58, resampled=56, max_queue=58

@@ -1,0 +1,20 @@
+[
+  {
+    "q": 129,
+    "N": 16641,
+    "previous_colors": 16475,
+    "merged_pairs": 5326,
+    "new_colors": 11149,
+    "accepted_starts_sha256": "3caf75a10ce7c8418b37196bb02b83303fbcaa9d6d690b42280681c05f0bd241",
+    "scope": "non-base-preserving safe quotient, finite only"
+  },
+  {
+    "q": 257,
+    "N": 66049,
+    "previous_colors": 64961,
+    "merged_pairs": 20777,
+    "new_colors": 44184,
+    "accepted_starts_sha256": "b2b4ce543367b3d2fd17d63bf1009601f4231af23fc46f29a9771e4ccb00c827",
+    "scope": "non-base-preserving safe quotient, finite only"
+  }
+]

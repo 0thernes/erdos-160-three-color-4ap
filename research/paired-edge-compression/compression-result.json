@@ -1,0 +1,26 @@
+[
+  {
+    "N": 16641,
+    "q": 129,
+    "d": 2,
+    "base_classes": 16456,
+    "events": 19,
+    "one_pair": 0,
+    "two_pair": 19,
+    "local_palette": 16475,
+    "extra": 19,
+    "scope": "exact minimal additional palette among base-preserving refinements for this finite instance; not global h optimum"
+  },
+  {
+    "N": 66049,
+    "q": 257,
+    "d": 2,
+    "base_classes": 64771,
+    "events": 190,
+    "one_pair": 1,
+    "two_pair": 189,
+    "local_palette": 64961,
+    "extra": 190,
+    "scope": "exact minimal additional palette among base-preserving refinements for this finite instance; not global h optimum"
+  }
+]

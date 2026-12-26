@@ -39,3 +39,5 @@ assert (root / "parameter-frontier.pdf").read_bytes().startswith(b"%PDF-")
 assert hashlib.sha256((root / "ParameterArithmetic.lean").read_bytes()).hexdigest() == "a7bcd1308ebfb2072f0bd8a322c3d53a8c0999b44d29a40071bdb70cf90b4b96"
 assert hashlib.sha256((root / "LICENSE").read_bytes()).hexdigest() == "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
 print(f"PASS: {len(listed)} exact file hashes, all finite replays, three PDF signatures, 20 initial and 35 final source receipts, parameter frontier diagnostics")
+
+subprocess.run([sys.executable, str(root / "replay-v03.py")], check=True)

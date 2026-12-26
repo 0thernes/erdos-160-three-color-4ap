@@ -1,0 +1,23 @@
+{
+  "catalogue": {
+    "repository": "teorth/optimizationproblems",
+    "commit": "0252d21c8a4dc44298e489a7945e2aa716ed4b7d",
+    "file": "constants/4c.md",
+    "git_blob": "b4e192ea7e37f898b02c1a492a5393810d01c7b4",
+    "sha256": "3f3d9b0ca35139be97e757067f20c2d2efeef9d6493dbab8cfe0c7265063f93f",
+    "scope": "pinned 4c starred candidate 2.505331884734 and listed end-to-end Mathlib 2.505332611, both asterisk retained"
+  },
+  "registered_external": {
+    "registry": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json",
+    "repository": "PalomarArchive/555tery--palomar-formalization--eba4f302fba2",
+    "commit": "3bba89d23510420d35233921c1bc1a0ac5fd8077",
+    "file": "erdos160-upper/E160Upper/Digits.lean",
+    "git_blob": "cac66cedaca27c65df2adf2b2939b5e1d6a30477",
+    "scope": "source universal digit stamp/pair carry interface; no fresh replay claimed here"
+  },
+  "own": {
+    "repository": "0thernes/erdos-160-three-color-4ap",
+    "commit": "10fa57e6dfd90b9a6a45f112895610df9aff85ed",
+    "scope": "source-bound reconstruction of registered and prior cubic norm proof, plus Cartesian parameter frontier"
+  }
+}

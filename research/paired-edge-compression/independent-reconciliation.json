@@ -1,0 +1,47 @@
+{
+  "schema": "final-160-review-reconciliation-v1",
+  "source_manifest": "a46aa8c3312a8eb68c8e6b6622fbd1c17bdc7eec2f5736b949336acf3827a57d",
+  "members": 29,
+  "exact_unchanged_prior_reviewed_files": [
+    "color-129-2.txt",
+    "color-257-2.txt",
+    "merged-129-2.txt",
+    "merged-257-2.txt",
+    "compression-result.json",
+    "merged-result.json",
+    "construct.py",
+    "compress.py",
+    "merge-singletons.py",
+    "verify-full.rs"
+  ],
+  "reviewed_revised_files": [
+    "paired-edge-compression.tex"
+  ],
+  "independent_LLL_witnesses": [
+    {
+      "q": 129,
+      "original_palette": 16475,
+      "quotient_palette": 2490,
+      "complete_bad_AP_candidate_count": 111856,
+      "mandatory_pairs": 1861,
+      "Gamma3": 12,
+      "Gamma4_occurrence_upper": 27722,
+      "K": 2492,
+      "map_exact": true,
+      "good": true
+    },
+    {
+      "q": 257,
+      "original_palette": 64961,
+      "quotient_palette": 5026,
+      "complete_bad_AP_candidate_count": 868206,
+      "mandatory_pairs": 12578,
+      "Gamma3": 22,
+      "Gamma4_occurrence_upper": 112767,
+      "K": 5026,
+      "map_exact": true,
+      "good": true
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{proposition}{Proposition}
+\setlength{\emergencystretch}{3em}
+\title{A common-center lens obstruction in the registered Erd\H{o}s 160 random-family model}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We isolate a probabilistic obstruction to replacing the registered thin-shell construction's center-identifying hashes by random family-only common-center alignment. In the actual independent-center model, the relative intersection volume of the relevant outer balls is exponentially smaller than the forbidden inner ball. Even increasing the number of draws per block cannot make both good-family existence and sufficient common-center alignment highly probable under the source family-count budget. This is not an impossibility of correlated or deterministic choices, a lower bound for the true coloring function, or a disproof of the registered theorem.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25.\quad\textbf{Keywords:} random centers, thin shells, coloring, arithmetic progressions.
+\section{Preliminaries and exact source model}
+The registered proof \cite{palomar} for Erd\H{o}s Problem 160 uses a finite probability model realized from the membership patterns of Euclidean balls, independent center draws in each family and block, and a finite-box mixing system. Our analysis fixes one nonconstant box four-term progression and a suitable mixing system/scale before drawing centers. In at least $m/32$ moderate blocks, the scaled step has squared norm at least $\delta n$, where $\delta n=10000$ at the source parameters. The outer endpoints $x,w$ are separated by $a=3\|h\|\ge3\sqrt{\delta n}$. Let $r=\sqrt n$, $r_i=\sqrt{(1-\delta/2)n}$, and let $a_0$ be the probability that one sampled center lies in a particular outer radius-$r$ ball. The source chooses $Q$ independent centers per block/family with $1000\le Qa_0\le1001$, and $L\le e^{2m}$ families. The source's finite model preserves the complete membership-pattern law, so intersections of the balls retain the corresponding Euclidean volume probabilities.
+\section{Lens bound}
+For $v\in B_r(x)\cap B_r(w)$,
+\[
+ \|v-(x+w)/2\|^2+a^2/4=(\|v-x\|^2+\|v-w\|^2)/2\le r^2.
+\]
+The intersection thus lies in a ball of radius $\sqrt{r^2-a^2/4}$, or is empty when $a>2r$. At $a=2r$ its volume vanishes for $n>0$. For the actual $0<\delta<4/9$, the lens volume fraction relative to the radius-$r$ ball is bounded by
+\[
+ \theta\le(1-9\delta/4)^{n/2}\le e^{-9\delta n/8}.
+\]
+The forbidden inner ball fraction is $\theta_i=(1-\delta/2)^{n/2}$. Dividing yields
+\[
+ \frac\theta{\theta_i}\le
+ \left(1-\frac{7\delta/4}{1-\delta/2}\right)^{n/2}
+ \le e^{-7\delta n/8}.
+\]
+\section{Fixed draw count and arbitrary-draw tradeoff}
+\begin{proposition}
+At the source draw count and $\delta n=10000$, the probability that some family has a common center in at least $m/32$ of the fixed progression's moderate blocks is less than $e^{-348m}$.
+\end{proposition}
+\begin{proof}
+In each moderate block the probability that any of the $Q$ drawn centers lies in the intersection is at most $Qa_0\theta\le1001e^{-11250}$. Independent blocks and a union bound over subsets of at least $\lceil m/32\rceil$ moderate blocks give probability at most $2^m(1001e^{-11250})^{m/32}$ per family. Union bounding over $L\le e^{2m}$ families and using $\ln1001<8$, $\ln2<1$ gives the stated result.
+\end{proof}
+The original hash matching step is not replaced in the registered proof; these estimates constrain the proposed family-only shortcut, not the source proof itself.
+\begin{proposition}
+Allow arbitrary positive integer $Q$ with independent draws and retain $L\le e^{2m}$. If the probability that some family is good for even one fixed outer point is at least $1/2$, the probability of the common-center alignment event above is less than $e^{-270m}$ at $\delta n=10000$.
+\end{proposition}
+\begin{proof}
+Write $t=Qa_0$. A good family must avoid the inner-radius ball in every block. Its probability is at most $e^{-mt\theta_i}$. Union bounding over families, the hypothesis implies $t\theta_i\le2+\ln2/m<3$. The probability of a common center in a moderate block is at most $t\theta\le3e^{-7\delta n/8}$. Therefore the probability of the alignment event is at most $e^{3m}(3e^{-8750})^{m/32}<e^{-270m}$, using $\ln3<2$. This does not rule out an individual rare realization satisfying both properties.
+\end{proof}
+\section{Scope and research implications}
+The theorem rules out a high-probability proof of family-only common-center alignment by changing $Q$ alone in this exact independent model and family budget. It does not rule out correlated sampling, a different family count, a new deterministic assignment, or conditional label information. The existing hash-identification step is precisely what avoids the naive alignment requirement. A new method must identify centers or certify the directional condition using different structural information. No lower bound for $h(N)$ or new Tao 4c bound follows.
+\begin{thebibliography}{9}\raggedright
+\bibitem{palomar} Danil Pokulevskii, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{Palomar record PALOMAR-2026-12-18-000083-v1}, archived project commit 3bba89d23510420d35233921c1bc1a0ac5fd8077, CentreMeasure, CentreSelection, Centres, Mixing, Nested and CentreBounds.
+\end{thebibliography}
+\paragraph{Status and contributions.} Scoped independent analytic derivation, separate AI-assisted mathematical review, exact elementary constant checks. No new Lean theorem for this geometry; the underlying external source Solution subsequently passed exact source-pinned hosted fresh Lean replay (separate v0.2 proof receipt). Research direction by Alexander Stephen Donahue; OpenAI ChatGPT/Dot assisted mathematical derivation, checking and typesetting. No new record, priority, DOI or official Palomar registration claimed.
+\end{document}

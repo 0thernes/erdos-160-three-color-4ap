@@ -1,0 +1,24 @@
+{
+  "binary_cases": 43680,
+  "range_cases": 132,
+  "source_stamp_cases": 241,
+  "quotient_checks": [
+    {
+      "q": 129,
+      "quotient": true,
+      "pre_colors": 16475,
+      "post_colors": 11149,
+      "lll_quotient": true,
+      "lll_colors": 2490
+    },
+    {
+      "q": 257,
+      "quotient": true,
+      "pre_colors": 64961,
+      "post_colors": 44184,
+      "lll_quotient": true,
+      "lll_colors": 5026
+    }
+  ],
+  "coefficient_comparison": "3^12>2^19 and (2.50534)^2<19/3"
+}
