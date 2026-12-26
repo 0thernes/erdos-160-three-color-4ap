@@ -1,0 +1,4 @@
+N=16641 cyclic=false source_palette=139 final_3AP_palette=139 absorbed=507 target_checks=920 endpoint_pairs=988009 largest=130 max_inserted_class=120 zero_mono3AP
+N=66049 cyclic=false source_palette=265 final_3AP_palette=265 absorbed=2303 target_checks=4508 endpoint_pairs=8198160 largest=257 max_inserted_class=250 zero_mono3AP
+N=16129 cyclic=true source_palette=322 final_3AP_palette=322 absorbed=5 target_checks=5 endpoint_pairs=412377 largest=81 max_inserted_class=21 zero_mono3AP
+N=2048383 cyclic=true source_palette=5713 final_3AP_palette=5713 absorbed=646 target_checks=681 endpoint_pairs=386902088 largest=729 max_inserted_class=146 zero_mono3AP

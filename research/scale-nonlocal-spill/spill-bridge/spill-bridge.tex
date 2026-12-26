@@ -1,0 +1,124 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\setlength{\emergencystretch}{3em}
+\title{Pooled deletion and cyclic repair: a finite bridge from Erd\H{o}s 160 palettes to progression-free colorings}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+A good Erd\H{o}s 160 coloring can have monochromatic three-term progressions, but every such progression in an ordinary interval is confined to a particular ordered tripartite pattern. We prove a two-thirds class-extraction inequality, an exact pooled-spill reduction and an endpoint-cover criterion. Exact finite repairs improve the previous $139$- and $265$-color source witnesses to whole-interval 3-AP-free palettes of $142$ and $270$. On a different source architecture, the ordinary two-/three-digit nonlocal quotients with $322$/$5713$ colors repair to cyclic 3-AP-free palettes of $323$/$5716$, respectively. The cyclic repairs legitimately amplify across arbitrary product lengths. These are finite and fixed-power family improvements, not an improved global Erd\H{o}s 160 or Tao 4c bound.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 05C15.\quad\textbf{Keywords:} arithmetic progressions, hitting sets, cyclic colorings, palette spill, additive combinatorics.
+\section{Definitions and ordered thirds}
+Let $h(N)$ be the minimum number of colors on $[0,N-1]$ such that every ordinary proper four-term arithmetic progression (4AP) uses at least three colors. Call such a coloring good for Erd\H{o}s 160. Let $r_3(N)$ be the maximum cardinality of a subset without a proper three-term AP (3AP), and $\chi_3(N)$ the least number of colors partitioning the entire interval into 3AP-free classes. For a subset $S$ of an interval, write $\chi_3(S)$ for its analogous induced 3AP coloring number in the original integer coordinates, with $\chi_3(\varnothing)=0$.
+
+\begin{lemma}[Ordered thirds]
+Every monochromatic proper 3AP $(x,x+d,x+2d)$ in a good Erd\H{o}s 160 coloring of $[0,N-1]$ is nonextendible both ways within the interval. In particular
+\[
+ d>N/4,\qquad
+ x<(N-1)/3,\quad N/3\le x+d<2(N-1)/3,\quad x+2d\ge2N/3 .
+\]
+\end{lemma}
+\begin{proof}
+If $x-d\ge0$ or $x+3d\le N-1$, an ordinary 4AP contains the monochromatic triple, and thus uses at most two colors, contradiction. Hence $x<d$ and $x+3d\ge N$. These give $4d>x+3d\ge N$. Since $x+2d\le N-1$ and $x<d$, $3x<x+2d\le N-1$. Put $y=x+d$ and $z=x+2d$. Then $3y-2x=x+3d\ge N$, so $y\ge N/3$. Also $y<2d$ implies $z=y+d>3y/2$, so $y<2(N-1)/3$. Finally $z=\tfrac23(x+3d)+\tfrac13x\ge2N/3$.
+\end{proof}
+Define the three integer parts by $x<N/3$, $N/3\le x<2N/3$, and $x\ge2N/3$. The lemma shows every original monochromatic 3AP has one vertex in each part.
+\begin{corollary}[Two-thirds class extraction]
+\[
+ r_3(N)\ge \frac{2N}{3h(N)}.
+\]
+For any good $k$-coloring, every individual class contains a 3AP-free subset of at least two thirds its size.
+\end{corollary}
+\begin{proof}
+In a class, delete its least populated third. Every same-class 3AP loses a vertex and at most one third of the class is deleted. Apply this to a largest class of a good $h(N)$-coloring, of size at least $N/h(N)$.
+\end{proof}
+This improves the elementary half-interval extraction factor $1/2$ to $2/3$, not the asymptotic exponent. The local per-class fraction is sharp: on $[0,2d]$ with $d\ge1$, the class $\{0,d,2d\}$ is a nonextendible proper 3AP and every other vertex may receive its own distinct label. Any ordinary 4AP containing all three equally spaced points would extend this triple, impossible in this interval. Thus the coloring is good and the largest 3AP-free subset of this particular class has only two points. This does not show sharpness of the global ratio involving $h(N)$.
+
+\section{Exact pooled-spill criterion}
+For each original good color class $C_b$ form its hypergraph of monochromatic 3AP triples. A deletion set $S$ eliminates all such triples in the remaining original classes if and only if it hits every hyperedge. Let $\tau_b$ denote the minimum size of a hitting set in class $b$. Since different classes are disjoint, the minimum deletion count overall is $\tau=\sum_b\tau_b$.
+\begin{theorem}[Pooled spill]
+For any hitting set $S$ of all original monochromatic 3APs in a good $k$-coloring,
+\[
+ \chi_3(N)\le k+\chi_3(S).
+\]
+Also
+\[
+ r_3(N)\ge\max_b(|C_b|-\tau_b)\ge\frac{N-\tau}{k}.
+\]
+\end{theorem}
+\begin{proof}
+Retain each original label outside $S$; these remaining classes are 3AP-free. Color $S$ using a fresh disjoint palette, so no triple mixing retained and spill labels can become monochromatic. This proves the first inequality. Within a class delete an optimal hitting set; its remaining subset is 3AP-free and has the stated cardinality. The maximum is at least the average.
+\end{proof}
+The best fresh spill size is obtained by minimizing $\chi_3(S)$ over hitting sets; a minimum-cardinality hitting set need not minimize its induced coloring number. Our finite procedure first optimizes deletion count, then tries different exact minimum cuts and improved spill colorings. We do not claim optimal spill size.
+
+There is a separate polynomial endpoint-only optimization. In each original class form a bipartite graph between the left and right third vertices; join $x,z$ if their ordinary midpoint is in the same class. By the ordered-thirds lemma, this records precisely the edges to hit if only endpoints may be deleted. A minimum endpoint-only deletion set is a bipartite minimum vertex cover. The usual alternating-path construction from a maximum matching supplies a cover of equal size: from unmatched left vertices traverse unmatched edges left-to-right and matched edges right-to-left, obtaining reachable sets $Z_L,Z_R$; the cover is $(L\setminus Z_L)\cup Z_R$. Every cover meets each edge of a matching and hence has at least matching size, so a verified equal-size matching and cover are an exact certificate. The outer thirds have no 3AP with endpoints in different outer thirds, since their midpoint lies in the middle third. Thus induced 3AP colorings of a left-only and right-only spill can reuse the same palette, and their union has induced coloring number the maximum of the two, not their sum.
+
+An elementary general upper bound is $\chi_3(S)\le\lceil4\sqrt{|S|}\rceil$ for nonempty $S$ (also valid for odd cyclic groups with their modular 3APs). Indeed among $m$ vertices there are at most $\binom m2$ distinct triples indexed by unordered endpoints, since the midpoint is uniquely determined (in an odd cyclic group 2 is invertible). Retain vertices independently with probability $m^{-1/2}$. The expected retained size minus retained triples is at least $\sqrt m/2$. Deleting one point from each retained triple produces a 3AP-free subset of at least this size for some outcome. Repeatedly remove such a subset as one color; when $m$ vertices remain, reducing by at least $\sqrt m/2$ decreases $\sqrt m$ by at least $1/4$, so at most the stated number of colors suffices. This coarse universal bound is not competitive with the explicit small spill witnesses, but it makes one sufficient structural spill-control condition quantitative. If deletion mass is $o(N)$, retained average is $(1-o(1))N/k$. A small spill overhead alone cannot turn a source palette with $\log k$ of order greater than $\sqrt{\log N}$ into a sub-square-root-log palette through this method.
+
+\section{Exact finite ordinary repairs}
+Two good source arrays from the prior multi-class surgery packet \cite{surgery} are the exact published files at commit \texttt{4e829144ca4ba0f9f66d57a69a9268849d67774f}; Git blob IDs are c524045e2a05a75195714cd76db39f41acaa664e and 2e82637dd464e04628791d07d17c49bb8778ef91 for dimensions $N=16641$ and $N=66049$. We use the exact local bytes matching both Git blob IDs. The four-digit-scale name is not used for these independent finite constructions. Exact endpoints in each class enumerate all triples.
+
+For each class with hyperedges $E$, select a fixed first edge $e$ and calculate
+\[
+ t(E)=\min_{v\in e}\bigl[1+t(\{F\in E:v\notin F\})\bigr],\quad t(\varnothing)=0.
+\]
+This is exact since every hitting set contains some $v\in e$, and the remaining edges must then be hit. A bitmask memoized version and an independent immutable edge-set/component version agree. The previously suggested first-edge tie choice and first-fit spill rule reproduce both initial finite palettes exactly:
+\[
+\begin{array}{r|rrrrr}
+ N&k&\text{Mono triples}&\text{Min deletion}&\text{First-fit spill}&\text{Palette}\\\hline
+16641&139&584&507&5&144\\
+66049&265&2722&2303&9&274
+\end{array}
+\]
+The nonempty memo state counts are 657 and 3769. Exact direct final scans reproduce 962,882 and 8,011,464 endpoint-pair tests with zero monochromatic 3APs. By choosing among tied optimal hitting sets and then finding positive finite spill-coloring witnesses, we obtain:
+\[
+\begin{array}{r|rrrr}
+ N&k&\text{Min deletion}&\text{Certified extra colors}&\text{Whole palette}\\\hline
+16641&139&507&3&142\\
+66049&265&2303&5&270\\
+16129&322&1&1&323\\
+2048383&5713&133&3&5716
+\end{array}
+\]
+The latter two use the exact distinct ordinary two- and three-digit quotient palettes from \cite{nonlocal}, not the prior surgery arrays. The two-digit palette has exactly one same-class ordinary triple. In the three-digit source there are 165 same-class ordinary triples in 28 merged classes (maximum 12 per class). Its 5,594 unmerged classes are already cyclic 3AP-free because the underlying product is cyclic-good for 4APs; the 119 merged classes are independently enumerated using 11,276,883 actual endpoint pairs. The proof of source cyclic goodness establishes zero missed triples in unmerged classes.
+
+Final independent full endpoint scans for the four improved rows check respectively 976,798; 8,179,106; 412,609; and 387,111,658 actual same-color endpoint pairs, all with zero monochromatic 3APs. SAT was used only to discover some positive spill assignments, and the final color witnesses are independently checked. No solver rejection or timeout is used as an optimality proof. Endpoint-only minimum covers for the four sources have sizes $529,2424,1,160$; their first-fit spill palettes have sizes $6,10,1,6$, so they were not better here. The source files, minimum-cut recipes, selected deleted-point/color pairs, direct verifiers, and finite receipts accompany the paper.
+
+\section{Cyclic repair and all-length product transfer}
+Let $Q$ be odd. A cyclic 3AP-free coloring of the group $\mathbb Z/Q\mathbb Z$ has no monochromatic progression $x,x+d,x+2d$ with $d\not\equiv0\pmod Q$. Since $Q$ is odd, these three residues are distinct. A cyclic-good 4AP coloring is automatically cyclic 3AP-free: extending by a fourth point would otherwise give a nonzero-step 4AP using at most two colors. The ordinary nonlocal quotients need not have this property, so we repair them separately by enumerating modular triples. For each unordered distinct endpoint pair in a class its modular midpoint is the unique residue $y$ with $2y\equiv x+z\pmod Q$, explicitly $((x+z+(Q\text{ if }x+z\text{ odd else }0))/2)\bmod Q$. This enumerates all modular triples. In the two- and three-digit radices $127^2,127^3$, which are also coprime to 3, a proper triple set has a unique midpoint; no duplicate set counting occurs. A modular spill uses the same residue-based triple condition.
+
+For the ordinary 322-color source there are 5 modular monochromatic triples, all in one original class, with five disjoint hypergraph components; minimum deletion is 5, and the five points need just one spill color. For the ordinary 5713-color source there are 800 same-class modular triples in 65 merged classes, in 631 connected components (maximum 16 edges per component). Exact component-wise hitting-set recursion gives minimum deletion 646. A three-color positive modular spill witness is independently verified. The full direct modular endpoint scans give:
+\[
+\begin{array}{r|rrrrr}
+ Q&k&\text{Modular triples}&\text{Min deletion}&\text{Extra}&\text{Cyclic 3AP palette}\\\hline
+16129&322&5&5&1&323\\
+2048383&5713&800&646&3&5716
+\end{array}
+\]
+The final scans check all 412,297 and 386,901,418 same-color modular endpoint pairs, with no monochromatic modular 3AP. The previous cyclic 4AP-good 5830-color assignment on $Q=127^3$ is independently checked by 382,038,502 modular endpoint pairs with no failure. Thus the repaired cyclic 3AP palette of 5716 is a genuine smaller finite coloring of that block, but is not asserted to be 4AP-good.
+
+\begin{theorem}[Exact cyclic 3AP product transfer]
+If an odd block modulus $Q$ admits a cyclic 3AP-free palette of size $K$, then for every $L\ge1$ the radix-$Q$ tuple product is cyclic 3AP-free on $\mathbb Z/Q^L\mathbb Z$, with $K^L$ colors when all local colors are realized. Consequently
+\[
+ \chi_3(N)\le K N^{\log_Q K}\quad(N\ge1).
+\]
+If a local color class has size $m$, then $r_3(Q^L)\ge m^L$ and $r_3(N)\ge m^{-1}N^{\log_Q m}$ for arbitrary $N\ge1$.
+\end{theorem}
+\begin{proof}
+Represent a nonzero modular step by $0<d<Q^L$. Let $i$ be the least radix-$Q$ position with $Q^i\mid d$ but $Q^{i+1}\nmid d$. For the residues $x,x+d,x+2d$ modulo $Q^L$, the lower digits agree; reduction modulo $Q^L$ does not change any of those digit residues. The position-$i$ digits modulo $Q$ are $\lfloor x/Q^i\rfloor+j(d/Q^i)\bmod Q$ for $j=0,1,2$, because the lower remainder is unchanged and subtracting a multiple of $Q^L$ changes the quotient by a multiple of $Q^{L-i}$. Their nonzero modular step gives a proper cyclic 3AP in the odd modulus. Its local colors are not all equal, so the tuple colors are not all equal. All tuples of realized colors occur independently. For arbitrary $N$, restrict the next power $Q^L\ge N$ to its first $N$ points to obtain the palette bound. Averaging the restricted palette gives $r_3(N)\ge N/K^L\ge K^{-1}N^{1-\log_Q K}$. Choosing the same size-$m$ color class in every digit gives $m^L$ 3AP-free residues, also free of ordinary 3APs. For $Q^L\le N<Q^{L+1}$ embed the previous scale and use $m^L\ge m^{-1}N^{\log_Q m}$.
+\end{proof}
+For $Q=127^3$ and $K=5716$, the palette exponent is about $0.5952856062$ and the averaging exponent for $r_3(Q^L)$ is $1-\log_Q5716\approx0.4047143938$. The actual largest class is 729, giving $\log_Q729\approx0.4535796281$ for this product lower bound. That largest class size is unchanged from the cyclic 5830-color source, so the smaller palette improves the average-color family, not that strongest actual class of this source. These fixed-base powers are far weaker than known Behrend-scale lower bounds; no improved Tao 4c coefficient follows.
+
+\section{Scope and reproducibility}
+The proofs concern exact finite source structures and a general 3AP transfer, without claiming global $h(N)$ improvement, global 3AP optimum, or a sub-square-root-log density. The direct ordinary and modular final checks, source vector hashes, component recursion, positive spill witnesses and independent hitting-set verifier are supplied. No new Lean formalization or official Palomar verification is claimed. AI assistance supported proof development, exact computation, typesetting and verification.
+\begin{thebibliography}{9}
+\bibitem{surgery} A. S. Donahue, coordinated atom exchanges and source palettes, \href{https://github.com/0thernes/erdos-160-three-color-4ap/tree/4e829144ca4ba0f9f66d57a69a9268849d67774f}{immutable source commit}.
+\bibitem{nonlocal} A. S. Donahue, \emph{Exact nonlocal product-palette quotients via arithmetic progression carry languages}, December 26, 2026, source SHA-256 manifest 8ebd27b4b27b2ddec0f617d08fa1d3e1a6b774b241ba9bb0b4593ed78a63d96a.
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}.
+\end{thebibliography}
+\end{document}
+

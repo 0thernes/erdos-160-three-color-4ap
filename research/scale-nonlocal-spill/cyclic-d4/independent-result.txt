@@ -1,0 +1,1 @@
+independent positive carry D4 pairs=5509927800 coverage_pruned=17008212 missing=4008 exact_match

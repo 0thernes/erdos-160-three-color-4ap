@@ -1,0 +1,41 @@
+{
+  "branch_bounds": [
+    {
+      "barrier_size": 190,
+      "bound": 333,
+      "component_count": 1008,
+      "removed": [
+        [
+          5238,
+          81765
+        ]
+      ]
+    },
+    {
+      "barrier_size": 190,
+      "bound": 332,
+      "component_count": 1009,
+      "removed": [
+        [
+          337,
+          40999
+        ],
+        [
+          338,
+          41000
+        ]
+      ]
+    }
+  ],
+  "exact_palette": 104643,
+  "fixed_power_exponent": 0.5965041001572199,
+  "inherited_missing": 1944,
+  "map_sha256": "449674be357327f188ea4b3dd98e11f2714b859e4a66a7a5ef7077e60289ce05",
+  "missing": 4008,
+  "missing_vertices": 1372,
+  "newly_missing": 2064,
+  "pairs": 5509927800,
+  "selected": 333,
+  "selected_pair_pairs": 55278,
+  "triangle_free": true
+}

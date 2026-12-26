@@ -1,0 +1,33 @@
+{
+  "all_target_failures": 0,
+  "enumerators": "all 7 CSV lists reproduced exactly",
+  "members": 57,
+  "modular_labels": [
+    323,
+    5716,
+    5830
+  ],
+  "modular_min_deletion": [
+    5,
+    646
+  ],
+  "modular_pairs": [
+    412297,
+    386901418,
+    382038502
+  ],
+  "ordinary_labels": [
+    142,
+    270,
+    323,
+    5716
+  ],
+  "ordinary_pairs": [
+    976798,
+    8179106,
+    412609,
+    387111658
+  ],
+  "primary": "8f7f8143f9f042be78b9de7b9e8124578f9e2be575b27fe1244ab439d5789ce0",
+  "scope": "finite witnesses and fixed-power transfer; no global h or 4c"
+}

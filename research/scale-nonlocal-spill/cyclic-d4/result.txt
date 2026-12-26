@@ -1,0 +1,1 @@
+D4 cyclic exact pairs=5509927800 prefixes=17009028 full_coverage_pruned=17008212 missing=4008 stored=4008

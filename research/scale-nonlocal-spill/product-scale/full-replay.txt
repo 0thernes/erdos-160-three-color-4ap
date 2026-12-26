@@ -1,0 +1,4 @@
+file=old-product.txt N=16129 palette=576 max_class=49 AP3=560746 AP4=42788630 total=43349376 mandatory_edges=158034 possible_edges=165600 pair_count=236236 role_tests=1417416 independently_valid_APs=560746
+file=half-terminal.txt N=16129 palette=576 max_class=53 AP3=553853 AP4=42795523 total=43349376 mandatory_edges=150596 possible_edges=165600 pair_count=252718 role_tests=1516308 independently_valid_APs=553853
+file=full-terminal.txt N=16129 palette=432 max_class=63 AP3=722984 AP4=42626392 total=43349376 mandatory_edges=92806 possible_edges=93096 pair_count=311728 role_tests=1870368 independently_valid_APs=722984
+file=new-product.txt N=16129 palette=324 max_class=81 AP3=960042 AP4=42389334 total=43349376 mandatory_edges=52324 possible_edges=52326 pair_count=410548 role_tests=2463288 independently_valid_APs=960042

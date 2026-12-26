@@ -1,0 +1,39 @@
+[
+  {
+    "N": 16129,
+    "best_seed": -1,
+    "best_sizes": [
+      5
+    ],
+    "best_spill": 1,
+    "classes": 1,
+    "components": 5,
+    "cyclic_3AP_palette": 323,
+    "exact_min_deletion": 5,
+    "max_component_edges": 1,
+    "memo_nonempty_masks": 5,
+    "modular_triples": 5,
+    "name": "D2",
+    "source_palette": 322
+  },
+  {
+    "N": 2048383,
+    "best_seed": 16030,
+    "best_sizes": [
+      343,
+      186,
+      95,
+      22
+    ],
+    "best_spill": 4,
+    "classes": 65,
+    "components": 631,
+    "cyclic_3AP_palette": 5717,
+    "exact_min_deletion": 646,
+    "max_component_edges": 16,
+    "memo_nonempty_masks": 891,
+    "modular_triples": 800,
+    "name": "D3",
+    "source_palette": 5713
+  }
+]

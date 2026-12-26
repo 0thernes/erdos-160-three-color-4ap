@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,hyperref}
+\newtheorem{theorem}{Theorem}
+\setlength{\emergencystretch}{3em}
+\title{Absorbing the 3-AP repair spill into existing Erd\H{o}s 160 source palettes}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+After hitting every original monochromatic three-term AP, deleted points need not be assigned fresh colors. An exact local insertion criterion permits absorption into existing progression-free classes whenever a destination is available. On four actual source palettes, all deleted points can be reinserted without increasing palette size: ordinary interval palettes 139 and 265, and cyclic 3-AP-free palettes 322 and 5713 on moduli $127^2$ and $127^3$. Complete independent insertion-log and endpoint replays certify the assignments. These are finite 3-AP colorings, not new global 4-AP or Tao 4c bounds.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 05C15.
+\section{Insertion criterion}
+Let a subset of an interval be partitioned into 3AP-free classes, and $x$ an uncolored vertex. Alternatively work in a cyclic group of odd modulus $Q\ge3$. 
+\begin{theorem}[Exact absorption]
+A class $B$ can accept $x$ without creating a proper monochromatic 3AP if and only if for all $y\in B$, no valid third completion
+\[
+ 2x-y,\quad 2y-x,\quad (x+y)/2
+\]
+lies in $B$. In an ordinary interval the completion must be integral and within the interval. In an odd cyclic group the expressions are modulo $Q$, with $2$ invertible.
+\end{theorem}
+\begin{proof}
+Any newly monochromatic triple contains $x$ since $B$ was 3AP-free. Choose a second vertex $y$. These three formulas correspond to either one being the midpoint, or both being endpoints. Conversely any listed completion in $B$ gives a forbidden triple. The vertices are distinct: $x\notin B$ and $x\ne y$, and in an odd cyclic group doubling is injective.
+\end{proof}
+After hitting all original monochromatic 3APs, insert the deleted points in some order and assign any available original color. If every insertion succeeds, no extra palette labels are needed. This is conditional on availability, not a universal theorem: on $N=3$, $h(3)=1$ since there is no proper four-term progression, but the full interval is not 3AP-free.
+
+\section{Finite exact witnesses}
+Use the exact minimum deletion sets from the preceding pooled-spill packet \cite{spill}. The retained source classes are 3AP-free in the corresponding ordinary or cyclic domain. Process deleted vertices by increasing value, trying current classes by increasing cardinality, with deterministic label tie order.
+\[
+\begin{array}{r|lrrr}
+N&\text{Domain}&\text{Source palette}&\text{Absorbed points}&\text{Final 3AP palette}\\\hline
+16641&\text{Ordinary}&139&507&139\\
+66049&\text{Ordinary}&265&2303&265\\
+16129&\text{Cyclic}&322&5&322\\
+2048383&\text{Cyclic}&5713&646&5713
+\end{array}
+\]
+These improve the earlier fresh-spill witnesses while using the same exact minimum deletion counts. The algorithm checked 920, 4508, 5 and 681 candidate destinations respectively. An independent log verifier checks every accepted insertion by enumerating the possible actual AP roles for the inserted vertex and a class vertex (in the modular case solving the step congruence with invertible role difference). It confirms that every deleted vertex is restored, then independently enumerates all final same-color endpoint pairs. The local role-test counts are 86,767; 829,602; 540; and 505,062. The full endpoint-pair counts are 988,009; 8,198,160; 412,377; and 386,902,088, all with zero monochromatic 3AP. The largest respective final classes are 130, 257, 81 and 729. Exact source arrays, deletion sets and accepted logs are included. The large final assignment is represented by its product label map and finite insertion log.
+
+These are unrestricted finite 3AP colorings obtained via source cleanup. They do not necessarily preserve the original good 4AP property or source color classes; no 4AP or coloring optimum is claimed.
+
+\section{Cyclic product scope}
+The cyclic repaired block at $Q=127^3$ uses 5713 colors, better within this finite architecture than the cyclic 5830-color 4AP source and the fresh-spill 5716-color 3AP palette. It is cyclic 3AP-free, so the exact product transfer from \cite{spill} applies. At a proper modular AP in $\mathbb Z/Q^L\mathbb Z$, select the least radix-$Q$ position where the nonzero modular step becomes nonzero modulo $Q$. The lower digits agree, and that digit's residues form a proper cyclic 3AP because $Q$ is odd. Its local colors cannot all agree, proving good tuple coloring. Thus $\chi_3(Q^L)\le5713^L$ and $\chi_3(N)\le5713N^{\log_Q5713}$ by restricting the next power. The average-class exponent improves within this fixed-power family, but the largest actual class is 729, unchanged from the prior cyclic 5830-color source. The associated strongest direct product class growth $729^L$ is unchanged. None of these fixed powers improves Behrend-scale lower bounds or yields a new Tao 4c coefficient.
+
+\section{Evidence scope}
+The exact minimum deletion proof and original source checks are in \cite{spill}; the present packet adds the accepted reinsertion logs and independent full final checks. The insertion theorem is analytical, not a new Lean or Palomar result. AI assistance supported formulation, computation, typesetting and verification.
+\begin{thebibliography}{9}
+\bibitem{spill} A. S. Donahue, \emph{Pooled deletion and cyclic repair: a finite bridge from Erd\H{o}s 160 palettes to progression-free colorings}, December 26, 2026, source SHA-256 manifest 8f7f8143f9f042be78b9de7b9e8124578f9e2be575b27fe1244ab439d5789ce0.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,76 @@
+{
+  "certificate": {
+    "D3_conflicts": 3738,
+    "D3_cyclic_selected": [
+      0,
+      1
+    ],
+    "D3_leaves": 4,
+    "D3_max_leaf_bound": 119,
+    "D3_missing_edges": 477,
+    "D3_nodes": 7,
+    "D3_selected": 119,
+    "maps": {
+      "cyclic-D3-map.txt": {
+        "palette": 5830,
+        "sha256": "b176c5ae20c967ce564dedfd0494cf335b4b6e26c6eb0d666b6a1d0cccb2084c"
+      },
+      "ordinary-D2-map.txt": {
+        "palette": 322,
+        "sha256": "a3ed2c25b5e88c864f0734de5511ac3d4c9d15a0c9e43fd5c2d144c9af150c34"
+      },
+      "ordinary-D3-map.txt": {
+        "palette": 5713,
+        "sha256": "c0790d045a38d4e83835052db2cc3e7e87e4cae7b5596820f0c6b4de92c03f35"
+      }
+    },
+    "ordinary_D2_cyclic_wrap_blockers": [
+      {
+        "labels": [
+          9,
+          9,
+          141,
+          18
+        ],
+        "pair": [
+          9,
+          18
+        ],
+        "start": 5347,
+        "step": 9069,
+        "vertices": [
+          5347,
+          14416,
+          7356,
+          296
+        ]
+      },
+      {
+        "labels": [
+          251,
+          103,
+          251,
+          306
+        ],
+        "pair": [
+          103,
+          306
+        ],
+        "start": 8507,
+        "step": 8312,
+        "vertices": [
+          8507,
+          690,
+          9002,
+          1185
+        ]
+      }
+    ]
+  },
+  "fresh_residual_replays": [
+    "independent residual-state automaton states=9 raw_transitions=145161 D2_missing=2 D3_missing=477 conflict_rows=3738 four_AP_conflicts=11 exact_match_all",
+    "independent cyclic residual automaton transitions=145161 D2_missing=0 D3_missing=6 conflict_rows=10 four_AP_conflicts=0 exact_match_all"
+  ],
+  "members": 39,
+  "primary_manifest": "8ebd27b4b27b2ddec0f617d08fa1d3e1a6b774b241ba9bb0b4593ed78a63d96a"
+}

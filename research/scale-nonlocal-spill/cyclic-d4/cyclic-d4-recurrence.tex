@@ -1,0 +1,94 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\setlength{\emergencystretch}{3em}
+\title{A cyclic four-digit quotient and regular-language recurrence for nonmandatory product-label pairs}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+The actual cyclic arithmetic progression pair language of a fixed digit palette is regular, with an exact absorbing rejection-state recurrence. A terminal-symbol coverage bitset avoids enumerating billions of pair words individually while still accounting for every pair. For the radix-127, 18-color digit map, both independent arithmetic automata certify exactly 4,008 nonmandatory pairs among all 5,509,927,800 cyclic four-digit product-label pairs. A compatible matching of 333 and elementary component bounds prove exact minimum quotient size 104,643. This cyclic quotient composes as a radix block at arbitrary dimension, improving the fixed-power internal product family; it remains weaker than the known global subpower upper bound. We also show that triangle-free missing graphs at small dimensions cannot be extrapolated indefinitely.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 68Q45, 05C70.\quad\textbf{Keywords:} arithmetic progressions, regular languages, carry automata, cyclic palettes, matching.
+\section{Arithmetic pair languages at arbitrary dimension}
+Use a fixed prime radix $q$ and a fixed cyclic-good digit map with $K$ realized labels: every nonzero modular four-term AP has at least three colors. Then its $D$-digit product is cyclic-good as well, by the least nonzero-step digit principle. A pair of distinct product labels is mandatory if it co-occurs in some cyclic AP with exactly three distinct labels; if not, it may be considered for merging. The exact pair-language automata were established in \cite{previous}: either the 24-state positive input carry automaton or the 9-state signed second-difference residual automaton. For each ordered pair of product-label words, test the 60 possibilities of its assigned AP roles and a repeated role pair. For each pattern keep the subset of arithmetic carry states reachable under its required digit labels and equality condition. The initial mask contains just the zero carry state; for ordinary APs a terminal zero state is required, whereas for cyclic APs modulo $q^D$ any terminal state is allowed. Distinct constrained product labels ensure a nonzero modular step.
+
+\begin{theorem}[Regular pair language and exact absorption recurrence]
+Fix the radix and digit coloring. The ordered pair-word language of cyclic nonmandatory distinct product labels is regular. Its counts admit a finite integer transfer-matrix recurrence, hence a rational generating function and a linear recurrence with constant integer coefficients. Moreover if $M_D$ denotes the number of unordered cyclic nonmandatory pairs at dimension $D$, then
+\[
+ M_{D+1}=K^2M_D+B_{D+1},\qquad B_{D+1}\ge0,
+\]
+where $B_{D+1}$ counts nonmandatory pairs that first become nonmandatory upon adding the final (most significant) digit. In particular every cyclic nonmandatory pair of lower-prefix words remains nonmandatory under arbitrary higher-digit extensions.
+\end{theorem}
+\begin{proof}
+A letter of the pair-word alphabet is $(u,v)\in[K]^2$, the two local digit labels. For each of the 60 role patterns, a letter acts deterministically on the current state mask by the union of transitions from its constituent arithmetic states. The combined vector of masks is therefore a state of a deterministic finite automaton; include a flag indicating whether the two words differ in some coordinate. For cyclic APs a distinct pair is nonmandatory exactly if every pattern has empty reachable set. The all-empty combined state is absorbing under every extension. If the pair words are equal there is always a constant AP digit path, so the all-empty state cannot be reached by an entirely diagonal pair word; the distinctness flag makes this condition explicit.
+
+For the count, let $A$ be the integer matrix whose $(s,t)$ entry is the number of alphabet letters sending combined deterministic state $s$ to $t$ (including the flag). If $u$ indicates the initial state and $v$ indicates cyclic nonmandatory distinct terminal states, the ordered count at length $D$ is $u^T A^D v$. Hence its formal generating function is $u^T(I-zA)^{-1}v$ and its linear recurrence follows from Cayley--Hamilton. Every distinct unordered pair corresponds to exactly two ordered words. We do not materialize this potentially enormous full deterministic state space.
+
+An already nonmandatory unordered lower-prefix pair consists of two distinct words. Append any pair of higher digit labels, in $K^2$ ways after fixing an orientation of the distinct lower words. These give $K^2$ distinct unordered pairs, all nonmandatory by absorption, and different lower-prefix pairs give disjoint extensions. Conversely each new nonmandatory pair either has such a lower prefix or is counted by $B_{D+1}$. This proves the recurrence and lower-prefix extension property.
+\end{proof}
+For ordinary APs the same finite-state construction supplies a rational count series, but rejection is not generally absorbing: an intermediate mask may miss zero while later returning to zero. Thus the cyclic recurrence must not be applied to ordinary lists. Nor does the cyclic recurrence alone give a useful asymptotic optimum quotient; missing edges can form large cliques and have additional four-label conflicts.
+
+\section{Exact terminal-symbol coverage}
+The pair alphabet has $K^2=324$ symbols in the present example. To count all four-digit cyclic nonmandatory pairs without a direct loop over billions of full label pairs, use three-digit lower prefixes and precompute a terminal-coverage bitset. For each role pattern $p$ and arithmetic carry state $s$, let $C_{p,s}$ be the subset of alphabet symbols admitting at least one outgoing transition under that pattern. Because cyclic acceptance at the last digit requires merely a nonempty outgoing state mask, a given pair of three-digit lower prefixes with current masks $S_p$ admits a mandatory final extension precisely for symbols in
+\[
+  \bigcup_{p=1}^{60}\bigcup_{s\in S_p} C_{p,s}.
+\]
+The complementary symbols are exactly its cyclic nonmandatory extensions. If this union covers all 324 symbols, the entire set of terminal extensions can be skipped without approximation.
+
+Process a pair of lower-prefix words only in canonical lower-prefix ordering $X<Y$, permitting every higher symbol. If $X=Y$, process just higher symbols with first label smaller than the second. Every distinct unordered full pair has exactly one orientation in this enumeration, because its lower prefixes are either distinct (which fixes orientation) or equal (then the final symbols fix it). Full numeric pair codes may be sorted afterwards for output. This exact pruning is valid for all levels; replacing the three-digit prefix by a longer one gives the same final-symbol criterion. Its computational cost can still grow rapidly with level. The method does not assert that all future levels are tractable.
+
+\section{Four-digit exact cyclic optimum}
+Use the explicit cyclic-good radix-127 digit coloring with 18 local labels from \cite{scale}. The exact data are bound to that source and the preceding automaton packet \cite{previous}. For four digits the source product has $18^4=104976$ labels and $q^4=260144641$ actual vertices. The two independent arithmetic automata use different carry descriptions, and their terminal coverage is implemented independently: the residual version precomputes coverage for each of the 512 possible state masks, while the positive version unions per-state coverage directly. Both account for all
+\[
+ \binom{104976}{2}=5,509,927,800
+\]
+unordered label pairs, by 17,009,028 canonical lower-prefix pairs. Full terminal coverage prunes 17,008,212 prefixes; only the complements need to be listed. Both independent computations yield the identical 4,008 nonmandatory pairs, on 1,372 incident labels. The missing graph is triangle-free (direct neighbor-intersection check on every edge).
+
+Previously $M_3=6$. By the absorbing-prefix theorem exactly $6\cdot18^2=1944$ of the four-digit missing pairs are inherited from lower nonmandatory three-digit pairs. The exact set inclusion is checked, and the remaining $2064$ are newly missing. This is a finite identity, not an extrapolation of future $B_D$.
+
+As the missing graph is triangle-free, the compatible matching criterion of \cite{previous} applies exactly. A selected matching of 333 nonmandatory edges is supplied; both arithmetic automata verify all $\binom{333}{2}=55278$ pairs of selected edges have no cyclic four-label AP conflict. Thus merging them gives a good cyclic quotient of size $104976-333=104643$.
+
+For the matching upper bound, define candidate edges (their entries are lex product label codes)
+\[
+ e=\{5238,81765\},\qquad
+ f=\{337,40999\},\qquad g=\{338,41000\}.
+\]
+The two independent cyclic four-label tests certify that $e$ conflicts with both $f$ and $g$. Every compatible matching therefore either omits $e$, or includes $e$ and omits both $f,g$. The attached component certificates provide the corresponding upper bounds:
+\[
+\begin{array}{lrrr}
+\text{Deleted candidates}&|S|&\text{Components after deleting }S&\text{Matching upper bound}\\\hline
+e&190&1008&333\\
+f,g&190&1009&332
+\end{array}
+\]
+For each branch, $S$ is a supplied set of graph vertices. Any matching has at most $|S|+\sum_C\lfloor |C|/2\rfloor$ edges, since at most $|S|$ matched edges meet $S$, and the others lie in components $C$ of the graph after deleting $S$. The pure certificate verifier checks the exact remaining graph, every component size and the stated bound. This is an elementary checkable upper certificate, independent of any optimization search's claim.
+\begin{corollary}
+The unrestricted quotient optimum of the given cyclic four-digit product source classes is exactly $104643$.
+\end{corollary}
+This does not optimize arbitrary colorings of the cyclic group or colorings that may split original product classes.
+
+\section{Actual block amplification and a structural caveat}
+Let $Q=q^4=127^4=260144641$ and $g$ be the certified cyclic block quotient with $K_*=104643$ colors. Its label-level map is supplied; a residue's color is obtained by reading its four radix-127 digits, encoding the four local colors as a product label, and applying the stored quotient map. Taking this block coloring independently at each radix-$Q$ digit yields a good product coloring for every block length $L$, by the same least nonzero-step argument. Therefore
+\[
+ h(Q^L)\le K_*^L,\qquad h(N)\le K_* N^{\log_Q K_*}\quad(N\ge1),
+\]
+using the next block scale and restriction for arbitrary $N$. The exponent is about $0.5965041002$, smaller than the previous 5830-color three-digit cyclic quotient exponent $0.5966444679$ and the original local product exponent $0.5966680696$. This is a legitimate nonlocal product-family improvement. It is a fixed-power upper bound, asymptotically weaker than the registered subpower upper bound of Danil Pokulevskii \cite{registered}. No new global upper estimate or Tao 4c coefficient is asserted.
+
+The triangle-free hypothesis in the exact matching criterion is genuinely finite-level. Take any one merged pair $(a,b)$ from the valid cyclic three-digit block quotient \cite{previous}, and use that quotient independently on two blocks. The four original six-digit product labels
+\[
+ (a,a),\ (a,b),\ (b,a),\ (b,b)
+\]
+(in block notation) all merge into one label of a good cyclic product quotient. Hence each of their six original pairs is nonmandatory in the six-digit product, giving a clique of size four. This proves directly that the triangle-free property of the two-, three- and four-digit missing graphs cannot hold at all higher dimensions. Optimizing higher-dimensional quotients may require genuinely multi-label merged classes, not only matchings.
+
+\section{Reproducibility and scope}
+Exact pair lists, selected matching, branch component certificates, label-level quotient map, and both independently implemented terminal-coverage and compatibility verifiers are supplied. The computation certifies all pairs on this fixed cyclic source palette by the proven arithmetic path-language equivalence; it does not enumerate every individual AP in the group of order 260,144,641. The general automaton recurrence and block amplification are analytical, not Lean or new Palomar results. AI assistance supported derivation, implementation, search and typesetting.
+\begin{thebibliography}{9}
+\bibitem{previous} A. S. Donahue, \emph{Exact nonlocal product-palette quotients via arithmetic progression carry languages}, December 26, 2026, source SHA-256 manifest 8ebd27b4b27b2ddec0f617d08fa1d3e1a6b774b241ba9bb0b4593ed78a63d96a.
+\bibitem{scale} A. S. Donahue, \emph{Prefix-local product recoloring and bounded-step common-refinement surgery for Erd\H{o}s 160}, December 26, 2026, source SHA-256 manifest c38c17ba6c2fb52bf0692983672e776e5e85845bbdaa71a6e250f8c9b99c52ba.
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}.
+\end{thebibliography}
+\end{document}

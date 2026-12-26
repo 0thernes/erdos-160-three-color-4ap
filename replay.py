@@ -44,3 +44,16 @@ subprocess.run([sys.executable, str(root / "replay-v03.py")], check=True)
 subprocess.run([sys.executable, str(root / "replay-v03-addendum.py")], check=True)
 
 subprocess.run([sys.executable, str(root / "research" / "mobility-multiclass" / "replay.py")], check=True)
+
+# Sealed developmental source bytes plus independent portable exact replay.
+packet = root / "research" / "scale-nonlocal-spill"
+rows = {}
+for line in (packet / "MANIFEST.sha256").read_text(encoding="utf-8").splitlines():
+    expected, name = line.split("  ", 1)
+    path = packet / name
+    assert path.resolve().is_relative_to(packet) and name not in rows
+    assert hashlib.sha256(path.read_bytes()).hexdigest() == expected
+    rows[name] = expected
+assert len(rows) == 171
+assert hashlib.sha256((packet / "MANIFEST.sha256").read_bytes()).hexdigest() == "a261c9956ebbc8e1b536c24e6fe110959d469d5d1b85a288ceb29ecfcb674a54"
+subprocess.run([sys.executable, str(packet / "replay.py")], check=True)

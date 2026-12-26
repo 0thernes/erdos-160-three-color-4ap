@@ -1,0 +1,22 @@
+{
+  "log_sha256": "33668cbdedc1ac4faf8700c8d77fbb2fcc96ef2751465a391a0dca6d129b3e51",
+  "phases": [
+    {
+      "after": 432,
+      "merges": 12446,
+      "peak": 2448,
+      "splits": 11557,
+      "stage": 1,
+      "zero_atom_name": 525
+    },
+    {
+      "after": 324,
+      "merges": 12446,
+      "peak": 1836,
+      "splits": 11557,
+      "stage": 2,
+      "zero_atom_name": 525
+    }
+  ],
+  "rows": 48006
+}

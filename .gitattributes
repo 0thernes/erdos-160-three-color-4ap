@@ -1,2 +1,8 @@
 * text=auto eol=lf
 *.pdf binary
+
+# Preserve exact reviewed LF/CRLF packet source bytes and legacy EOF formatting.
+research/scale-nonlocal-spill/** -text whitespace=cr-at-eol,-blank-at-eof
+# Exact sealed source files containing three original trailing-space lines.
+research/scale-nonlocal-spill/spill-absorption/absorption.tex whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+research/scale-nonlocal-spill/spill-bridge/enumerate-cyclic.rs whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

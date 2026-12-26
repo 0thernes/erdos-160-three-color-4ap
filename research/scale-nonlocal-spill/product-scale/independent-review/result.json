@@ -1,0 +1,143 @@
+{
+  "members": 17,
+  "primary_manifest": "c38c17ba6c2fb52bf0692983672e776e5e85845bbdaa71a6e250f8c9b99c52ba",
+  "replay": {
+    "D2_source_atoms": 16114,
+    "all_log_rows": 48006,
+    "common_pairs": 102,
+    "cyclic_directed_AP_checks": 32004,
+    "minimum_old_base_class": 4,
+    "new_palette": 18,
+    "old_palette": 24,
+    "q": 127,
+    "stages": [
+      {
+        "T_unchanged": true,
+        "after": 432,
+        "before": 576,
+        "merge_moves": 12446,
+        "peak": 2448,
+        "split_moves": 11557,
+        "stage": 1
+      },
+      {
+        "T_unchanged": true,
+        "after": 324,
+        "before": 432,
+        "merge_moves": 12446,
+        "peak": 1836,
+        "split_moves": 11557,
+        "stage": 2
+      }
+    ],
+    "terminal_contexts": 127,
+    "terminal_final_palette": 432,
+    "terminal_max_palette": 576,
+    "terminal_max_support": 121,
+    "witness_sha256": {
+      "full-terminal.txt": "42ffe1f3996b975986a51c1a316a9f07cfc07dfdb0de061d769bcb1fe49652a3",
+      "half-terminal.txt": "44e6d117e7a97d1c4682d69de1ca74ef9b8fd394f6c53b1e8f412bd0b9778dde",
+      "new-product.txt": "ccfc0cdb62dc950173ec05269937a05467e78991e25f4ea02305567e30a34840",
+      "old-product.txt": "bfe5b68f120c85f8f740da21a6c63d3f033b8d76c396f018e49099003851be3a"
+    },
+    "wrong_context_counterexample": {
+      "a": 758,
+      "d": 5,
+      "lower": [
+        123,
+        1,
+        6,
+        11
+      ],
+      "new": [
+        [
+          15,
+          11
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "old": [
+        [
+          8,
+          11
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "partial": [
+        [
+          8,
+          11
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "switched_upper_context": 6,
+      "upper": [
+        5,
+        6,
+        6,
+        6
+      ],
+      "values": [
+        758,
+        763,
+        768,
+        773
+      ]
+    }
+  },
+  "structural": {
+    "log_sha256": "33668cbdedc1ac4faf8700c8d77fbb2fcc96ef2751465a391a0dca6d129b3e51",
+    "phases": [
+      {
+        "after": 432,
+        "merges": 12446,
+        "peak": 2448,
+        "splits": 11557,
+        "stage": 1,
+        "zero_atom_name": 525
+      },
+      {
+        "after": 324,
+        "merges": 12446,
+        "peak": 1836,
+        "splits": 11557,
+        "stage": 2,
+        "zero_atom_name": 525
+      }
+    ],
+    "rows": 48006
+  }
+}

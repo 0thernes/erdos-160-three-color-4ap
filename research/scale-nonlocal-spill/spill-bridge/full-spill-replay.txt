@@ -1,0 +1,6 @@
+N=16641 source_palette=139 deleted=507 actual_3AP_palette=144 extra=5 max_class=175 endpoint_pairs=962882 mono3AP=0
+N=66049 source_palette=265 deleted=2303 actual_3AP_palette=274 extra=9 max_class=452 endpoint_pairs=8011464 mono3AP=0
+N=16641 source_palette=139 deleted=507 actual_3AP_palette=142 extra=3 max_class=233 endpoint_pairs=976798 mono3AP=0
+N=66049 source_palette=265 deleted=2303 actual_3AP_palette=270 extra=5 max_class=540 endpoint_pairs=8179106 mono3AP=0
+N=16129 source_palette=322 deleted=1 actual_3AP_palette=323 extra=1 max_class=83 endpoint_pairs=412609 mono3AP=0
+N=2048383 source_palette=5713 deleted=133 actual_3AP_palette=5716 extra=3 max_class=747 endpoint_pairs=387111658 mono3AP=0

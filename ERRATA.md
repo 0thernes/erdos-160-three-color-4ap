@@ -21,3 +21,7 @@ The previously sealed private reflection-syndrome and projection-gate manuscript
 ## Coordinated recoloring scope update
 
 The earlier 140/272 atom-surgery bounds and isolated frozen-class obstruction remain valid historical exact statements. Coordinated operations not limited to one original color class now give 139/265 finite upper witnesses, so the isolated obstruction must never be read as global irreducibility or optimality. Earlier source packets and theorem proofs remain unchanged. LF-normalized derived text retains original exact fingerprints and regenerated result digest metadata; papers are frozen unchanged. No global improvement or new Lean/DOI.
+
+## Cyclic extraction scope clarification
+
+For the cited cyclic proper-4AP to 3AP-free extraction, if the definition of proper progression requires four distinct residues, odd Q alone permits an order-three step. Require gcd(Q,3)=1 in addition to odd Q, or use the stronger condition for every nonzero step including repeats. All actual moduli in the new packet are powers of127 and meet the conditions; no sealed source bytes or actual result changed. Source-palette optimum is not unrestricted h(N) optimum, and final spill absorption proves chi3 only, not the original good-4AP property.

@@ -1,0 +1,3 @@
+N=16129 palette=324 AP3=960042 AP4=42389334 mandatory=52324 possible=52326 missing=[(52, 298), (89, 142)]
+disjoint=true complementary_AP_count=0 first=None
+exact_optimum_palette=322 witness_full_APs=43349376

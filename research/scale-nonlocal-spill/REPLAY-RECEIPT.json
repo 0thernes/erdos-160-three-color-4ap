@@ -1,0 +1,60 @@
+{
+  "packets": [
+    {
+      "full_AP_assignments": 4,
+      "matches": true,
+      "operation_log_rows": 48006,
+      "packet": "product-scale"
+    },
+    {
+      "D2_pairs": 52326,
+      "D3_pairs": 17003196,
+      "cyclic_optima": [
+        324,
+        5830
+      ],
+      "matches": true,
+      "ordinary_optima": [
+        322,
+        5713
+      ],
+      "packet": "nonlocal-product"
+    },
+    {
+      "matches": true,
+      "optimum": 104643,
+      "packet": "cyclic-d4",
+      "pairs": 5509927800
+    },
+    {
+      "cyclic_palettes": [
+        323,
+        5716,
+        5830
+      ],
+      "matches": true,
+      "ordinary_palettes": [
+        142,
+        270,
+        323,
+        5716
+      ],
+      "packet": "spill-bridge"
+    },
+    {
+      "cyclic_palettes": [
+        322,
+        5713
+      ],
+      "matches": true,
+      "ordinary_palettes": [
+        139,
+        265
+      ],
+      "packet": "spill-absorption"
+    }
+  ],
+  "python": "3.12.10",
+  "rustc": "rustc 1.94.1 (e408947bf 2026-03-25)",
+  "source_members": 157
+}

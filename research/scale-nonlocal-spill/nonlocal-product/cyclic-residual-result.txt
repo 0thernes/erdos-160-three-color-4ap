@@ -1,0 +1,1 @@
+independent cyclic residual automaton transitions=145161 D2_missing=0 D3_missing=6 conflict_rows=10 four_AP_conflicts=0 exact_match_all

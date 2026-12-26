@@ -1,0 +1,1 @@
+independent D4 residual matching=333 pairs=55278 all compatible, both branch conflicts verified

@@ -1,0 +1,1 @@
+independent residual-state automaton states=9 raw_transitions=145161 D2_missing=2 D3_missing=477 conflict_rows=3738 four_AP_conflicts=11 exact_match_all

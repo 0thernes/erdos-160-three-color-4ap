@@ -1,0 +1,115 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\setlength{\emergencystretch}{3em}
+\title{Prefix-local product recoloring and bounded-step common-refinement surgery for Erd\H{o}s 160}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We give an all-dimensional constructive recoloring path for product colorings, distinguishing bounded support per operation from total net support. Any two good quotients of the same source atoms can be connected by one-atom refinement and merge moves with temporary palette bounded by their realized common refinement. Mixed-radix digit maps that are cyclic-good conditional on lower prefixes yield good tuple colorings, permitting bounded terminal-context switches without palette expansion. A verified radix-127 alternative replaces 24 digit colors by 18 while keeping the entire zero-color digit class. Its product transition has one-source-atom steps and peak palette at most $4.25$ times the original, independent of dimension; a single terminal layer can be changed with support at most 121 per context and no palette growth. An explicit wrong-direction context counterexample and a product branching lower bound identify the limitations. The fixed-radix exponent is not competitive with registered global upper bounds, and no Tao 4c improvement is claimed.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 05C15.\quad\textbf{Keywords:} four-term arithmetic progressions, common refinement, mixed radix, context switching, recoloring.
+\section{A general constructive path with temporary palette}
+A good coloring of $[0,N-1]$ has at least three colors on every ordinary proper four-term arithmetic progression (4AP). A refinement of a good coloring is good, since it cannot reduce the number of colors on any AP. Fix a source atom partition and let $c,d$ be good quotient colorings of it. Their common refinement has labels $(c(x),d(x))$, and write $J$ for the number of realized pairs.
+\begin{theorem}[One-atom common-refinement path]
+There exists a sequence of one-source-atom recolorings from the partition of $c$ to the partition of $d$, keeping every intermediate coloring good, with at most $J$ currently realized colors at any time. Temporary color names are allowed. If a designated source atom is the entirety of one class of both $c$ and $d$, its original color name may be kept unchanged throughout. At most twice the number of source atoms need be moved in the sequence.
+\end{theorem}
+\begin{proof}
+For each old class choose one nonempty intersection with a target class to keep the old label. Assign a distinct fresh label to every other intersection, moving its source atoms one by one. At all times the resulting coloring refines $c$; the number of realized labels never exceeds the eventual $J$ nonempty intersections. The old label remains realized until its selected intersection remains alone. This gives the common refinement. For each target class choose one intersection label as representative and move atoms of all other intersections to it one by one. During this second phase every label stays inside one target class, so the coloring refines $d$ and the palette cannot exceed $J$. Each atom moves at most once per phase. A source atom that is a class under both colorings forms its own isolated intersection and may retain its old name as the representative in both phases.
+\end{proof}
+Only the target partition, not prescribed final color names, is needed for the coloring problem. This proves a bounded-support-per-step path, not a bounded total-support result or a path using only labels present at the beginning. If the target is already a coarsening, the first phase is unnecessary. Temporary palette is essential to the guarantee as stated, rather than assumed free in a fixed-palette optimization.
+
+\section{Mixed radix and conditional prefix maps}
+Let radices $q_0,\ldots,q_{D-1}\ge2$, and put $Q_0=1$, $Q_i=\prod_{j<i}q_j$. Every integer in $[0,Q_D-1]$ has unique digits $a_i\in[0,q_i-1]$ with $x=\sum_i Q_i a_i$. A digit map on $\mathbb Z/q_i\mathbb Z$ is cyclic-good if each modular AP with nonzero modular step receives at least three colors. Assume such maps are supplied; the definition excludes problematic cyclic steps automatically.
+\begin{theorem}[Prefix-context product]
+For every position $i$ and every lower actual digit prefix $u=(a_0,\ldots,a_{i-1})$, let $f_i^u$ be a cyclic-good digit map. Then the tuple coloring
+\[
+ x\longmapsto\bigl(f_0^{()}(a_0),f_1^{(a_0)}(a_1),\ldots,f_{D-1}^{(a_0,\ldots,a_{D-2})}(a_{D-1})\bigr)
+\]
+is good on the whole mixed-radix interval.
+\end{theorem}
+\begin{proof}
+Consider a proper integer AP with positive step $d<Q_D$. There is a unique least position $i$ with $Q_i\mid d$ but $Q_{i+1}\nmid d$. All lower digits agree across the AP, so the local context $u$ agrees. Dividing by $Q_i$ and reducing modulo $q_i$ produces a modular AP with nonzero step $d/Q_i\bmod q_i$ in that digit. Its cyclic-good map gives at least three distinct values at coordinate $i$, hence at least three full tuple colors.
+\end{proof}
+For independent digit maps this gives the familiar product palette $\prod_i k_i$, where $k_i$ is the number of realized digit colors. At a terminal (most significant) digit, fixing the lower actual digit prefix specifies all other digits. One can independently replace the terminal map in any collection of such contexts by another cyclic-good map. Every intermediate family remains good by the theorem. When the new local output names are a subset of the old ones, no new tuple names are required, and each context update changes at most $q_{D-1}$ actual words. For singleton source atoms this bounds support in atoms; for a general source partition one additionally requires the chosen operation to be constant on every atom it touches. We will use a source partition with a non-singleton designated atom that is unchanged by all these moves.
+
+For transitions at nonterminal coordinates, conditioning on upper digits rather than lower prefixes is not justified by the least-step argument. We give an actual counterexample below.
+
+\begin{corollary}[Product common-refinement overhead]
+Suppose $c_i,d_i$ are two cyclic-good maps at each digit, with realized palette sizes $t_i,k_i$ and $J_i=|\{(c_i(a),d_i(a)):0\le a<q_i\}|$. Make one coordinate change at a time, leaving all other digit maps fixed. The two product colorings at that stage have a common refinement of size $J_i\prod_{j\ne i}\ell_j$, where $\ell_j$ is the realized palette of the fixed map in coordinate $j$. Provided the source atoms are respected by all product colorings, one-source-atom moves suffice with temporary palette at most this number.
+\end{corollary}
+\begin{proof}
+Each independent digit pair or color is realized, and digit choices are independent, giving the common refinement count exactly. Apply the first theorem to the stage endpoints, both good by the prefix-product theorem.
+\end{proof}
+The overhead factor at this stage is $J_i/t_i\le q_i/t_i$ relative to the current product size. In fixed radix this is independent of $D$. The number of moves, unlike the support of one move, can still grow exponentially with dimension.
+
+\section{Concrete same-zero-class radix-127 replacement}
+Use the exact old cyclic 24-color digit map $c$ on $q=127$ from the exponential support-barrier packet \cite{multi}. Its zero digit class is $Z=\{42,84,104,113\}$; every old digit class has at least four vertices. The new map $d$, found as an explicit finite SAT witness and verified independently of solver discovery, has the following digit labels in increasing digit order:
+\[
+\begin{gathered}
+4,3,1,1,2,5,8,6,6,17,14,3,12,9,3,3,12,17,4,5,\\
+4,8,2,12,11,7,2,12,10,10,8,14,3,11,7,10,2,16,2,1,\\
+6,15,0,5,8,6,7,7,10,14,4,5,8,8,7,13,4,7,5,6,\\
+10,5,3,13,1,9,13,12,15,12,13,2,1,13,16,12,16,9,14,6,\\
+2,11,3,4,0,5,11,16,3,10,15,6,2,1,2,4,9,10,15,9,\\
+7,8,12,15,0,16,7,13,14,17,11,9,17,0,11,11,13,15,13,14,\\
+14,16,17,15,16,17,17.
+\end{gathered}
+\]
+It uses all 18 labels $0,\ldots,17$, its zero class is exactly $Z$, and the realized common pairs number $J=102$. Both old and new maps pass all $127\cdot126=16002$ directed cyclic APs each. We preserve the source partition from \cite{multi}: the entire all-zero product class $T$ is one source atom, and every other vertex is singleton. All mixed old/new product maps have the identical zero tuple class $Z^D$ and are good quotients of this partition.
+
+\begin{theorem}[All-dimensional bounded-step compression]
+For every $D\ge1$, the old 24-color-base product on $[0,127^D-1]$ can be reconfigured to the new 18-color-base product by one-source-atom moves, leaving $T$ and its color name unchanged, through good colorings with temporary palette at most $102\cdot24^{D-1}$. Also, replacing just the most significant digit map by $d$ can be done with support at most 121 singleton atoms per fixed lower actual prefix, without exceeding the initial palette $24^D$.
+\end{theorem}
+\begin{proof}
+Change coordinates one at a time from $c$ to $d$. With $r$ coordinates already changed, the next common refinement has size $102\cdot18^r24^{D-r-1}$, bounded by $102\cdot24^{D-1}$. Use the product common-refinement path; $T$ is unchanged because it is the identical entire zero tuple class at both stage endpoints. The final palette has $18^D$ colors. This is a constant peak factor $102/24=4.25$ relative to the initial size.
+
+For the terminal replacement use the prefix-context theorem, switching each lower actual prefix individually. The maps share the label range inside $0,\ldots,23$, so every intermediate tuple uses only old tuple names. There are exactly 121 digits where $c$ differs from $d$, all outside the zero class. Thus each context changes at most 121 actual singleton atoms, never $T$. After all contexts are switched the palette is $24^{D-1}\cdot18$.
+\end{proof}
+The first assertion allows temporary colors; the second uses the original palette names but changes only one terminal layer. Neither claims a bounded total number of changed atoms.
+
+\paragraph{Exact finite replay.}
+For $D=2$, the source has $16129-16+1=16114$ atoms. The common-refinement schedule has 48,006 individual split/merge steps, independently structurally replayed from the exact log. The two stages have palette counts $576\to432\to324$, with peaks 2,448 and 1,836 respectively. Each of the four stored assignments (old product, half of terminal contexts switched, all terminal contexts switched, new product) independently passes all 43,349,376 proper integer APs and the complete equal-pair role check. All 127 terminal context updates touch at most 121 singleton atoms and never use more than 576 colors. The invariant of refinement of a good endpoint checks every logged intermediate operation without an independent full AP scan at each intermediate state.
+
+\paragraph{Wrong-direction counterexample.}
+For $D=2$ use tuple order (lower digit, upper digit). Consider replacing the lower local digit map by $d$ only when the upper actual digit equals 6, otherwise keeping $c$; the upper map remains $c$. The actual AP $(758,763,768,773)$ with step 5 has lower digits $(123,1,6,11)$ and upper digits $(5,6,6,6)$. Its colors are
+\[
+\begin{array}{l|cccc}
+\text{Original product}&(8,11)&(2,11)&(11,11)&(7,11)\\
+\text{All lower digits switched}&(15,11)&(3,11)&(8,11)&(3,11)\\
+\text{Only upper context 6 switched}&(8,11)&(3,11)&(8,11)&(3,11)
+\end{array}
+\]
+The original and all-switched products are good, but the partial arbitrary upper-context operation is bad. This directly falsifies a context-free assertion of independent local switching at lower positions; the lower-prefix restriction or a different safety certificate is necessary.
+
+\section{Scale limits and exact net-support counting}
+The above fixed-radix product compression does produce a uniform explicit good family at every $D$, with palette $18^D=(127^D)^{\log_{127}18}$. This is a power upper bound, weaker asymptotically than the registered subpower upper bound of Danil Pokulevskii. It is not an improved global result. In particular it is unrelated to establishing a sub-square-root-logarithmic large-class density or Tao 4c improvement.
+
+The prior support theorem \cite{multi} shows that moving this designated $T$ to any other existing product color requires $2^D$ net changed outside singleton atoms. Our constructive path avoids that action entirely, and uses bounded moves rather than a bounded total support. In fact any recoloring of this source atom partition that leaves $T$ in place and reduces the palette from $24^D$ to at most $18^D$ must change at least
+\[
+ 4^D(24^D-18^D)
+\]
+outside singleton atoms in total. At least $24^D-18^D$ of the realized original color names disappear, none equal to the retained name of $T$. Each vanished old color class contains at least $4^D$ singleton vertices because every old base digit class has at least four elements. All those vertices must have a different final color. This count concerns net changes relative to initial labels; changing names or using new target names cannot make fewer original names disappear.
+
+There is also a general structural limit on product amplification. For independent local cyclic palettes of sizes $k_i$,
+\[
+ \frac{\sum_i\log k_i}{\sqrt{\sum_i\log q_i}}
+ \ge \min_i\frac{\log k_i}{\sqrt{\log q_i}},
+\]
+since $\sum_i\sqrt{\log q_i}\ge\sqrt{\sum_i\log q_i}$. Thus a sequence of product tuples with sub-square-root-log palette loss requires some local radix on that sequence already having sub-square-root-log cyclic palette loss; the radices of such selected digit maps must be unbounded since each cyclic-good map with a nonzero step uses at least three labels. Product multiplication alone cannot create the desired rate from local ratios bounded away from zero.
+
+Prefix-context variation does not remove this lower bound if the full output tuple is retained. If every allowed local map at position $i$ uses at least $b_i$ labels, then every realized output prefix of length $i$ extends to at least $b_i$ distinct next output prefixes: choose one actual digit prefix that realizes it, and vary the next digit under its local map. Every prefix can be extended through remaining digits. Inductively the ultimate tuple palette has at least $\prod_i b_i$ colors. This is a lower bound on the stated tuple representation, not arbitrary later non-tuple merging.
+
+Conversely, if one can actually establish increasing mixed-radix scales $N_j$ with bounded consecutive logarithmic ratios and good local cyclic palettes satisfying $\sum_i\log k_{j,i}=o(\sqrt{\log N_j})$, their product gives $h(N_j)\le\prod_i k_{j,i}$. Extract the largest color class in the first half, which is 3AP-free since a proper 3AP there extends right to a 4AP in the full interval; partition a larger such first half into intervals of length at most $N$ to transfer density within a factor of two. The bounded log-scale ratio preserves the little-o exponent, yielding zero Tao 4c coefficient. This sufficient local cyclic-palette hypothesis is not proved here; the fixed-radix 18-color replacement does not satisfy it.
+
+\section{Reproducibility}
+Explicit old/new digit witnesses, exact product assignments, accepted structural log, independent log replay and full integer AP replays accompany the proof. The source witness is from the preceding support packet and the new cyclic map is independently verified, not claimed optimal. No new Lean or official Palomar result is asserted. AI assistance supported mathematical formulation, search, typesetting and verification.
+\begin{thebibliography}{9}
+\bibitem{multi} A. S. Donahue, \emph{Coordinated atom exchanges and exponential support barriers in Erd\H{o}s 160 colorings}, December 26, 2026, source packet SHA-256 manifest 4affbd9ba3fcf83935d4d6940b5d644a79d893f5c0d6d03ec6b84e66e24cfc95.
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}.
+\end{thebibliography}
+\end{document}

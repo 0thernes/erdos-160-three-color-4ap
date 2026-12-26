@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\setlength{\emergencystretch}{3em}
+\title{Exact nonlocal product-palette quotients via arithmetic progression carry languages}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+The least-differing-digit three-color guarantee alone admits no universally safe noninjective tuple postprocessing. Actual arithmetic path languages are more selective. For the explicit cyclic 18-color radix-127 digit map, two independent finite carry automata enumerate all mandatory pair constraints and four-label conflicts on the two- and three-digit product palettes. We certify exact minimum ordinary quotient sizes $322$ and $5713$ from $324$ and $5832$ source classes, respectively. For cyclic product quotients the corresponding exact minima are $324$ and $5830$. The cyclic three-digit quotient can itself be used as a radix block at every length, unlike the ordinary two-digit quotient. The resulting fixed-power upper bound is a genuine nonlocal product-family improvement, not an improved global Erd\H{o}s 160 bound or Tao 4c coefficient.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 68Q45, 05C70.\quad\textbf{Keywords:} arithmetic progressions, digit carries, automata, palette quotient, matching.
+\section{Abstract guarantee versus actual arithmetic}
+Let $h(N)$ denote the least number of colors on $[0,N-1]$ such that every ordinary proper four-term arithmetic progression (4AP) has at least three colors. Call a coloring good. On a cyclic group $\mathbb Z/N\mathbb Z$, cyclic-good means the same condition for every nonzero modular step. A product tuple coloring is good whenever the least nonzero-step digit yields at least three distinct local colors, since all lower digits agree and distinct coordinate colors give distinct tuple colors.
+
+\begin{theorem}[No universal noninjective postprocessing of the abstract guarantee]
+Let $P=\prod_{i=0}^{D-1}P_i$ with each $|P_i|\ge3$. Suppose the only permitted input-pattern knowledge is that in an ordered four-tuple of labels, the first coordinate where the four entries differ has at least three distinct coordinate labels. A postprocessing $f:P\to Y$ maps every such abstract pattern to at least three colors if and only if $f$ is injective.
+\end{theorem}
+\begin{proof}
+Injectivity is sufficient. If distinct labels $x,y$ merge, let $i$ be their first differing coordinate. Choose $z$ with the same lower prefix, a third label at coordinate $i$, and arbitrary remaining coordinates. The abstract pattern $(x,y,z,z)$ has three distinct labels at its first differing coordinate $i$, but its images have at most two distinct colors. This pattern need not occur on an actual arithmetic AP; that is precisely the gap between the abstract guarantee and the actual path language.
+\end{proof}
+The following computations exploit only actual arithmetic progressions, not every abstract tuple pattern.
+
+\section{Exact quotient constraints}
+Fix a good original coloring with realized palette $P$. The \emph{mandatory} graph has an edge for each pair of distinct original labels that co-occur in some AP with exactly three distinct original labels. A quotient cannot identify a mandatory pair, since doing so would reduce that AP to at most two colors. Let $H$ be the complement graph on distinct pairs (the nonmandatory pairs).
+
+\begin{theorem}[Complete quotient criterion when $H$ is triangle-free]
+If $H$ has no triangle, then any good quotient has each merged class of size at most two. Consequently its nontrivial merged classes form a matching in $H$. Such a matching gives a good quotient if and only if no two selected disjoint pairs are jointly contained in an AP with four distinct original labels.
+\end{theorem}
+\begin{proof}
+Each merged class must be a clique in $H$, hence has size at most two. Disjoint selected edges give a matching, and no original three-label AP loses any color by definition of $H$. An original four-label AP loses at least two colors precisely when it contains both pairs of two selected edges. This establishes the exact criterion and sufficiency, in either the ordinary or cyclic case.
+\end{proof}
+The conflict graph on candidate edges of $H$ has an edge when they share an endpoint or when they are disjoint but jointly occur in a four-label AP. Maximizing a valid quotient reduction thus amounts exactly to maximizing an independent set of this conflict graph. We exploit the special fact that the latter kind of conflict is very rare in our actual three-digit palette.
+
+\section{Two independent exact arithmetic automata}
+Fix radix $q=127$ and the explicit cyclic-good digit map $c:[0,q-1]\to[0,17]$ from \cite{scale}. It is hash-bound in the attached data, realizes every label, and its cyclic-good condition has been independently verified on all 16,002 directed nonzero-step digit APs. Its product palette on $[0,q^D-1]$ realizes all $18^D$ tuple labels, encoded here by lex integer code $\sum_{i=0}^{D-1}18^i c(a_i)$ with least significant digit first. Ordinary-good and cyclic-good both follow from the least nonzero-step digit argument.
+
+\paragraph{Positive-step input automaton (24 states).}
+Write the start $x$ and step $d$ using $D$ radix digits. At each position choose the start digit $a$ and step digit $e$ independently in $[0,q-1]$. Use carry state $(u_1,u_2,u_3)$ with $0\le u_j\le j$, and $u_0=0$. The four output digits and outgoing carries are
+\[
+ y_j=(a+j e+u_j)\bmod q,\qquad
+ u_j'=\left\lfloor\frac{a+j e+u_j}{q}\right\rfloor,\qquad j=0,1,2,3.
+\]
+Outgoing carries satisfy the same bounds because $a+j e+u_j\le(j+1)q-1$. Start at $(0,0,0)$. For an ordinary AP require terminal carries zero; for a cyclic AP modulo $q^D$ allow any terminal carries. The automaton outputs the digitwise label pattern $(c(y_0),\ldots,c(y_3))$.
+
+This is exact: input digits reconstruct integers $x,d\in[0,q^D-1]$, and output digits are the radix representation of each $x+j d$ modulo $q^D$. Terminal zero means no overflow, so all four are in the ordinary interval. Conversely any such AP has these input digits and carries. If two distinct full product labels are constrained on the AP, then $d\ne0$ automatically, since $d=0$ gives identical words. The same applies to nonzero modular step in the cyclic case.
+
+\paragraph{Signed residual automaton (9 states).}
+Independently impose the two second-difference identities on the four output integers rather than constructing $x,d$. For each digit position use residual carry state $(k,l)\in\{-1,0,1\}^2$, choose arbitrary output digits $z_0,z_1$, and solve
+\[
+\begin{split}
+ z_2&=(2z_1-z_0-k)\bmod q,\quad k'=(z_0-2z_1+z_2+k)/q,\\
+ z_3&=(2z_2-z_1-l)\bmod q,\quad l'=(z_1-2z_2+z_3+l)/q .
+\end{split}
+\]
+Each outgoing carry is integral by the residue choice and lies in $\{-1,0,1\}$ since the numerator has magnitude at most $2q-1$. Start at $(0,0)$; for ordinary APs require terminal zero, and for cyclic APs allow any terminal state. The residual identities telescope: for instance the sum of $q^i(z_{0,i}-2z_{1,i}+z_{2,i})$ is $q^D k_D-k_0$. Thus terminal zero is equivalent to the two exact integer second differences vanishing; arbitrary terminal is equivalent to their vanishing modulo $q^D$. Conversely valid second-difference equations imply each recursive residue choice. Distinct constrained full labels exclude constant APs. Negative-step ordinary APs may be reversed, and all role assignments are tested, so this does not change the pair or four-label languages. This provides a genuinely independent arithmetic representation from the positive-step carry automaton.
+
+\paragraph{Mandatory pair dynamic program.}
+Given two distinct product labels $X,Y$, choose ordered distinct roles $i,j\in\{0,1,2,3\}$ for them and choose a pair of roles $r<s$ that are to have equal full labels, excluding the case $\{r,s\}=\{i,j\}$. There are $12\cdot5=60$ patterns. At each digit retain exactly those transitions whose outputs at roles $i,j$ equal the corresponding digits of the label words $X,Y$ and whose labels at $r,s$ agree. Starting from the zero carry, update the reachable state set at every digit, and accept for the applicable terminal condition if any one pattern has a valid path. This is an iff test for a mandatory pair: the original product is good, so requiring a repeated pair and two distinct embedded labels guarantees exactly three original labels. Conversely every AP with exactly three labels has exactly one repeated role pair and contains the two specified distinct labels at some roles.
+
+For a possible conflict between disjoint candidate edges, fix the four distinct label words at the four AP roles in each of the 24 possible orders and use the same transition test without the repeated-pair requirement. This exactly detects a four-label AP containing those four labels.
+
+Both implementations independently enumerate the full label-pair universe, not sampled APs or a lower estimate of the language. The 24-state automaton has 387,096 raw digit transitions ($24q^2$); the 9-state automaton has 145,161 raw transitions ($9q^2$). Their complete missing-pair lists and conflict tables agree for the computations below.
+
+\section{Exact ordinary two- and three-digit quotients}
+For two digits, $N=127^2=16129$ and palette $324$. A direct enumeration of all 43,349,376 actual ordinary APs gives 960,042 three-label and 42,389,334 four-label APs. Both arithmetic automata independently confirm that exactly two pairs are nonmandatory, in lex tuple encoding:
+\[
+ \{9,18\},\quad\{103,306\}.
+\]
+They are disjoint and no actual ordinary AP contains all four labels. The exact quotient optimum is therefore $324-2=322$, attained by merging both pairs. An independent direct and pair-role verifier checks all 43,349,376 ordinary APs of the resulting integer assignment. The final quotient's mandatory graph is complete.
+
+For three digits, $N=127^3=2048383$ and palette $5832$. Exhaustively applying both finite automata to all $\binom{5832}2=17,003,196$ distinct label pairs gives exactly the same 477 nonmandatory edges, on 367 incident labels. The missing graph has no triangles. Its 477 candidate edges have $\binom{477}2=113,526$ edge pairs:
+\[
+\begin{array}{lr}
+\text{Share an endpoint}&3727\\
+\text{Disjoint but co-occur in an actual four-label AP}&11\\
+\text{Disjoint and compatible}&109788
+\end{array}
+\]
+The entire conflict table agrees between the two arithmetic automata. The attached selected matching has 119 candidate edges with no conflicts. To prove optimality, the attached elementary upper certificate branches over an actual four-label conflict whenever a proposed compatible matching would need to contain both conflicting candidates. The two branches forbid one or the other edge; every compatible matching must lie in at least one branch. The seven-node proof tree has four leaves. At each leaf a supplied vertex set $S$ in the remaining candidate graph gives an upper bound
+\[
+ |S|+\sum_{C\text{ component of }H-S}\left\lfloor |C|/2\right\rfloor
+\]
+on every matching: at most $|S|$ matched edges meet $S$, and all others lie in the indicated components. The four leaf certificates have $|S|=67,68,68,69$ respectively and all give bound 119. A standard-library verifier reconstructs each leaf graph after the branch deletions, checks all component sizes and confirms these inequalities, without trusting the optimization search. Thus no compatible matching of size 120 exists.
+\begin{corollary}
+The exact minimum palette for an unrestricted quotient of the given ordinary three-digit product color classes is $5832-119=5713$.
+\end{corollary}
+This is an exact optimum within the fixed source atom partition. The finite automata certify every integer AP through the proved path equivalence; we do not claim to have enumerated every individual integer AP on the interval of length 2,048,383. Arbitrary colorings that split the original source classes or otherwise change the initial construction are outside these optimum claims.
+
+\section{The cyclic distinction gives a genuine block-scale link}
+The ordinary two-digit quotient cannot be used as a cyclic digit block. The same exact cyclic pair test has no nonmandatory pair among all 52,326 pairs of its original palette. In particular the two ordinary safe pairs have explicit modular blockers modulo 16,129:
+\[
+\begin{array}{r|r|r|rrrr}
+\text{Pair}&\text{Start}&\text{Step}&\multicolumn{4}{c}{\text{Original labels}}\\\hline
+9,18&5347&9069&9&9&141&18\\
+103,306&8507&8312&251&103&251&306
+\end{array}
+\]
+These modular APs wrap and each has three labels. Both automata independently confirm the cyclic graph complete.
+
+In contrast, on the cyclic three-digit block the two automata agree on exactly six nonmandatory pairs:
+\[
+\{18,2277\},\quad
+\{9,2934\},\{9,4554\},\{9,5526\},\{9,3438\},\{9,3528\}.
+\]
+This is an isolated edge and a five-edge star. The star has matching number one, so at most two pairs can be merged. Among all 15 candidate edge pairs the ten sharing an endpoint conflict; none of the five disjoint pairs has any cyclic four-label AP conflict, in either arithmetic verifier. Hence the exact cyclic quotient optimum for this product palette is $5832-2=5830$, attained for example by merging $\{18,2277\}$ and $\{9,2934\}$.
+\begin{theorem}[Block amplification]
+Let $Q=127^3$ and let $g$ be the resulting cyclic-good block coloring of $\mathbb Z/Q\mathbb Z$ with exactly 5830 colors. Its mixed-radix product across $L$ blocks is good for every $L\ge1$. Thus
+\[
+ h(Q^L)\le5830^L,\qquad h(N)\le5830\,N^{\log_Q5830}\quad(N\ge1).
+\]
+\end{theorem}
+\begin{proof}
+Any ordinary proper AP in $[0,Q^L-1]$ has a least Q-adic digit at which the step is nonzero modulo $Q$ after dividing out the lower power. All lower digits agree, and that block is a nonzero modular AP. Cyclic goodness of $g$ gives three distinct block labels. Every block color tuple is realized, giving the asserted bound. For arbitrary $N$ choose the least $L$ with $Q^L\ge N$ and restrict this coloring to the first $N$ points; the displayed factor bounds the next power (the singleton case is immediate).
+\end{proof}
+This is a genuine nonlocal coupled improvement of the fixed-radix product family: $\log_Q5830<\log_{127}18$, approximately $0.5966444679$ rather than $0.5966680696$. It is a fixed-power bound, asymptotically far weaker than the registered subpower upper estimate of Danil Pokulevskii \cite{registered}, and therefore no improved global bound or Tao 4c coefficient. It does not establish a sub-square-root local cyclic palette. In particular, treating the stronger 5713 ordinary quotient as a cyclic block would be invalid: its 119 selected ordinary merges cannot all lie among the six cyclic nonmandatory edges.
+
+\section{Reproducibility and scope}
+The supplied pure arithmetic verifiers enumerate the exact ordinary and cyclic pair languages and compatible-edge conflict tables; two independent carry representations agree on every output. The exact data include the full selected matching and checkable branch certificate, the source digit map, quotient palette maps, and direct two-digit integer witnesses. No discovery optimizer is needed to verify the upper certificate. The label-level three-digit maps determine every integer's color without storing millions of repeated vertex colors. The general theorems are analytical; no new Lean or Palomar verification is claimed. AI assistance supported proof development, exact computation and typesetting.
+\begin{thebibliography}{9}
+\bibitem{scale} A. S. Donahue, \emph{Prefix-local product recoloring and bounded-step common-refinement surgery for Erd\H{o}s 160}, December 26, 2026, source packet SHA-256 manifest c38c17ba6c2fb52bf0692983672e776e5e85845bbdaa71a6e250f8c9b99c52ba.
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}.
+\end{thebibliography}
+\end{document}

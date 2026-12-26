@@ -1,0 +1,154 @@
+[
+  {
+    "endpoint_min": 529,
+    "exact_min": 507,
+    "name": "129",
+    "witnesses": {
+      "best": {
+        "colors": 4,
+        "deleted": 507,
+        "spill_pairs": 42954
+      },
+      "endpoint": {
+        "colors": 6,
+        "deleted": 529,
+        "spill_pairs": 32251
+      },
+      "original": {
+        "colors": 5,
+        "deleted": 507,
+        "spill_pairs": 33265
+      },
+      "sat": {
+        "colors": 3,
+        "deleted": 507,
+        "spill_pairs": 47181
+      }
+    }
+  },
+  {
+    "endpoint_min": 2424,
+    "exact_min": 2303,
+    "name": "257",
+    "witnesses": {
+      "best": {
+        "colors": 7,
+        "deleted": 2303,
+        "spill_pairs": 512976
+      },
+      "endpoint": {
+        "colors": 10,
+        "deleted": 2424,
+        "spill_pairs": 373287
+      },
+      "original": {
+        "colors": 9,
+        "deleted": 2303,
+        "spill_pairs": 371282
+      },
+      "sat": {
+        "colors": 5,
+        "deleted": 2303,
+        "spill_pairs": 538924
+      }
+    }
+  },
+  {
+    "endpoint_min": 1,
+    "exact_min": 1,
+    "name": "D2",
+    "witnesses": {
+      "best": {
+        "colors": 1,
+        "deleted": 1,
+        "spill_pairs": 0
+      },
+      "endpoint": {
+        "colors": 1,
+        "deleted": 1,
+        "spill_pairs": 0
+      },
+      "original": {
+        "colors": 1,
+        "deleted": 1,
+        "spill_pairs": 0
+      }
+    }
+  },
+  {
+    "endpoint_min": 160,
+    "exact_min": 133,
+    "name": "D3",
+    "witnesses": {
+      "best": {
+        "colors": 4,
+        "deleted": 133,
+        "spill_pairs": 3796
+      },
+      "endpoint": {
+        "colors": 6,
+        "deleted": 160,
+        "spill_pairs": 4142
+      },
+      "original": {
+        "colors": 6,
+        "deleted": 133,
+        "spill_pairs": 2252
+      },
+      "sat": {
+        "colors": 3,
+        "deleted": 133,
+        "spill_pairs": 3832
+      }
+    }
+  },
+  {
+    "endpoint_min": 0,
+    "exact_min": 0,
+    "name": "cyclic-D3",
+    "witnesses": {
+      "best": {
+        "colors": 0,
+        "deleted": 0,
+        "spill_pairs": 0
+      },
+      "endpoint": {
+        "colors": 0,
+        "deleted": 0,
+        "spill_pairs": 0
+      },
+      "original": {
+        "colors": 0,
+        "deleted": 0,
+        "spill_pairs": 0
+      }
+    }
+  },
+  {
+    "exact_min": 5,
+    "name": "modular-D2",
+    "witnesses": {
+      "best": {
+        "colors": 1,
+        "deleted": 5,
+        "spill_pairs": 10
+      }
+    }
+  },
+  {
+    "exact_min": 646,
+    "name": "modular-D3",
+    "witnesses": {
+      "best": {
+        "colors": 4,
+        "deleted": 646,
+        "spill_pairs": 80554
+      },
+      "sat": {
+        "colors": 3,
+        "deleted": 646,
+        "spill_pairs": 83507
+      }
+    }
+  }
+]

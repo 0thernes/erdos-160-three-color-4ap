@@ -1,0 +1,2 @@
+N=16129 palette=322 active_classes=322 classes_with_triples=1 total_triples=5 max_triples_per_color=5 tested_endpoint_pairs=412692 skipped_original_cyclic_safe_pairs=0 maxclass=84
+N=2048383 palette=5713 active_classes=119 classes_with_triples=65 total_triples=800 max_triples_per_color=45 tested_endpoint_pairs=11276883 skipped_original_cyclic_safe_pairs=375908659 maxclass=756

@@ -1,0 +1,1 @@
+D=3 candidates=477 raw_digit_transitions=387096 shared_endpoint=3727 four_AP_conflicts=11 disjoint_compatible=109788 total=113526

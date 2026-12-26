@@ -1,0 +1,38 @@
+{
+  "primary": "d6929d5401cdf4ed8e21cf6e411b98de065620d738eb94274b8900448a35932b",
+  "members": 25,
+  "shared": 11,
+  "fresh_rustc": 2,
+  "logs_byte_equal": 4,
+  "labels": [
+    139,
+    265,
+    322,
+    5713
+  ],
+  "absorbed": [
+    507,
+    2303,
+    5,
+    646
+  ],
+  "role_checks": [
+    86767,
+    829602,
+    540,
+    505062
+  ],
+  "endpoint_pairs": [
+    988009,
+    8198160,
+    412377,
+    386902088
+  ],
+  "failures": 0,
+  "max_class": [
+    130,
+    257,
+    81,
+    729
+  ]
+}

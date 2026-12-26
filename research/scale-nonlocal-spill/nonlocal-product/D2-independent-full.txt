@@ -1,0 +1,1 @@
+file=quotient-witness.txt N=16129 palette=322 max_class=84 AP3=962902 AP4=42386474 total=43349376 mandatory_edges=51681 possible_edges=51681 pair_count=412692 role_tests=2476152 independently_valid_APs=962902

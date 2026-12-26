@@ -1,0 +1,137 @@
+[
+  {
+    "best_classes": [
+      219,
+      169,
+      97,
+      22
+    ],
+    "best_palette": 143,
+    "best_seed": 16030,
+    "best_spill": 4,
+    "classes": 136,
+    "endpoint_only_min_deletion": 529,
+    "endpoint_palette": 145,
+    "endpoint_spill": 6,
+    "exact_min_deletion": 507,
+    "memo_nonempty_masks": 657,
+    "name": "129",
+    "original_classes": [
+      175,
+      143,
+      107,
+      65,
+      17
+    ],
+    "original_palette": 144,
+    "original_spill": 5,
+    "source_palette": 139,
+    "triples": 584
+  },
+  {
+    "best_classes": [
+      560,
+      522,
+      470,
+      383,
+      253,
+      102,
+      13
+    ],
+    "best_palette": 272,
+    "best_seed": 16031,
+    "best_spill": 7,
+    "classes": 265,
+    "endpoint_only_min_deletion": 2424,
+    "endpoint_palette": 275,
+    "endpoint_spill": 10,
+    "exact_min_deletion": 2303,
+    "memo_nonempty_masks": 3769,
+    "name": "257",
+    "original_classes": [
+      452,
+      392,
+      358,
+      312,
+      268,
+      219,
+      171,
+      109,
+      22
+    ],
+    "original_palette": 274,
+    "original_spill": 9,
+    "source_palette": 265,
+    "triples": 2722
+  },
+  {
+    "best_classes": [
+      1
+    ],
+    "best_palette": 323,
+    "best_seed": -1,
+    "best_spill": 1,
+    "classes": 1,
+    "endpoint_only_min_deletion": 1,
+    "endpoint_palette": 323,
+    "endpoint_spill": 1,
+    "exact_min_deletion": 1,
+    "memo_nonempty_masks": 1,
+    "name": "D2",
+    "original_classes": [
+      1
+    ],
+    "original_palette": 323,
+    "original_spill": 1,
+    "source_palette": 322,
+    "triples": 1
+  },
+  {
+    "best_classes": [
+      79,
+      34,
+      18,
+      2
+    ],
+    "best_palette": 5717,
+    "best_seed": 16030,
+    "best_spill": 4,
+    "classes": 28,
+    "endpoint_only_min_deletion": 160,
+    "endpoint_palette": 5719,
+    "endpoint_spill": 6,
+    "exact_min_deletion": 133,
+    "memo_nonempty_masks": 183,
+    "name": "D3",
+    "original_classes": [
+      57,
+      24,
+      21,
+      15,
+      11,
+      5
+    ],
+    "original_palette": 5719,
+    "original_spill": 6,
+    "source_palette": 5713,
+    "triples": 165
+  },
+  {
+    "best_classes": [],
+    "best_palette": 5830,
+    "best_seed": -1,
+    "best_spill": 0,
+    "classes": 0,
+    "endpoint_only_min_deletion": 0,
+    "endpoint_palette": 5830,
+    "endpoint_spill": 0,
+    "exact_min_deletion": 0,
+    "memo_nonempty_masks": 0,
+    "name": "cyclic-D3",
+    "original_classes": [],
+    "original_palette": 5830,
+    "original_spill": 0,
+    "source_palette": 5830,
+    "triples": 0
+  }
+]

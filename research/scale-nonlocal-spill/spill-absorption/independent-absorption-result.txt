@@ -1,0 +1,4 @@
+independent N=16641 cyclic=false inserted=507 local_valid_role_checks=86767 final_palette=139 largest=130 full_endpoint_pairs=988009 zero_mono3AP
+independent N=66049 cyclic=false inserted=2303 local_valid_role_checks=829602 final_palette=265 largest=257 full_endpoint_pairs=8198160 zero_mono3AP
+independent N=16129 cyclic=true inserted=5 local_valid_role_checks=540 final_palette=322 largest=81 full_endpoint_pairs=412377 zero_mono3AP
+independent N=2048383 cyclic=true inserted=646 local_valid_role_checks=505062 final_palette=5713 largest=729 full_endpoint_pairs=386902088 zero_mono3AP

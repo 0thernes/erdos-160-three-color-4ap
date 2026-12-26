@@ -1,0 +1,3 @@
+radix=127 labels=18 states=24 role_patterns=60 raw_transition_matches=1317600
+D2_pairs=52326 missing=0 missing_lex=[]
+D3_pairs=17003196 missing=6 first=[(18, 2277), (9, 2934), (9, 4554), (9, 5526), (9, 3438), (9, 3528)]

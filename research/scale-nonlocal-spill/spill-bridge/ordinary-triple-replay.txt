@@ -1,0 +1,5 @@
+N=16641 palette=139 active_classes=139 classes_with_triples=136 total_triples=584 max_triples_per_color=12 tested_endpoint_pairs=989141 skipped_original_cyclic_safe_pairs=0 extendible=0 maxclass=136
+N=66049 palette=265 active_classes=265 classes_with_triples=265 total_triples=2722 max_triples_per_color=23 tested_endpoint_pairs=8203074 skipped_original_cyclic_safe_pairs=0 extendible=0 maxclass=266
+N=16129 palette=322 active_classes=322 classes_with_triples=1 total_triples=1 max_triples_per_color=1 tested_endpoint_pairs=412692 skipped_original_cyclic_safe_pairs=0 extendible=0 maxclass=84
+N=2048383 palette=5713 active_classes=119 classes_with_triples=28 total_triples=165 max_triples_per_color=12 tested_endpoint_pairs=11276883 skipped_original_cyclic_safe_pairs=375908659 extendible=0 maxclass=756
+N=2048383 palette=5830 active_classes=2 classes_with_triples=0 total_triples=0 max_triples_per_color=0 tested_endpoint_pairs=70008 skipped_original_cyclic_safe_pairs=381968494 extendible=0 maxclass=729

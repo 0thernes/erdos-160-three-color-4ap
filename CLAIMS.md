@@ -52,3 +52,10 @@ Exact h asymptotics and sub-sqrtlog construction remain open. No new release or 
 - Exact simultaneous new-equality-pair test and all-subsets compatibility hypergraph, necessary blocker transversal; a frozen atom participates in a valid two-atom swap although either individual move is invalid.
 - Explicit radix-127 24-color product, stipulated whole-zero atom: moving it to another existing product color needs at least 2^D outside net changes; not an h(N) lower or arbitrary recoloring barrier.
 - Independent mathematical and exact Rust/Python replays; no new Lean, global h/4c closure, DOI or external acceptance. Evidence research/mobility-multiclass/.
+
+## Scale, nonlocal quotient, spill and absorption development
+
+- Exact product scale link for stipulated radix-127 source/target colorings; temporary palette enables per-step one-atom path but does not defeat total support necessity.
+- Ordinary fixed-source quotient optima 322/5713; cyclic fixed-source optima 324/5830/104643, exact independent carry and residual tests; no unrestricted chromatic optimum. Valid cyclic blocks compose to weaker fixed-power families, no asymptotic record.
+- Ordered-thirds 3AP-free extraction and exact spill/absorption finite chi3 palettes under actual moduli; absorption does not imply preservation of the original good-4AP coloring. No new h(N) or 4c estimate.
+- Five independent reviews and exact portable replays; no new Lean or official registry approval.
