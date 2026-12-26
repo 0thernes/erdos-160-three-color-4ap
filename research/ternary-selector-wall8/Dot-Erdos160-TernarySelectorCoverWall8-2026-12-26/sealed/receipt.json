@@ -1,0 +1,9 @@
+{
+  "vars": 768,
+  "clauses": 1079,
+  "cnf_sha256": "281ac7e9197e33e07a9f981d9fa00e90d2f62a1ba95059a20a6c631540b86ca7",
+  "archive_sha256": "c7e47830217322973cb4186c3375d53e6d0961d107ebb355f81ca441d9693b25",
+  "archive_bytes": 3431,
+  "raw_sha256": "d6008638f801727dc5ff01dddefc6aa0e30fd9d5e86f4acbcb68213131e57f42",
+  "raw_bytes": 10720
+}

@@ -1,0 +1,26 @@
+{
+  "independent_D4_increasing_APs": 520,
+  "independent_actual_affine_AP_pullback_cases": 13504,
+  "independent_fixed_reference_cases": 29523,
+  "independent_line_count_cases": 1820,
+  "independent_root_group_cases": 78220,
+  "independent_root_support_controls": 280482,
+  "independent_root_support_signed_orientation_checks": 111460,
+  "independent_root_support_valid_edges": 586,
+  "original_replay": {
+    "D4_actual_APs": 1040,
+    "actual_scalar_ordered_sequences_through4": 7381,
+    "all_D10_root_coeff_vectors": 59049,
+    "arbitrary_sign_additive_dimension_upper": 9,
+    "fixed_reference_line_cases": 29523,
+    "min_disjoint_root_constant_groups": 5,
+    "projective_multisets_through12": 6188,
+    "root_constant_D4_mask_edges": 65,
+    "root_constant_capacity": 4
+  },
+  "primary_manifest": "ec279389778c39864cd3b0f6c9180d9a648158822e410ab7ae7b1943abe6dfa9",
+  "primary_members": 3,
+  "root_D5_independent_review": "6adf8d1974a776db4989ffd1bfac5c1b9a4b432392af852335410671e330ba4e",
+  "root_D5_manifest": "66ad0e8df97773d614b94dcc06707e524e97562995cc2cdc3390b1e0d3b95912",
+  "scope": "ternary sign-additive full paired family exact rootconstant4, arbitrary-root upper9 only"
+}

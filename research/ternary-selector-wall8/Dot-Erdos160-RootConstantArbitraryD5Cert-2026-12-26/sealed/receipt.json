@@ -1,0 +1,12 @@
+{
+  "cnf_sha256": "903d87f650948184aef23e9c7534addc439400a9680bd772cbbc784d2e7ed3f1",
+  "archive_sha256": "391a43c521ff0609eada29379390c5d4318d592faa2a49b85a62ebdb2c85e753",
+  "archive_bytes": 1061581,
+  "raw_proof_sha256": "e715bb66ec355d63378db62e8522ad1dbb1e50fd2762eb98bb5176c1ced0499f",
+  "raw_proof_bytes": 3495593,
+  "vars": 1024,
+  "clauses": 13567,
+  "rup_additions": 27209,
+  "skipped_deletions": 23363,
+  "empty_line": 50572
+}

@@ -36,3 +36,8 @@ research/overlap-three-local/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-
 
 # Preserve all reviewed direct-eleven source and nested manifest bytes.
 research/direct-eleven/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Preserve reviewed D12, ternary selector and nine-group quotient source bytes.
+research/direct-eleven-readout/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+research/ternary-selector-wall8/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+research/nine-group-quotient/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

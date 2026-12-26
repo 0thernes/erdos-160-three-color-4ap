@@ -1,0 +1,41 @@
+# Ternary sign-additive paired auxiliaries: exact local classification and dimension wall
+
+Alexander Stephen Donahue, Independent Researcher, Spokane, Washington. ORCID 0009-0006-8168-9648. December 26, 2026. MSC2020 05D10,05C15,11B25,11T06,15A63.
+
+## Scope and results
+
+Consider auxiliary labels F_b(s)=c_b+sum_i a_(b,i) s_i mod3, arbitrary mask-dependent ternary coefficients and constants, with signs s_i Boolean. Require the standard comparable-mask paired repair criterion: for every b proper subset t, W=b xor t, and every sign vector s, F_b(s) differs from F_b(s xor W) or F_t(s) differs from F_t(s xor W). Exact local criterion below; theorem: with constant root F_0 the maximum dimension is four (explicit D4 witness, upper via arbitrary binary root D5 cert). Without constant root, dimension at most nine. Further D9 extreme-row and all intermediate coefficient-structure necessities. These concern **ternary sign-additive** maps, not arbitrary three-label sign functions, multibit labels, full boxes or global Erdos #160/C4c. No claim of D5..9 attainment for general ternary additive, D9 optimum, Lean or peer review.
+
+The paired arithmetic interface is the usual radix B>=8 encoding (t_i,3−t_i), inner t_i=1+s_i, outer t_i=3s_i. Norm 5D+4|b|, and actual proper AP (t,s),(b,s),(b,s xor W),(t,s xor W) with unequal norms. It is sufficient and necessary to avoid both same-norm cuts vanishing. Constants c_b cancel.
+
+## Exact projective signed-sum classification
+
+For an edge and changed coordinates i in W let v_i=(a_(b,i),a_(t,i)) in F3². Pair differences up to common sign are sums of ±v_i (Boolean s_i flips determine independent choices of coefficient sign). Thus edge valid iff no signed sum is zero. Ignore zero vectors; let N number nonzero vectors and M maximum occupancy among the four projective lines of F3² (represented by (1,0),(0,1),(1,1),(1,2)). Each scalar multiple is ±representative and can be absorbed into free sign choices.
+
+If M<=1 (all distinct lines), edge valid exactly N=1,2,4. N=0 has zero sum; N=1 nonzero; N=2 distinct lines independent. For N=3 any three distinct lines in 2D have a nonzero linear relation with all coefficients nonzero: a relation exists by dimension, any zero coefficient would contradict pair independence, and nonzero scalars are ±1. Thus signed sum zero. For N=4 all four reps, suppose ε1 e1+ε2 e2+ε3(e1+e2)+ε4(e1−e2)=0. Since ε3,ε4∈{±1}, one of ε3+ε4 and ε3−ε4 is zero; corresponding ε1 or ε2 forced zero impossible. This covers arbitrary scalar orientations as noted.
+
+If M>=2, on any line with ≥2 copies the signed sums span all 3 scalars along that line: two copies already realize −2,0,2 modulo3 and adding further ± copies retains all residues. If two distinct lines each have ≥2 copies, their signed sums can cancel any others by independence, so invalid. If just one repeated line, project outside columns to quotient by that line: each projects nonzero, so N−M outside columns permit zero signed sum in quotient iff count0 or >=2 (none trivially, at least2 spans residues); then the repeated-line columns cancel remaining along-line value. Exactly one outside has nonzero quotient for every sign, hence valid. Therefore for M>=2 edge valid exactly N−M=1. This covers ties, zero columns and repeated vectors of either scalar orientation, no field size assumption beyond F3. `verify.py` exhausts 6188 projective multiplicity multisets through length12 and 7381 ordered actual scalar sequences through length4 via independently computed modular sumsets.
+
+## Exact root-constant capacity four by binary bridge
+
+If F_0 constant on Boolean sign cube, every a_(0,i)=0. For any nonzero mask t, edge 0→t has lower cut always zero. For upper cut to avoid zero under every orientation, exactly ONE coefficient a_(t,i) on i∈t must be nonzero: no nonzero gives zero; one cannot vanish; at least two signed nonzero scalars span all F3. Thus each t has a unique nonzero internal coordinate.
+
+Define binary support auxiliary B_b(s)=sum_i 1_(a_(b,i) !=0)s_i mod2. Root constant. For b proper subset t and W=t\b: if upper selected internal coordinate lies in W then upper binary cut=1, since all other coefficients on W are zero. Otherwise upper ternary cut identically zero; validity forces exactly one nonzero lower coefficient on W by same F3 scalar argument, so lower binary cut=1. Hence the binary support family valid on every paired edge. The independently replayable direct root-constant arbitrary Boolean D5 obstruction [1] applies, proving D<=4 (coordinate restriction to five preserves all constraints).
+
+Attainment D4: coefficient vectors entries 0/1, support masks in b order 0..15:
+ 0,5,11,6,14,9,13,10,9,10,7,12,5,6,2,1.
+Each nonzero mask has exactly one active internal coordinate. For every proper comparable edge at least one endpoint has exactly one active changed coordinate, so its ternary cut ±1 nonzero. Exact 65 edges, all 1040 physical AP orientations checked at radix11. Thus exact root-constant ternary sign-additive capacity four, not merely a lower example.
+
+## General dimension <=9 by grouping at the root
+
+At arbitrary F_0, among D root coefficients take singleton groups for each zero coefficient, and pair nonzero coefficients in disjoint groups. If D>=10 yields at least floor(D/2)>=5 nonempty disjoint groups, possibly leaving other coordinates fixed. For a pair of nonzero coefficients, choose baseline sign bits x^0 so weighted signed contributions (1−2x^0_j)a_(0,j) cancel: possible as both are ±1. Zero singleton trivially cancels. Choose five groups and write phi(c) as XOR of selected nonempty disjoint group indicators for c in F2^5. Restrict full masks to phi(c) and signs to x^0 xor phi(z). Strict comparability and actual sign XOR direction are preserved as in the paired arithmetic interface. For fixed mask c, each sign coordinate in a group is x^0_j+(1−2x^0_j)z_i integer, hence pullback H_c(z)=F_phi(c)(x^0 xor phi(z)) remains ternary sign-additive up to constant. Its root each group coefficient zero, so H_0 constant. This contradicts exact root-constant D5 upper. Thus D<=9, holding for any mask dependence and all constants. Exact controls enumerate all 59049 root coefficient vectors at D10 and construct groups/offset; minimum group count5. No higher-degree ternary or arbitrary 3-label bound.
+
+## Necessary D9 domain form
+
+If D=9 and even one zero coefficient at root, singleton zeros + pairs gives at least five groups, same contradiction. All root coefficients nonzero. By globally changing sign origins coordinatewise (s_j→1−s_j) and absorbing mask constants, normalize root coefficients all1. Complementing all masks reverses comparable pair order and preserves criterion; applying same grouping at top shows all top coefficients nonzero. On edge root→top with W full, vector columns are (1,a_top,i) with a_top,i∈{1,2}; classification requires occupancies 8+1, so top all1 except one2 after multiplying top row by −1 if needed (does not change equality), and permuting exceptional coordinate. For any old mask b, on root→b changed indices inside b, projective type determined by a_b,i∈{0,1,2} since root1. For |b|≥3 validity iff these coefficients all equal except exactly one, for |b|=2 iff distinct, for |b|=1 unrestricted. On b→top analogous for complement of b, with relative ratios a_b,i/a_top,i∈{0,1,2} (top nonzero); same necessary form. Exact independent controls exhaust 29523 fixed-reference patterns through length9. These are strong necessary finite domains, not sufficient for all internal edges or construction of D9.
+
+## Evidence
+
+`python verify.py` checks source finite root D5 manifest members, exact classifications, explicit D4 witness, group arithmetic and D9 necessary reference pattern. Output in RESULT.json. AI-assisted formulation and finite exact checks; no publication or canonical changes. D8 heuristic search not certified successful and excluded from mathematical statements.
+
+[1] Root-constant arbitrary Boolean D5 exact certificate, source SHA256SUMS 66ad0e8df97773d614b94dcc06707e524e97562995cc2cdc3390b1e0d3b95912, independent PASS SHA6adf8d1974a776db4989ffd1bfac5c1b9a4b432392af852335410671e330ba4e. 27209 RUP additions incl empty, 13567 exact direct CNF clauses, no polynomial assumptions.

@@ -1,0 +1,1 @@
+PASS all 21 original manifest-bound members unchanged after fresh primary census witness byte match and independent review/census. 2365 layouts, 45,339,415 edges, min hard masks452. Scope fixed D11 table and specified nine-group label quotient only.

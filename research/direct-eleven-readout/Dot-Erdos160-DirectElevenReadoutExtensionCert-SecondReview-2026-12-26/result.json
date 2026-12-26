@@ -1,0 +1,62 @@
+{
+  "primary": "7d305a7af5e814a2a8dba23e6da77b74faf8cd70cfcc5dc680fbc18760ae54e5",
+  "members": 25,
+  "prior_members": 11,
+  "exact_D11_rows": 2048,
+  "strict_comparable_source_pairs": 175099,
+  "source_pair_witnesses": 12288,
+  "fixed_lower_layer_physical_witnesses": 24576,
+  "cross_mask_physical_AP_at_sign_zero": 177147,
+  "modes": [
+    {
+      "mode": "identity",
+      "cnf": "65a34f62684a5f530c9001e71b8cbaacd67a9dbb86751a44c48b21ef43a05089",
+      "proof": "8f41397a504d334b92a75e34fc781934e973268e492e340d49d125a7540bf01e",
+      "clauses": 205819,
+      "transported_physical_witnesses": 24576,
+      "independent_rup": "EMPTY 30111 additions 18733 deletions 11378 base 205819"
+    },
+    {
+      "mode": "reverse",
+      "cnf": "e85d79079072130bd7626e55d4a5c39e646894da63f9aadfbc03aa71691ba337",
+      "proof": "7c455f5baa70d8cbbd3bd126c42d53ee93a559825dd7ff01dbfaef442a7475ea",
+      "clauses": 205819,
+      "transported_physical_witnesses": 24576,
+      "independent_rup": "EMPTY 17071 additions 7455 deletions 9616 base 205819"
+    },
+    {
+      "mode": "rotate",
+      "cnf": "9c7c98f3e45b112305bf2c9b4cb1e91e3821555b00c532d6b1b73284fe324fb4",
+      "proof": "a5c99aad10ca754fa64d4f45be7a641de524f174caf3f79acc83d14b0b4b2db6",
+      "clauses": 205819,
+      "transported_physical_witnesses": 24576,
+      "independent_rup": "EMPTY 13474 additions 3375 deletions 10099 base 205819"
+    },
+    {
+      "mode": "random",
+      "cnf": "3f0254dfded0321f03898afc898592b20a3391026364c59f67c7b5cf3bb30b77",
+      "proof": "fbd782af7c8b30cf2189e2a26aad9dd372fe1295fbb6bac7f143267b0032cdc3",
+      "clauses": 205819,
+      "transported_physical_witnesses": 24576,
+      "independent_rup": "EMPTY 15513 additions 3994 deletions 11519 base 205819"
+    },
+    {
+      "mode": "complement",
+      "cnf": "8b4c3b2ee5554bb237b827ec0e9395ae5fc68a94b86e7118fe73d95a2e37942b",
+      "proof": "42596fd661bb60b951e591c5705b403f3982c9930b88bae3f13d4f75bfa18feb",
+      "clauses": 205819,
+      "transported_physical_witnesses": 24576,
+      "independent_rup": "EMPTY 12473 additions 4824 deletions 7649 base 205819"
+    },
+    {
+      "mode": "revcomp",
+      "cnf": "0d0ecaedbe4c14257fa81abaf2950e9446a03dfb9ba914e89710e0423a6674d4",
+      "proof": "0725354a707a3b9b2509bf6b6e8e11fa57d312ceb412bdc78e3879ef714d0640",
+      "clauses": 205819,
+      "transported_physical_witnesses": 24576,
+      "independent_rup": "EMPTY 13359 additions 4163 deletions 9196 base 205819"
+    }
+  ],
+  "negative_RUP_controls": 2,
+  "scope": "PASS six fixed layer-pair arbitrary readout necessity and exact semantic CNF/RUP; no unrestricted D12 claim"
+}

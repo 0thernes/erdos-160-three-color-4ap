@@ -1,0 +1,8 @@
+exact selector CNF 1079 cover constraints 473
+r5 exact witness cover constraints 131
+normalized allowed extreme pairs 176
+inside valid domain controls 6066 outside valid domain controls 8712 PASS
+EMPTY verified at line 484: 474 RUP additions, 10 skipped deletions, 1079 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+PASS negative control
+PASS exact selector proof and domain controls

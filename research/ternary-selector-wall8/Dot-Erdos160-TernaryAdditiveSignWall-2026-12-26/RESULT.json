@@ -1,0 +1,11 @@
+{
+  "D4_actual_APs": 1040,
+  "actual_scalar_ordered_sequences_through4": 7381,
+  "all_D10_root_coeff_vectors": 59049,
+  "arbitrary_sign_additive_dimension_upper": 9,
+  "fixed_reference_line_cases": 29523,
+  "min_disjoint_root_constant_groups": 5,
+  "projective_multisets_through12": 6188,
+  "root_constant_D4_mask_edges": 65,
+  "root_constant_capacity": 4
+}

@@ -1,0 +1,23 @@
+all12288 mask-wise pair distinctions checked; within any fixed new mask/sign layer readout injective
+all 177147 actual cross-mask paired APs at old sign zero exact
+identity exact CNF multiset 205819 one-hot clauses 28672 cross 177147
+reverse exact CNF multiset 205819 one-hot clauses 28672 cross 177147
+rotate exact CNF multiset 205819 one-hot clauses 28672 cross 177147
+random exact CNF multiset 205819 one-hot clauses 28672 cross 177147
+complement exact CNF multiset 205819 one-hot clauses 28672 cross 177147
+revcomp exact CNF multiset 205819 one-hot clauses 28672 cross 177147
+identity checked 10000
+EMPTY verified at line 30111: 18733 RUP additions, 11378 skipped deletions, 205819 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+reverse EMPTY verified at line 17071: 7455 RUP additions, 9616 skipped deletions, 205819 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+rotate EMPTY verified at line 13474: 3375 RUP additions, 10099 skipped deletions, 205819 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+random EMPTY verified at line 15513: 3994 RUP additions, 11519 skipped deletions, 205819 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+complement EMPTY verified at line 12473: 4824 RUP additions, 7649 skipped deletions, 205819 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+revcomp EMPTY verified at line 13359: 4163 RUP additions, 9196 skipped deletions, 205819 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+PASS negative invalid proof rejected
+PASS all six exact source-bound readout-extension certificates

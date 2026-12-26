@@ -1,0 +1,24 @@
+{
+  "mode": "rotate",
+  "perm": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    0
+  ],
+  "complement": false,
+  "vars": 16384,
+  "clauses": 205819,
+  "cnf_sha256": "9c7c98f3e45b112305bf2c9b4cb1e91e3821555b00c532d6b1b73284fe324fb4",
+  "archive_sha256": "76d87bfa50e6e56deab726b8823b58b23c2d2fe1a3a5d359a6c236a2ecd3777b",
+  "archive_bytes": 163157,
+  "raw_sha256": "a5c99aad10ca754fa64d4f45be7a641de524f174caf3f79acc83d14b0b4b2db6",
+  "raw_bytes": 654586
+}

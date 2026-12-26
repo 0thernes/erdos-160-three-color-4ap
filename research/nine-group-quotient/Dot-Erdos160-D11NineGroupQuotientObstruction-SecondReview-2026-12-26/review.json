@@ -1,0 +1,12 @@
+{
+  "manifest_members": [
+    9,
+    7
+  ],
+  "layout_count": 2365,
+  "affine_surjectivity_checks": 7095,
+  "physical_radix8_13_APs": 42570,
+  "abstract_APs_including_mask_reversal": 85140,
+  "distinct_merge_pair_controls": 42570,
+  "proof_scope": "fixed D11 table only; mask-wise readout of old labels; affine fixed signs; no global ternary obstruction"
+}

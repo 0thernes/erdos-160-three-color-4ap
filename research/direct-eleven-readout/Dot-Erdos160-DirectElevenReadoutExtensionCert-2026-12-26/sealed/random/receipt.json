@@ -1,0 +1,24 @@
+{
+  "mode": "random",
+  "perm": [
+    9,
+    4,
+    0,
+    10,
+    5,
+    7,
+    8,
+    2,
+    1,
+    6,
+    3
+  ],
+  "complement": false,
+  "vars": 16384,
+  "clauses": 205819,
+  "cnf_sha256": "3f0254dfded0321f03898afc898592b20a3391026364c59f67c7b5cf3bb30b77",
+  "archive_sha256": "804adfeb7b47953609e3427d9853470a481747fb57a9c1face5c112dc12dd93a",
+  "archive_bytes": 195565,
+  "raw_sha256": "fbd782af7c8b30cf2189e2a26aad9dd372fe1295fbb6bac7f143267b0032cdc3",
+  "raw_bytes": 812871
+}

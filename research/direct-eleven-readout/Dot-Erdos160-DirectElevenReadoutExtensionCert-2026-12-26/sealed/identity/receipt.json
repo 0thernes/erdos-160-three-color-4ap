@@ -1,0 +1,24 @@
+{
+  "mode": "identity",
+  "perm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "complement": false,
+  "vars": 16384,
+  "clauses": 205819,
+  "cnf_sha256": "65a34f62684a5f530c9001e71b8cbaacd67a9dbb86751a44c48b21ef43a05089",
+  "archive_sha256": "e6d1a6244baf8943a51be11a1b4d664ff524d71b8804bb4fe7a8f520e21ed6eb",
+  "archive_bytes": 897538,
+  "raw_sha256": "8f41397a504d334b92a75e34fc781934e973268e492e340d49d125a7540bf01e",
+  "raw_bytes": 3351073
+}

@@ -59,3 +59,6 @@ An earlier preliminary exceptional split(4,0) solver screen improperly imposed c
 ### Scope clarification: direct D11 two-bit construction
 
 The earlier D5 paired repair and fixed overlapping local architecture obstruction remain intact. The direct D11 table uses nonlinear mask dependence outside those restricted architectures, so its existence is consistent with those negative certificates. The new 2/11 auxiliary bit rate is only an upper rate for constructing paired-subbox labels. Fixed-table noninjective quotient failure is not universal three-label impossibility. No prior source theorem, release, DOI/SWH or external Lean status changed.
+### Scope clarification: stronger ternary and fixed-table readout/quotient
+
+The earlier D<=9 ternary sign-additive upper is now superseded by D<=7 **only in that architecture**; both analytic packets remain valid and separately source-pinned. D12 fixed-summary six-transform and D9 fixed-D11 disjoint-group quotient failures are distinct restricted obstructions; neither forbids arbitrary nonlinear ternary or two-bit functions. No historical theorem, release, DOI/SWH or external Lean status changed.

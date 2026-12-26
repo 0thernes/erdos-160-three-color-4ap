@@ -1,0 +1,27 @@
+{
+  "pins": {
+    "primary": "7d305a7af5e814a2a8dba23e6da77b74faf8cd70cfcc5dc680fbc18760ae54e5",
+    "table": "357620f80ef9eb7020a666ef7c9ce5b7974a6be2aadb300cf1672ad1aeadad17",
+    "witness": "070201c9ec0a08bacf4908303a491453026f2ef0ab70d949a1932ecb61412048"
+  },
+  "manifest_members": [
+    25,
+    7,
+    4
+  ],
+  "old_mask_pair_witnesses": 12288,
+  "physical_cross_pairs": 177147,
+  "one_hot_clauses": 28672,
+  "cross_clauses": 177147,
+  "modes": {
+    "identity": "PASS base=205819 additions=18733 ignored_deletions=11378 final_empty",
+    "reverse": "PASS base=205819 additions=7455 ignored_deletions=9616 final_empty",
+    "rotate": "PASS base=205819 additions=3375 ignored_deletions=10099 final_empty",
+    "random": "PASS base=205819 additions=3994 ignored_deletions=11519 final_empty",
+    "complement": "PASS base=205819 additions=4824 ignored_deletions=7649 final_empty",
+    "revcomp": "PASS base=205819 additions=4163 ignored_deletions=9196 final_empty"
+  },
+  "negative_rejected": true,
+  "positive_control": true,
+  "scope": "six fixed D11 layer variants and four-label summary readout only"
+}

@@ -87,3 +87,22 @@ assert len(rows) == 30
 subprocess.run([sys.executable, str(packet / "replay-all.py")], check=True)
 for name, expected in rows.items():
     assert hashlib.sha256((packet / name).read_bytes()).hexdigest() == expected
+# Distinct, exact reviewed paired-family obstruction packets.
+for packet_name, packet_hash, member_count in (
+    ("direct-eleven-readout", "8371b4c5e58d4fafdb902c85dcbee3246625182e9ced72e40ff4ccf53e7ee18a", 73),
+    ("ternary-selector-wall8", "ff64df13c29bdb470d150e0e93f91c7f8181cc930ce4147201197f857aa3b800", 41),
+    ("nine-group-quotient", "38fc6d38ccaa067c5bb64e8b457ca71eed470ca5bb4eb180a043344d353ef531", 28),
+):
+    packet = root / "research" / packet_name
+    assert hashlib.sha256((packet / "MANIFEST.sha256").read_bytes()).hexdigest() == packet_hash
+    rows = {}
+    for line in (packet / "MANIFEST.sha256").read_text(encoding="utf-8").splitlines():
+        expected, name = line.split("  ", 1)
+        path = packet / name
+        assert path.resolve().is_relative_to(packet) and name not in rows
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == expected
+        rows[name] = expected
+    assert len(rows) == member_count
+    subprocess.run([sys.executable, str(packet / "replay-all.py")], check=True)
+    for name, expected in rows.items():
+        assert hashlib.sha256((packet / name).read_bytes()).hexdigest() == expected

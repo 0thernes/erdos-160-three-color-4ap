@@ -1,0 +1,42 @@
+{
+  "primary": "a169fdb2d28299b14b15365788030c378117f01ba1743aad62fee035b39858c1",
+  "members": 9,
+  "prior_members": 14,
+  "selector_CNF": 1079,
+  "cover_clauses": 473,
+  "r5_witness_cover": 131,
+  "independent_projective_classification": 495,
+  "root_group_controls": 5281,
+  "extreme_classes": {
+    "one_zero": 48,
+    "no_zero": 16,
+    "common_zero": 112
+  },
+  "canonical_normalized_configs": [
+    [
+      6,
+      [
+        0,
+        2
+      ]
+    ],
+    [
+      7,
+      [
+        1
+      ]
+    ],
+    [
+      7,
+      [
+        2
+      ]
+    ]
+  ],
+  "inside_valid_patterns": 426,
+  "outside_valid_patterns": 588,
+  "identical_column_cover_controls": 63,
+  "independent_RUP": "EMPTY 484 additions 474 deletions 10 base 1079",
+  "negative_RUP_controls": 2,
+  "status": "PASS ternary sign-additive paired wall D<=7 only, selector exact capacity5; no D7 attainment or global bound"
+}

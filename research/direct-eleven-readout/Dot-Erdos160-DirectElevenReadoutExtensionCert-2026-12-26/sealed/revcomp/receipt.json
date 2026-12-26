@@ -1,0 +1,24 @@
+{
+  "mode": "revcomp",
+  "perm": [
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "complement": true,
+  "vars": 16384,
+  "clauses": 205819,
+  "cnf_sha256": "0d0ecaedbe4c14257fa81abaf2950e9446a03dfb9ba914e89710e0423a6674d4",
+  "archive_sha256": "219615f070143bb290b0b2956e3e4c15115530eb44596c0e5efd9d9cddb03c68",
+  "archive_bytes": 172607,
+  "raw_sha256": "0725354a707a3b9b2509bf6b6e8e11fa57d312ceb412bdc78e3879ef714d0640",
+  "raw_bytes": 680036
+}

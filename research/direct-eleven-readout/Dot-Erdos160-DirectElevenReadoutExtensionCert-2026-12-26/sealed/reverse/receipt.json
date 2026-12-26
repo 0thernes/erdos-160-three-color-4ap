@@ -1,0 +1,24 @@
+{
+  "mode": "reverse",
+  "perm": [
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "complement": false,
+  "vars": 16384,
+  "clauses": 205819,
+  "cnf_sha256": "e85d79079072130bd7626e55d4a5c39e646894da63f9aadfbc03aa71691ba337",
+  "archive_sha256": "6e3a821180cdf9134e92d9c54935ea41318ddfc29422690eb972424cc8624c60",
+  "archive_bytes": 369763,
+  "raw_sha256": "7c455f5baa70d8cbbd3bd126c42d53ee93a559825dd7ff01dbfaef442a7475ea",
+  "raw_bytes": 1392099
+}
