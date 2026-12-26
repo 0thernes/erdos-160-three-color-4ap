@@ -142,3 +142,7 @@ Prior ternary additive D<=7 and fixed-summary D12/fixed-table D9 obstructions re
 | Exact local constraint theorem | Unary exclusions and binary forbidden rectangles necessary/sufficient for split evacuation; 2-SAT only when all lists have size≤2. No new Lean. |
 
 See [exact proof and portable receipts](research/vertex-split-evacuation/README.md).
+
+### Even-radix carry-pair composition (reviewed development)
+
+Exact mixed-radix theorem and two-layer necessity in the weak cyclic/antipode/carry-pair architecture. Radix10 six-color local optimum independently reproduced from all 115975 canonical partitions; no ordinary h(N) lower or new asymptotic upper. Both ordinary source-map cyclic failures are pinned. [Proof and replay](research/even-radix-carry-pairs/README.md).

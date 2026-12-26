@@ -53,3 +53,6 @@ research/duplicate-layer-gate/** -text whitespace=cr-at-eol,-blank-at-eof,-blank
 research/ternary-quantitative-rich/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 # Exact reviewed whole-interval vertex split maps, moves, certificates and source.
 research/vertex-split-evacuation/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Preserve exact independent-reviewed even-radix source and manifests.
+research/even-radix-carry-pairs/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

@@ -148,3 +148,9 @@ packet=root/"research"/"vertex-split-evacuation"
 assert hashlib.sha256((packet/"MANIFEST.sha256").read_bytes()).hexdigest()=="bc3ac1cf52aaf5a60492dba92db037e0184966cf0a733bdf7b45466446f5b6e7"
 assert len((packet/"MANIFEST.sha256").read_text().splitlines())==44
 subprocess.run([sys.executable,"-B",str(packet/"replay-all.py")],check=True)
+
+# Independent-reviewed even-radix carry-pair composition.
+packet=root/"research"/"even-radix-carry-pairs"
+assert hashlib.sha256((packet/"MANIFEST.sha256").read_bytes()).hexdigest()=="e88094b088204e342907a9c10b360d5a4113e51a561a4bb2f36c0ea12dd238b8"
+assert len((packet/"MANIFEST.sha256").read_text().splitlines())==17
+subprocess.run([sys.executable,"-B",str(packet/"replay-all.py")],check=True)
