@@ -1,0 +1,133 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\title{Three colors on four-term arithmetic progressions: source-bound proof reconstruction}
+\author{Alexander S. Donahue}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We reconstruct the registered Pokulevskii upper bound for Erd\H{o}s Problem 160, with its finite choices, digit carry tests, random-sign mixing, thin-shell center selection, hashing, quantization and all-scale interpolation. We also reconstruct the earlier Shi--Dong-style cubic-norm and dyadic-bucket product bound from the author's pinned Lean source. The exposition includes independent elementary sign-moment estimates in place of one formal proof's induction. These are reconstructions of known results, not a new external priority claim, exact asymptotic, or independent fresh replay of all Lean declarations.
+\end{abstract}
+\section{Definition and source status}
+Let $h(N)$ be the smallest number of colors of $[N]$ such that every nonconstant four-term arithmetic progression has at least three colors. Equivalently no proper 4AP is covered by any pair of colors. Erd\H{o}s problem 160 is distinct from OpenAI release item 160. The primary registered theorem is
+\begin{theorem}[Pokulevskii, registered record \cite{palomar}]
+For some absolute $C>0$ and all sufficiently large $N$,
+\[
+ h(N)\le \exp\big(C(\ln N)^{3/4}(\ln\ln N)^{1/4}\big).
+\]
+\end{theorem}
+The exponential is essential. This is an upper bound of order $N^{o(1)}$, not a polylogarithmic bound. Its rate is stronger than $N^{1/4+o(1)}$ from Shi--Dong \cite{shidong} and the earlier local formalization \cite{own}. The registry reports verification; we independently matched the exact bytes of all 26 module files in the theorem's internal dependency tree and Challenge/Solution from the archived commit, but have not freshly run its kernel in this audit.
+\section{Digit transfer: reducing all bad patterns to nested pairs}
+For odd $q$, color each digit $a\in\{0,\ldots,q-1\}$ by the stamp
+\[
+ \sigma(a)=\left(\lfloor16a/q\rfloor,a\bmod2,
+ \lfloor\log_2(a+1)\rfloor\bmod3,\lfloor\log_2(q-a)\rfloor\bmod3\right).
+\]
+There are at most $288$ stamps. For equal stamps $|a-b|<q/16$ and parity agrees. For any triples with equal stamps and the congruence $ka+c-(k+1)b\equiv0\pmod q$, $k=1,2$, the absolute value of the left side is less than $3q/16$, hence zero.
+For a cyclic 4AP of digits $a,b,c,d$, let $t_1=b-a,t_2=c-b,t_3=d-c$. Then $t_2-t_1$ and $t_3-t_2$ are multiples of $q$, each strictly between $-2q$ and $2q$. Suppose the stamps obey a two-pair pattern.
+\begin{itemize}
+\item AABB: $|t_1|,|t_3|<q/16$, hence $t_1=t_3=t$. If $t_2\ne t$, reverse the order if necessary to obtain $t_2=t-q$. Then $u=q-b,v=c+1$ are positive integers with $t=u+v-1$. If $v\le u$, the boundary distance $q-a=u+t$ is between $2u$ and $3u$, so its dyadic logarithm differs from that of $u$ by 1 or 2, contradicting the first stamp agreement. If $u\le v$, apply the same argument to $d+1=v+t$ versus $v$. Thus no carry.
+\item ABAB: $a,c$ and $b,d$ have equal parity, so each consecutive second difference is even. Since $q$ is odd and the differences have absolute value $<2q$, each is zero.
+\item ABBA: $|t_1+t_2+t_3|<q/16$ and $|t_2|<q/16$. The difference of consecutive second differences, $3t_2-(t_1+t_2+t_3)$, is divisible by $q$ and has absolute value $<q/4$, hence zero. So the two second differences equal $e\in\{0,\pm q\}$. For $e=q$, $t_1=t_2-q,t_3=t_2+q$ cannot both lie in $[-q+1,q-1]$; similarly for $e=-q$. Thus $e=0$.
+\end{itemize}
+Write integers in $[0,q^D)$ in base $q$ and record all digit stamps. The edge expression $E_k(a,b,c)=ka+c-(k+1)b$ splits into the least-digit edge plus $q$ times the quotient edge. Induction over digits, using the triple and pair cases just proved, lifts any corresponding monochromatic triple (including gaps of 1 and 2) or two-pair pattern to a genuine vector progression. Also record the exact squared digit norm $Q(x)=\sum x_i^2$, taking at most $Dq^2+1$ values. A nonconstant vector triple with step $h$ and gap ratio $k=1,2$ obeys
+\[
+ kQ(x)+Q(z)-(k+1)Q(y)=k(k+1)\|h\|^2>0.
+\]
+Hence no monochromatic triple of the four positions. For a vector 4AP $x,y,z,w$, $Q(x)+Q(w)-Q(y)-Q(z)=4\|h\|^2>0$ eliminates AABB and ABAB. Only ABBA can remain. An auxiliary box coloring $g$ which forbids simultaneous $g(x)=g(w)$ and $g(y)=g(z)$ for all nonconstant box 4APs now gives a good interval coloring with
+\[
+ 288^D(Dq^2+1)\,|\operatorname{range}g|
+\]
+colors (shift the interval by 1). This is the exact interface \texttt{Digits.digitColoring}.
+\section{Uniform sign mixing}
+Choose integers $D=mn$, $n\ge1024$. For one random independent sign row $\varepsilon\in\{-1,1\}^D$ and unit vector $v$, put $Y=\langle\varepsilon,v\rangle$. The following direct moment argument is independent of the source's signed-shift induction. Since $\E Y^2=1$ and $\E Y^4=3-2\sum v_i^4\le3$, $e^{-x}\le1-x+x^2/2$ for $x\ge0$ gives
+\[
+ \E e^{-Y^2/4}\le 27/32\le e^{-1/8}.
+\]
+The last inequality follows already from $e^{-1/8}\ge1-1/8$. For positive moments compare the generating series $\prod_i\cosh(tv_i)$ coefficient-by-coefficient with $\prod_i e^{t^2v_i^2/2}$, using $(2r)!\ge2^r r!$. Thus $\E Y^{2r}\le(2r)!/(2^r r!)$, and summing the positive series yields
+\[
+ \E e^{Y^2/12}\le(1-1/6)^{-1/2}=\sqrt{6/5}\le e^{1/8}.
+\]
+Here $\log(6/5)\le1/5<1/4$. These reproduce the two moment bounds used by \texttt{SignMoments}.
+Take $1024$ systems with $m$ independent blocks each, $n$ rows per block. Let $E_I(v)$ be the sum of squared row dot products over the blocks $I$. Tensoring the row moments yields $\E\exp(E_I(v)/12-|I|n/8)\le1$ and $\E\exp(-E_I(v)/4+|I|n/8)\le1$. A $1/100$-net of the unit sphere has size at most $201^D$: take a maximal separated set, and compare disjoint radius $1/200$ balls with the radius $201/200$ ball. For every net point, every subset of the $1024m$ blocks, and each sign test, the number of tests is at most $2\,201^D2^{1024m}<e^{32D}$. Markov and a union bound give one deterministic stack where all test exponents are $\le32D$.
+For a net point, the full positive test gives $E_{\rm all}\le(32+128)12D=1920D\le2048D$. For $|I|\ge512m$, the negative test yields $E_I\ge4(64-32)D=128D$. To extend, write $U=\sup_{\|x\|=1}E_{\rm all}(x)$; $\sqrt U\le\sqrt{2048D}+\sqrt U/100$, hence $U<5000D$. For each unit $x$ and its net approximation $v$, $\sqrt{E_I(x)}\ge\sqrt{128D}-\sqrt{5000D}/100>\sqrt{60D}$. Homogeneity gives the uniform bounds
+\[
+ E_{\rm all}(x)\le5000D\|x\|^2,\qquad
+ E_I(x)\ge60D\|x\|^2\quad(|I|\ge512m).
+\]
+For nonzero $x$ put $A=n\|x\|^2$. Fewer than $512m$ blocks have energy $<A/10000$, since otherwise their total contradicts the second bound. At most $256m$ have energy $>32A$, since their total is bounded by $5000m A$. At least $256m$ are moderate; some system has at least $m/32$ moderate blocks. Divide its row maps by $\sqrt D$; define $V_b$ for each of the 1024 systems. Their coordinate values on the digit box are bounded by $q\sqrt D$.
+For $1\le S=\|h\|^2\le Dq^2$, and $D^2kq\le4^{5k}$, choose $W_s=4^s/D$, $0\le s\le5k$, so that $D/k^2\le S/W_s^2\le16D/k^2$. Indeed $1\le SDk^2\le4^{10k}$, and select its base-16 logarithm floor. On the moderate block set $J$ this yields
+\[
+ |J|\ge m/32,\quad
+ \delta n\le\|V_{b,j}(h)/W_s\|^2\le C_0,
+ \quad \delta=1/(10000k^2),\quad C_0=512n/k^2 .
+\]
+This is \texttt{Mixing.mixing\_exists}, with the same constants.
+\section{Thin shells, finite random centers, and a common list}
+Use $r=\sqrt n$, $r_i=\sqrt{(1-\delta/2)n}$, $r_d=\sqrt{(1-\delta)n}$ and $R=r+3\sqrt{C_0}$. For the finite digit point cloud $X$, and fixed system and scale, the points are $u(x,j)=V_{b,j}(x)/W_s$. Pick a bounded Euclidean region containing every $R$-ball about these points, with positive finite volume. If a random center is uniform on this region, its probabilities for the three balls of radii $r_i,r,R$ are $a(r_i/r)^n,a,a(R/r)^n$ for the same $a>0$. These statements use translated volume, independent of $x,j$. The finitely many ball-membership patterns also yield a finite probability model by partitioning the region into atoms and choosing a representative of each positive-mass atom.
+Fix $L=4^m$ families; each family and block independently draws $Q=\lceil1000/a\rceil$ centers. Write $B_0=2^{10^{11}k}$ and $J_0=kD$. We will check the parameters
+\[
+ (r_i/r)^n\le e^{-2500},\qquad1001(R/r)^n\le B_0/8.
+\]
+Since $1000\le Qa\le1001$, for a fixed point and block the probability of no center within $r$ is $\le e^{-1000}$, and the probability of any center within $r_i$ is $\le1001e^{-2500}$. Thus a family is good in all $m$ blocks with probability at least $e^{-m/2}$ (each block at least $e^{-1/2}$); failure of all $L\ge e^m$ families has probability at most $e^{-e^{m/2}}$.
+Call a family dangerous for $x$ if at least $m/32$ blocks have a center within $r_d$. The per-family probability is at most $2^m(1001e^{-2500})^{m/32}\le e^{-14m}$: for every relevant subset of blocks the events are independent. Since $L\le e^{2m}$, having at least $J_0$ dangerous families has probability $\le L^{J_0}e^{-14mJ_0}\le e^{-10mJ_0}$. For each fixed point/family/block the number $U$ of centers within $R$ satisfies $\E2^U\le e^{B_0/8}$, hence $\Pr(U\ge B_0)\le \exp(B_0/8-B_0\log2)\le e^{-B_0/2}$. Here $\ln2=\int_1^2t^{-1}dt\ge2/3$ by Jensen, which justifies the last bound. The three simultaneous failure probabilities over all points therefore total at most
+\[
+ |X|\left(e^{-e^{m/2}}+e^{-10mJ_0}+Lm e^{-B_0/2}\right).
+\]
+Once this is $<1$, choose one realization satisfying all three requirements. This is the content of \texttt{Centres.exists\_centres}; coincident centers are counted with multiplicity.
+For each scale and point $x$, choose a good family and, per block, a center index at distance $\le r$. To store that identity economically, use $F=(2k+3)D+1$ independent random hash functions of the center indices into $2B_0$ labels for each family-block. For a point, its $R$-neighborhood has fewer than $B_0$ center indices. Each random hash isolates the chosen index among this neighborhood with failure probability $\le1/2$ by the union bound. If $|X|<2^F$, one can choose all hash functions so every point has at least one isolating hash in the relevant family-block. The coarse label stores the family and, for each block, the chosen hash index and hash value. Two points with equal coarse labels and mutual distance $\le R-r$ share an actual center within $r$ of both: the second point's near center lies in the first point's $R$-neighborhood and the shared hash identifies it.
+For each point, across all $T=5k+1$ scales, fewer than $TJ_0$ scale/family pairs are dangerous. Pick a list of $\ell=1600j$ block indices with repetitions. A random list misses the relevant dangerous blocks of any one pair with probability at most $(1-1/32)^\ell\le e^{-\ell/32}$. If $TJ_0e^{-\ell/32}<1$, a common list exists for this point across all scales and families. No dependence on an exponentially large list of all family names is necessary. The center data, hashes and lists are fixed for the whole finite box after these existential selections; only the labels travel with the color. This reconstructs \texttt{HashCover} and \texttt{LocalLabels}.
+\section{Nested-pair contradiction}
+For each system store the coarse label at every scale and the common list with quantized unscaled coordinates of $V_bx$ on its listed blocks. Quantize by $\eta=\delta/(48D)$, using $\lfloor V_b x/\eta\rfloor$. Because $|V_b x|\le q\sqrt D$, the shifted bins lie in a range of size $Q_b=2(10^6 k^2qD^2)+1$.
+Suppose $x,y=x+h,z=x+2h,w=x+3h$ is a nonconstant box 4AP with both nested color equalities. The mixing step selects a system and scale and at least $m/32$ moderate blocks. For each moderate block the outer points have distance $\le3\sqrt{C_0}=R-r$. Equal coarse labels give a common center $v$ in the outer point's good family within $r$ of both. The identity
+\[
+ \|y-v\|^2+2\|h\|^2=(2\|x-v\|^2+\|w-v\|^2)/3
+\]
+in scaled coordinates implies $y$ is within $r_d$ in each such block. Therefore the outer family's label is dangerous for $y$. The list stored by $y$ hits some block of this family with a center within $r_d$. This final hit need not be one of the original moderate blocks. Equal fine labels of $y,z$ force the same listed block and equal bin in each coordinate. Their scaled step thus has length $\le\sqrt n\,\eta/W_s\le\delta\sqrt n/48$, since $W_s\ge1/D$. So the outer $x$ lies within
+\[
+ r_d+\delta\sqrt n/48 < r_i
+\]
+of this center, contradicting its chosen good family. The strict inequality follows from $(r_i-r_d)/\sqrt n=(\delta/2)/(\sqrt{1-\delta/2}+\sqrt{1-\delta})\ge\delta/4$. This is exactly the desired \texttt{AvoidsNested} property and gives \texttt{Nested.nested\_palette}.
+\section{Quantified budgets and all-scale interpolation}
+Set $j\ge10$, $k=2^j$, $q=1+6\cdot4^k$, $m=kj$, $n=10^8k^2$, $D=mn$. Then $4^k\le q\le7\cdot4^k$, $D\le2^{27+4j}$, $j\le k/16$, $m\ge4k$, $k\ge1024$. In particular $D^2kq\le2^{57+9j+2k}\le4^{5k}$ and $|X|=q^D\le e^{6kD}$.
+The radius ratio obeys $(r_i/r)^n\le e^{-n\delta/4}=e^{-2500}$, and $\ln(R/r)\le 3\sqrt{512}/k<68/k$, so $\ln(1001(R/r)^n)\le\ln1001+6.8\cdot10^9 k\le\ln(B_0/8)$ using $\ln2>1/2$. Also $e^{m/2}\ge2^{2k}\ge6kD+2$ (using $6kD+2\le2^{31+5j}$), $10mJ_0\ge6kD+2$, and $B_0/2\ge6kD+3m+2$ by the same polynomial versus exponential comparison. Therefore each of the three global error terms is at most $e^{-2}$, and their sum is $<1$. The hash count satisfies $q^D<2^F$ because $q<2^{2k+3}$. The list cost satisfies $TJ_0\le2^{30+6j}$ and thus $TJ_0e^{-50j}<1$.
+The complete auxiliary palette fits inside
+\[
+ P=\big[(L(F\cdot 2B_0)^m)^T(mQ_b^n)^\ell\big]^{1024}.
+\]
+Its logarithm is $1024[T(\ln L+m(\ln F+\ln 2B_0))+\ell(\ln m+n\ln Q_b)]$. The elementary bounds $\ln L\le2m$, $\ln F\le100k$, $\ln(2B_0)\le10^{12}k$, $\ln Q_b\le100k$, and $\ln m\le m$ follow using $D\le2^{27+4j}$ and $j\le k/16$. More coarsely put $H=10^{12}$: $1024\le H$, $T\le Hk$, $\ell\le Hj$, $n\ge k^2$ and every logarithm obeys the corresponding $H$ bound. Then each of the five additive contributions to $\ln P$ is at most $H^3 D$: for example $k\,m\,k\le mn$ and $j n k=mn$. Thus $\ln P\le5H^3D$. Including digit stamps and norm gives total palette logarithm $\le(5H^3+400)D$; indeed $\ln(288^D(Dq^2+1))\le400D$ by $q\le7\cdot4^k$, $D\ge k$.
+At scale $N_j=q^D$, $\ln N_j\ge k^4j$, and $\ln h(N_j)\le A k^3j$, $A=10^8(5H^3+400)$. For any large $N$ select $j$ with $2^{4j}j\le\ln N<2^{4(j+1)}(j+1)$. Restrict the coloring at $j+1$. Then $2^{3(j+1)}(j+1)\le16(\ln N)^{3/4}(\ln\ln N)^{1/4}$: the left divided by $(2^{4j}j)^{3/4}$ is $8(j+1)/j^{3/4}\le16j^{1/4}$, while $\ln\ln N\ge4j\ln2>j$. This proves the registered upper with the conservative explicit constant $16A$. There is no optimization or claim of a better exponent here.
+\section{Earlier quarter-power construction}
+We now reconstruct the distinct local source theorem \cite{own}; its underlying finite-field construction is Shi--Dong \cite{shidong}. For $p\ge5$ prime choose any irreducible monic cubic over $\F_p$. Such a cubic exists: among the $p^3$ monic cubics, inclusion-exclusion counts those with a root as $p\cdot p^2-\binom p2 p+\binom p3$, so $(p^3-p)/3>0$ have no root and are irreducible. Let $L=\F_{p^3}$, and let $\mathcal N:\F_p^3\to\F_p$ be the norm (determinant of multiplication in the basis $1,\theta,\theta^2$). This is a homogeneous cubic, zero only at the zero vector.
+For a number $a\in\mathbb Z/p^4\mathbb Z$ with digits $a_0,a_1,a_2,a_3$, record the three thirds $\lfloor3a_i/p\rfloor$, $i<3$, and $a_3+\mathcal N(a_0,a_1,a_2)\pmod p$. This uses $27p$ colors and forbids ABBA. To prove it, a cyclic digit progression with ABBA thirds has uniform carries: the middle pair belongs to the same third so its signed step $s$ has $|s|<p/3$. Reverse order if needed to take $s\ge0$. The middle transition is ordinary. If the first transition wraps, the first point lies in the top third, the second and third in the bottom third, and the fourth below the top third; contradiction to endpoint agreement. If the final transition wraps, the third point is above $p-s>2p/3$, so the second point is in the top third as well. The first is then above $p/3$ and the fourth below $p/3$, contradicting endpoint agreement. Thus all three transitions are linear with the same signed step, and the original positive residue has carry 0 or 1 at each step. If the residue is zero, carry is zero.
+Apply this to the three low digits successively. Since each digit has constant per-transition carry to the next digit, the next digit has a fixed effective residue step; the highest digit is affine modulo $p$. Write the resulting low vector as $u+t v$ and top digit as $b+t w$ modulo $p$, $t=0,1,2,3$. The last color component $F(t)=b+tw+\mathcal N(u+tv)$ is cubic. ABBA gives $F(3)=F(0)$ and $F(2)=F(1)$; subtracting three times the second difference from the first gives $6\mathcal N(v)=0$. Since $p\ge5$, anisotropy yields $v=0$, then $w=0$. The lowest step is zero, so its carry is zero; inductively every digit of the original step is zero. Contradiction. This is the precise content of \texttt{shidong\_27p\_coloring\_no\_abba}.
+For base $B\ge8$, the pinned local dyadic bucket color separates parity and divides the bottom half into singleton buckets for $u<4$ and quarter-dyadic subintervals $[2^k+s2^{k-2},2^k+(s+1)2^{k-2})$, $s=0,1,2,3$, $k\ge2$; truncate at the midpoint and reflect for the upper half. Each bucket pair $u,v$ has $3|u-v|\le u$ and $3|u-v|\le B-1-u$ in both orientations (use $|u-v|<2^{k-2}$ and the smaller boundary distance). The total bucket count is at most $16(\lfloor\log_2 B\rfloor+1)$. On $[0,B^d)$ record the bucket of every digit and exact squared norm, with $F=(16(\lfloor\log_2 B\rfloor+1))^d(dB^2+1)$ colors.
+If a 4AP uses at most two colors, some equal-colored pair has gap one or two in the four positions. For gap one, the vector difference of that pair represents the integer step, and the bucket condition permits all remaining vector shifts without digit overflow or underflow. For gap two, digit parity allows halving their vector difference, representing the step, with the same boundary control. Thus the AP has a genuine nonzero vector step. Its squared norm is a strictly convex quadratic in the position. Equal values at two distinct positions require a fixed sum of positions; four positions occupied by at most two values therefore must be paired as 0 with 3, 1 with 2, with distinct pair values. Thus the bucket/norm color permits at most strict ABBA. This is \texttt{dyadic\_bucket\_behrend\_only\_abba}.
+Now restrict both colorings to $N\le\min(p^4,B^d)$ and take their product. Any two product colors on a proper 4AP force two distinct bucket colors in ABBA order; their distinctness implies the product colors themselves are ABBA, contradicting the $27p$ component. Hence $h(N)\le27pF$.
+For integer $q\ge1$, choose $d=4q$ and $B=2^s$ with $2^{(s-1)d}<N\le2^{sd}$. Let $r$ be least positive integer with $r^4>N$. Bertrand's postulate provides a prime $r<p\le2r$; for $N\ge625$, $p\ge5$ and $p^4\le256N$ since $2r\le4(r-1)$. For sufficiently large $s$,
+\[
+ (108F)^q\le(216d)^q16^{dq}(s+1)^{dq}2^{2qs}
+ \le2^{s+2qs}\le2^{(s-1)d}<N.
+\]
+The central inequality is elementary exponential domination, with fixed $d,q$; the final exponent inequality holds for $s\ge4$. With $K=27pF$, we conclude $K^{4q}\le(108F)^{4q}N^q\le N^{q+4}$. Thus the literal local formal theorem says that for each $q\ge1$ all sufficiently large $N$ admit a good coloring with $K^{4q}\le N^{q+4}$. This is a full all-$N$ rate but not a subpower bound; the registered theorem in Section 1 is stronger.
+\section{4c consequence and remaining threshold}
+As proved in the companion bridge note, $\chi_3(N)\le2h(N)$, and greedy translated 3AP-free covers imply
+\[
+ C_{4c}=\limsup\frac{\log_2\chi_3(N)}{\sqrt{\log_2 N}}
+ \le\limsup\frac{\log_2h(N)}{\sqrt{\log_2 N}}.
+\]
+A genuinely sub-$\sqrt{\ln N}$ logarithmic coloring upper would imply $C_{4c}=0$. The registered $3/4$ rate does not establish such an upper. The exact asymptotics of \#160 and a stronger $4c$ transfer remain open. The center/mixing construction is an explicit research mechanism, not evidence that the required breakthrough has already occurred.
+\begin{thebibliography}{9}
+\bibitem{palomar} Danil Pokulevskii, Palomar record \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}, archived source commit \texttt{3bba89d23510420d35233921c1bc1a0ac5fd8077}.
+\bibitem{shidong} Shi--Dong, \href{https://arxiv.org/abs/2607.20752v2}{arXiv:2607.20752v2}.
+\bibitem{own} Alexander S. Donahue, \href{https://github.com/0thernes/erdos-142-unconditional-analytic-crowns/blob/c9108b495baa4848452c7e10135c2bf1ce915886/UncondCrowns/Erdos160SubSqrtColoring.lean}{pinned Lean source}, \texttt{erdos160\_all\_N\_quarter\_plus\_little\_o}.
+\end{thebibliography}
+\paragraph{Contributions and verification.} Research direction by Alexander S. Donahue. OpenAI ChatGPT/Dot assisted source audit, independent mathematical derivation, typesetting and finite checks. This is a reconstruction of the exact source statements with independent proofs written out; it is not a new registered theorem, a peer-reviewed article, or a fresh formal verification receipt. See the repository's immutable source index and replay plan for exact dependencies.
+\end{document}

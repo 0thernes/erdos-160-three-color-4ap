@@ -1,0 +1,49 @@
+{
+  "digit": {
+    "triple_equal_stamp_cases": 10228,
+    "pair_pattern_cases": 9002,
+    "hits": [
+      6658,
+      6924,
+      4580
+    ],
+    "coarse_only_negative": [
+      33,
+      1,
+      32,
+      [
+        1,
+        0,
+        32,
+        31
+      ]
+    ]
+  },
+  "dyadic_bucket_pairs": 122068,
+  "thirds_cases": 80615,
+  "cubic_cyclic": [
+    {
+      "p": 5,
+      "irreducible_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "cyclic_progressions": 390000,
+      "palette": 135
+    },
+    {
+      "p": 7,
+      "irreducible_coefficients": [
+        1,
+        0,
+        1
+      ],
+      "cyclic_progressions": 5762400,
+      "palette": 189
+    }
+  ],
+  "sign_moment_controls": 776,
+  "parameter_cases": 51,
+  "scope": "exact finite controls only; full all-N proof is analytic and separate"
+}
