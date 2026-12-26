@@ -1,0 +1,10 @@
+{
+  "actual_base11_paired_APs": 42560,
+  "affine_truth_tables": 16384,
+  "gate_truth_table_cases": 435848,
+  "semantic_clauses_remaining": 813,
+  "pinned_false_unit_explicit": true,
+  "root_coeff_zero_units": 21,
+  "raw_proof_sha256": "442b54fd0c8575830198c55c7382373b25324ff26e2d512b916f1e3c3a72f014",
+  "empty_line": 141680
+}

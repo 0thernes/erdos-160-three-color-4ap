@@ -89,3 +89,9 @@ Exact h asymptotics and sub-sqrtlog construction remain open. No new release or 
 - Common-radical rank<=2 and unique quotient form, compatibility ANF structure; low restricted-rank probability in some endpoint law under the exact D/R conditions.
 - Common rank-two wall D>=10 and D6 four-zero pattern. Other D6 solver-only statuses not proof.
 - Linear gauge collapse of gated/direct-sum-image polar forms. D5 inconsistent gauge is not sufficient for valid coloring. Exact scoped finite enumerations and independent review. No global bound or Lean.
+
+## Root-constant capacity and quadratic dimension development
+
+- Exact capacity4 for binary sign-degree-at-most-two auxiliary on full paired comparable-mask family with constant root: D4 sign-linear witness all 1040 ordered AP checks; D5 CNF23584 clauses, 48230 RUP additions plus certified final empty, exact semantic source check. Historical D6 separate CNF96377 clauses and 78308 RUP.
+- Arbitrary mask-dependent sign-quadratic one-bit full paired-family explicit upper dimension62, no constant-root/common-radical assumption; biased D63 affine-event bound with five disjoint augmented-null groups and exact root D5 impossibility. Unbiased D64 and earlier D70/D79 retained as distinct weaker versions.
+- Gauge-screen compatible but invalid example; no new coloring. Exact proof/certificate and independent reviews, not global h(N)/4c or higher-degree/multibit/selected-subfiber bounds, no claim of optimal actual arbitrary-root ceiling, new Lean or release.

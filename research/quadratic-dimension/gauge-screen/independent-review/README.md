@@ -1,0 +1,7 @@
+# Independent quadratic gauge screen review
+
+PASS exact fixed-polar family obstruction, not a good coloring. All three source members and original result lines reproduced. Independent direct evaluation of polar as finite differences of Q (not matrix multiplication), every 211 comparable pair, explicit alternate enumeration of 480 embedded four-group rectangles (240 singleton plus fixed outside, 240 doubled group), and 19-equation gauge XOR dependency verified.
+
+The affine derivative criterion yields mandatory linear constraints for one zero/one nonzero polar cut (constant must1), equal nonzero cuts (opposite constants), and OR of affine constant cuts when both zero. Unequal nonzero forms impossible. Equivalence is for all sign orientations of actual comparable-mask paired-word APs, no broader coloring claim.
+
+For the explicit D5 code, all 480 rectangle null-hit tests pass, but the same 19 gauge row pattern has zero summed coefficient vector and odd RHS. At mask b=2 the polar and quadratic both zero. Neighbors 7,10,15 differ by W=5,8,13, with nonzero neighbor polar on respective direction. Thus A_2 must take value1 on all three, impossible since 5 xor8=13. This mandatory three-equation obstruction is exact and defeats feasibility despite gauge inconsistency and all these rectangle screens. No general gauge-collapse or actual improved dimension. Solver-only additional search not evidence. No Lean or global h/4c claim.

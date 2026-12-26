@@ -24,3 +24,6 @@ research/sequential-gluing/** -text whitespace=cr-at-eol,-blank-at-eof
 
 # Preserve exact reviewed binary sign-quadratic packet bytes.
 research/quadratic-architecture/** -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve exact reviewed quadratic-dimension packets and isolated finite proof receipts.
+research/quadratic-dimension/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

@@ -1,0 +1,2 @@
+{'compatible_pairs': 211, 'embeddings': 480, 'min_endpoint_null_hits': 2, 'gauge_rhs': [0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0], 'mandatory_triangle_directions': [5, 8, 13]}
+PASS exact polar screens + gauge contradiction + mandatory cut triangle; no valid F

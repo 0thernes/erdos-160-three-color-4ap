@@ -1,0 +1,17 @@
+{
+  "primary": "7b293ddb9d537f2d5350f60813bea7ba081a05e50f747127f827a6f8bd0add4c",
+  "members": 3,
+  "exact_replay": [
+    "{'compatible_pairs': 211, 'embeddings': 480, 'min_endpoint_null_hits': 2, 'gauge_rhs': [0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0], 'mandatory_triangle_directions': [5, 8, 13]}",
+    "PASS exact polar screens + gauge contradiction + mandatory cut triangle; no valid F"
+  ],
+  "independent_pairs": 211,
+  "independent_embedded_rectangles": 480,
+  "gauge_dependency": 19,
+  "mandatory_directions": [
+    5,
+    8,
+    13
+  ],
+  "status": "PASS explicit infeasibility only"
+}

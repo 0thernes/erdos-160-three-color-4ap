@@ -44,3 +44,7 @@ The two-copy local hedge is not a full extension. Both later UNSAT proofs concer
 ## Binary sign-quadratic scope clarification
 
 Polar compatibility is necessary not sufficient; inconsistent gauge is necessary for advantage over every sign-linear binary map, not sufficient. Common-radical rank-two wall does not apply to arbitrary varying radicals or rank zero. D6 other types solver-only. All earlier fixed-summary RUP scopes remain unchanged.
+
+## Quadratic dimension scope and strengthening
+
+The exact capacity4 applies only with constant root. D79 and D70 are valid historical weaker explicit dimension exclusions; later affine constant-one endpoint event and biased embedding establish D>=63 impossible without constant original root in the stipulated full paired-family binary sign-quadratic architecture. This does not claim attainment for any dimension between5 and62, arbitrary higher-degree/multibit auxiliaries, selected subfamilies or unrestricted good4, nor a global h(N)/4c result. Gauge compatibility/inconsistency is not sufficient for success. All prior frozen packet bytes unchanged.

@@ -1,0 +1,11 @@
+{'gates': 5560, 'CNF_clauses': 23584, 'actual_edge_constraints': 211, 'root_nonzero_masks': 31}
+PASS independent Tseitin clauses and semantic polar/constant/OR formulae
+PASS exact root-constant D4 witness 65 1040 all actual proper paired APs
+checked 10000
+checked 20000
+checked 30000
+checked 40000
+EMPTY verified at line 87155: 48230 RUP additions, 38925 skipped deletions, 23584 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+PASS negative invalid-proof control rejected
+PASS archived root-constant proof exact and independent encoding/RUP verification

@@ -1,0 +1,18 @@
+{
+  "independent_AP_pullbacks": 13504,
+  "independent_affine_truth_cases": null,
+  "independent_budgets": {
+    "70": "21387611733427054755358583162665906594968326297779534463728222067/22546420399075937230367337492297785809870371422208000000000000000"
+  },
+  "independent_dependency_thresholds": {
+    "7": 26,
+    "9": 32,
+    "11": 38,
+    "14": 47,
+    "15": 50
+  },
+  "primary_manifest": "27bf7d53c5861a1ed376e649624d72c8dceee15e0b64a803e43c09fab0591999",
+  "primary_members": 3,
+  "root_D5_manifest": "c7b086709b528993717133a090f379d5fbd66389f2ecc4ce44b620e24fa29427",
+  "root_D5_review": "fb6f7b7b35ea5dd47ea25a40f7479f241ed1697805b414c4f3dd69b60662937c"
+}
