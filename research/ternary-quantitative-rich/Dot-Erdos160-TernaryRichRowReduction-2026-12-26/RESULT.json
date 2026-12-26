@@ -1,0 +1,33 @@
+{
+  "actual_model_always_counts": {
+    "Dot-Erdos160-NonlinearTernaryHalfGate-2026-12-26": {
+      "0": 1,
+      "16": 31
+    },
+    "Dot-Erdos160-WeightThreeTernarySix-2026-12-26": {
+      "24": 14,
+      "32": 50
+    }
+  },
+  "boundary_equality_set": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "boundary_example_S": [
+    1,
+    2,
+    4
+  ],
+  "controls": {
+    "affine_half_or_binary": 1011,
+    "even_density": 19244,
+    "functions": 7648,
+    "rich_over_3_8": 1412,
+    "rich_over_quarter": 2242,
+    "saturated_toggle": 3973,
+    "shared_strict_subquarter": 401,
+    "strict_affine_normal": 1618
+  }
+}

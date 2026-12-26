@@ -1,0 +1,41 @@
+{
+  "source_manifest_members": [
+    3,
+    3,
+    8,
+    3,
+    4
+  ],
+  "source_replay": "exact",
+  "alternate_diagram_controls": 600,
+  "repeated_occurrence_lists": 418,
+  "actual_diagram_starts": 25200,
+  "triple_K4_mass_checks": 600,
+  "strict_shadow_controls": 540,
+  "positive_low_directions": 48,
+  "actual_D5_orientations": 6752,
+  "actual_D5_joint_conditional_edge_count": 12,
+  "actual_D5_min_sum": "6",
+  "jensen_controls": 2000,
+  "multiplicity_by_size_controls": 40,
+  "balanced_four_clique_sharp_abstract_counts": {
+    "5": 1,
+    "6": 2,
+    "7": 3,
+    "8": 4,
+    "9": 6,
+    "10": 8,
+    "11": 10,
+    "12": 12,
+    "13": 15,
+    "14": 18,
+    "15": 21,
+    "16": 24,
+    "17": 28,
+    "18": 32,
+    "19": 36,
+    "20": 40
+  },
+  "all_graphs_D5_D6": 33792,
+  "Turan_arithmetic_controls": 390
+}

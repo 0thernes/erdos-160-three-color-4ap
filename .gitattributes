@@ -47,3 +47,7 @@ research/nonlinear-half-gate/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-
 research/weight-three-six/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 research/ternary-cayley-shadow/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 research/ternary-gate-defect/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Preserve exact reviewed duplicate-layer and ternary quantitative source bytes.
+research/duplicate-layer-gate/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+research/ternary-quantitative-rich/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

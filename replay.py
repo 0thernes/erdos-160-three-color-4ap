@@ -126,3 +126,19 @@ for packet_name, packet_hash, member_count in (
     subprocess.run([sys.executable, str(packet / "replay-all.py")], check=True)
     for name, expected in rows.items():
         assert hashlib.sha256((packet / name).read_bytes()).hexdigest() == expected
+
+# Fixed duplicated layers and quantitative ternary structural packets.
+for packet_name, packet_hash, member_count in (('duplicate-layer-gate', '214b0d3d51127be3a87bd0652a188b969ab85d4bef7e4d163f5d44183a1e480b', 17), ('ternary-quantitative-rich', '8a4c7a469d0b78791b2ead2cb702295324a1a0e173140f8934590243ae5aa4c1', 27)):
+    packet = root / "research" / packet_name
+    assert hashlib.sha256((packet / "MANIFEST.sha256").read_bytes()).hexdigest() == packet_hash
+    rows = {}
+    for line in (packet / "MANIFEST.sha256").read_text(encoding="utf-8").splitlines():
+        expected, name = line.split("  ", 1)
+        path = packet / name
+        assert path.resolve().is_relative_to(packet) and name not in rows
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == expected
+        rows[name] = expected
+    assert len(rows) == member_count
+    subprocess.run([sys.executable, str(packet / "replay-all.py")], check=True)
+    for name, expected in rows.items():
+        assert hashlib.sha256((packet / name).read_bytes()).hexdigest() == expected

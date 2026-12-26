@@ -1,0 +1,77 @@
+{
+  "primary": {
+    "Dot-Erdos160-TernaryQuantitativeShadowInteraction-2026-12-26": {
+      "manifest": "62586b8aaf69d6fd2def9fad3dde2508819c9443f7b607dce395005c38ff4059",
+      "members": 3,
+      "replay": "verify.py",
+      "result": "RESULT.json"
+    },
+    "Dot-Erdos160-TernaryQuantitativeShadowInteraction-SecondReview-2026-12-26": {
+      "manifest": "6129c9d63fbe5b5a7812eef5831b89048b17a865b66c291196e22a2818b2b77b",
+      "members": 3,
+      "replay": "review.py",
+      "result": "result.json"
+    },
+    "Dot-Erdos160-TernaryRichRowReduction-2026-12-26": {
+      "manifest": "8d128a0d4a10695723be0dbabaec319c5401a4601094da2f4350b54f5a07c7ef",
+      "members": 3,
+      "replay": "verify.py",
+      "result": "RESULT.json"
+    },
+    "Dot-Erdos160-TernaryRichRowReduction-SecondReview-2026-12-26": {
+      "manifest": "29d838af5ab5aa93e27f2a2dca26340555424c6fbc3d8ab9bab69c0d886ffcae",
+      "members": 3,
+      "replay": "review.py",
+      "result": "result.json"
+    },
+    "Dot-Erdos160-TernaryReducedDiagramSpanMass-2026-12-26": {
+      "manifest": "bfe1c809b7052f9125b8ff4fe7de15439d4cea624a995517bf1383c1807d3b70",
+      "members": 3,
+      "replay": "verify.py",
+      "result": "RESULT.json"
+    },
+    "Dot-Erdos160-TernaryReducedDiagramSpanMass-SecondReview-2026-12-26": {
+      "manifest": "12f1aa9fd31a6e2df6d312ee59b0f4c6460486831e35be81394fede1a2dd589b",
+      "members": 3,
+      "replay": "review.py",
+      "result": "result.json"
+    }
+  },
+  "already_public_dependencies": {
+    "Dot-Erdos160-NonlinearTernaryHalfGate-2026-12-26": [
+      "research/nonlinear-half-gate/Dot-Erdos160-NonlinearTernaryHalfGate-2026-12-26",
+      "SHA256SUMS",
+      "2a9d9728c002bf6437bfde5177c7a363053bd278134c7702cb473fb2da9b8158"
+    ],
+    "Dot-Erdos160-WeightThreeTernarySix-2026-12-26": [
+      "research/weight-three-six/Dot-Erdos160-WeightThreeTernarySix-2026-12-26",
+      "SHA256SUMS",
+      "75543094810589f1fc91f05eeffe21e5ca78d7c33d267f66dd427abf84905899"
+    ],
+    "Dot-Erdos160-TernaryAlwaysCutCayleyShadow-2026-12-26": [
+      "research/ternary-cayley-shadow/Dot-Erdos160-TernaryAlwaysCutCayleyShadow-2026-12-26",
+      "SHA256SUMS",
+      "a24626a52882ab45a9778aff5fb5798a6d05d921c299bdd4aa818e24881c1979"
+    ],
+    "Dot-Erdos160-RootConstantArbitraryD5Cert-2026-12-26/sealed": [
+      "research/ternary-cayley-shadow/Dot-Erdos160-RootConstantArbitraryD5Cert-2026-12-26/sealed",
+      "SHA256SUMS",
+      "66ad0e8df97773d614b94dcc06707e524e97562995cc2cdc3390b1e0d3b95912"
+    ],
+    "Dot-Erdos160-RootConstantArbitraryD5Cert-IndependentReview-2026-12-26": [
+      "research/ternary-cayley-shadow/Dot-Erdos160-RootConstantArbitraryD5Cert-IndependentReview-2026-12-26",
+      "SHA256SUMS",
+      "6adf8d1974a776db4989ffd1bfac5c1b9a4b432392af852335410671e330ba4e"
+    ],
+    "Dot-Erdos160-TernaryGateDefectCriticalMass-2026-12-26": [
+      "research/ternary-gate-defect/Dot-Erdos160-TernaryGateDefectCriticalMass-2026-12-26",
+      "SHA256SUMS",
+      "5ad150acdf52664ccfc4b2f5e198b84908bdd755960e294e2e9c42d58f254a33"
+    ],
+    "Dot-Erdos160-MaskLinearFive-2026-12-26": [
+      "research/mask-architecture/mask-linear-five/source",
+      "MANIFEST.sha256",
+      "ce85e6fc33dae6f7c1065a897f546065369a68acddd987d030ef0c146f92477a"
+    ]
+  }
+}

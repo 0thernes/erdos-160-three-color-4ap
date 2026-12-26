@@ -1,0 +1,40 @@
+{
+  "source_manifest_members": {
+    "Dot-Erdos160-TernaryRichRowReduction-2026-12-26": 3,
+    "Dot-Erdos160-TernaryAlwaysCutCayleyShadow-2026-12-26": 3,
+    "Dot-Erdos160-NonlinearTernaryHalfGate-2026-12-26": 4,
+    "Dot-Erdos160-TernaryGateDefectCriticalMass-2026-12-26": 3,
+    "Dot-Erdos160-WeightThreeTernarySix-2026-12-26": 4,
+    "Dot-Erdos160-MaskLinearFive-2026-12-26": 3
+  },
+  "primary_replay": "exact",
+  "independent_controls": {
+    "rows": 7139,
+    "unique_rich": 1849,
+    "affine_half": 953,
+    "even_mass": 13249,
+    "K4_cosets": 3138940,
+    "saturation_anti_period_controls": 41296,
+    "affine_saturated": 1613,
+    "defect_reducible": 210
+  },
+  "modified_valid_rich_table_shared_rows": 30,
+  "actual_replacement_orientations": 6752,
+  "actual_model_stats": {
+    "Dot-Erdos160-NonlinearTernaryHalfGate-2026-12-26": {
+      "0": 1,
+      "16": 31
+    },
+    "Dot-Erdos160-WeightThreeTernarySix-2026-12-26": {
+      "32": 50,
+      "24": 14
+    }
+  },
+  "boundary_3_8_equality_set": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "boundary_1_4_outside_even_e": "1/4"
+}

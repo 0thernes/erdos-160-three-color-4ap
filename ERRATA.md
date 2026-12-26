@@ -65,3 +65,7 @@ The earlier D<=9 ternary sign-additive upper is now superseded by D<=7 **only in
 ### Scope clarification: nonlinear ternary constructions and shadow/defect structural constraints
 
 The D5 nonlinear half-gate constant-root construction falls outside earlier sign-additive and binary root-constant capacity4; nonconstant-root weight-three D6 escapes affine-half on fourteen rank3 rows. Neither supplies a new global palette bound. The universal always-cut shadow interaction count and the separate gate+defect D−4 heavy-mask count are lower structural necessities, not dimension ceilings. The earlier D<=7 upper remains sign-additive only. No historical release, DOI/SWH or external Lean status changed.
+
+### Scope clarification: quantitative ternary interaction
+
+The duplicated affine-half layer obstruction concerns the exact fixed D5 table gate components and constant full root only, not arbitrary D6. Rich-row reduction requires a strict always-cut richness threshold; the rank-three weight-three boundary remains outside it. The improved odd-dependency and Turan missed-edge counts do not determine general ternary capacity or improve the separate weighted mass bound. Previous sealed evidence and release/registry identities remain unchanged.

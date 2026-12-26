@@ -1,0 +1,12 @@
+{
+  "actual_physical_D6_AP_controls": 13824,
+  "all_local_gate_constant_assignments": 3456,
+  "conditional_old_edges": 12,
+  "contradiction_motifs": 54,
+  "example_motif": [
+    4,
+    5,
+    4,
+    6
+  ]
+}

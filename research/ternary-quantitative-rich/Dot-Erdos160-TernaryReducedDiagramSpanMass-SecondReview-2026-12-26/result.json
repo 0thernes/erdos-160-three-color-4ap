@@ -1,0 +1,42 @@
+{
+  "source_manifest_members": [
+    3,
+    3,
+    3
+  ],
+  "primary_replay": "exact",
+  "alternate_reduced_diagrams": 560,
+  "repeated_generator_lists": 468,
+  "actual_start_checks": 40640,
+  "shortest_even_span_mass_checks": 9832,
+  "rows_checked": 6851,
+  "robust_weak_equivalent_finite_checks": 6842,
+  "positive_low_dirs": 19,
+  "threshold_dyadic_nonattainment_dimensions": 999,
+  "outside_span_counterexample": {
+    "row": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "S": [
+      4,
+      5
+    ],
+    "span": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "g": 4,
+    "w": 2,
+    "e": "1/4",
+    "rank": 2
+  }
+}

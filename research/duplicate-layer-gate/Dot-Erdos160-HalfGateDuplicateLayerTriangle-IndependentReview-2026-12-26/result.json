@@ -1,0 +1,12 @@
+{
+  "actual_radix13_D6_AP_controls": 13824,
+  "conditional_edges": 12,
+  "merged_half_intersection_assignments": 3456,
+  "motifs": 54,
+  "old_D5_truth_controls": 6752,
+  "old_edges": 211,
+  "original_exact_replay": true,
+  "original_members": 3,
+  "primary": "0fc1df7356147814c0786e4c0fee787afc84d775e7bcd8056d6c2c4f1c79eb04",
+  "scope": "fixed duplicated old gate vectors and root constant, arbitrary split; no general D6"
+}

@@ -1,0 +1,24 @@
+{
+  "Jensen_controls": 1000,
+  "actual_root_D5_min_sum_mass": "6",
+  "all_color_functions_D2_D3": 6642,
+  "derived_unweighted_bounds": {
+    "5": "1/16",
+    "6": "3/32",
+    "7": "21/160",
+    "8": "7/40",
+    "9": "9/40",
+    "10": "9/32",
+    "11": "11/32",
+    "12": "33/80"
+  },
+  "diagram_start_checks": 744316,
+  "five_circuit_sample_pairs": 21504,
+  "minimal_5_circuits_D4": 168,
+  "multiplicity_controls": 3988,
+  "nonzero_density_low_directions": 102,
+  "odd_triples_all_color_functions": 46008,
+  "offset_averaging_mass": "6",
+  "repeated_generator_dependencies": 448,
+  "strict_robust_shadow_controls": 240
+}
