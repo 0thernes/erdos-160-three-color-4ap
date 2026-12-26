@@ -1,0 +1,125 @@
+[
+  {
+    "members": 20,
+    "primary_manifest": "2234d65c09dc483de20e731a0beeb44b6c4ab4a56ff74ec0de8e95c6e7609b31",
+    "replay": {
+      "base_ordinary_witnesses": 14,
+      "cyclic_directed_APs": 3660,
+      "local_evacuation_patterns": 2880,
+      "local_valid_prefixes": 3600,
+      "product_frozen_target_checks": {
+        "1": 14,
+        "2": 224,
+        "3": 3374,
+        "4": 50624
+      },
+      "source_blockers": [
+        {
+          "N": 16641,
+          "P": 140,
+          "all_class_evacuations_blocked": false,
+          "base_sha": "bd392c71bf1eb06367d4153ee961b989629cd20b5a580fed9ee9908978d811c9",
+          "blocker_rows": 19321,
+          "colors_with_frozen": 139,
+          "final_sha": "7a0c1fb4bd8fdb34db6aa539678398105442f185cce51d6d5596582212c98117",
+          "q": 129,
+          "selected_frozen_atoms": 139
+        },
+        {
+          "N": 66049,
+          "P": 272,
+          "all_class_evacuations_blocked": true,
+          "base_sha": "07b44f0b179e605c954ed22588e5df0119a6d0eae335e8399c7ceef4f116c3ce",
+          "blocker_rows": 73712,
+          "colors_with_frozen": 272,
+          "final_sha": "7f2a1256a18169b504cabeef8c94edae00fdcc5c36f3ccc3c77bf439be9052f3",
+          "q": 257,
+          "selected_frozen_atoms": 272
+        }
+      ]
+    },
+    "source": "Dot-Erdos160-UniformMobility-2026-12-26"
+  },
+  {
+    "members": 36,
+    "primary_manifest": "4affbd9ba3fcf83935d4d6940b5d644a79d893f5c0d6d03ec6b84e66e24cfc95",
+    "replay": {
+      "all_271_target_blockers": 271,
+      "both_individual_bad_AP": [
+        1524,
+        5297,
+        9070,
+        12843
+      ],
+      "initial_frozen_atom": 8979,
+      "product_support_checks": [
+        {
+          "D": 1,
+          "mode": "singleton",
+          "pairwise_disjoint_blocker_APs": 16,
+          "targets": 14
+        },
+        {
+          "D": 2,
+          "mode": "singleton",
+          "pairwise_disjoint_blocker_APs": 288,
+          "targets": 224
+        },
+        {
+          "D": 3,
+          "mode": "singleton",
+          "pairwise_disjoint_blocker_APs": 4912,
+          "targets": 3374
+        },
+        {
+          "D": 1,
+          "mode": "whole_zero_class",
+          "pairwise_disjoint_blocker_APs": 18,
+          "targets": 14
+        },
+        {
+          "D": 2,
+          "mode": "whole_zero_class",
+          "pairwise_disjoint_blocker_APs": 468,
+          "targets": 224
+        },
+        {
+          "D": 3,
+          "mode": "whole_zero_class",
+          "pairwise_disjoint_blocker_APs": 10584,
+          "targets": 3374
+        }
+      ],
+      "target_39_complete_blockers": [
+        [
+          1524,
+          3773
+        ],
+        [
+          1524,
+          8572
+        ]
+      ],
+      "universal_base_witnesses": 46,
+      "universal_cyclic_APs": 16002,
+      "universal_product": [
+        {
+          "D": 1,
+          "blockers": 46,
+          "targets": 23
+        },
+        {
+          "D": 2,
+          "blockers": 2300,
+          "targets": 575
+        },
+        {
+          "D": 3,
+          "blockers": 110584,
+          "targets": 13823
+        }
+      ]
+    },
+    "source": "Dot-Erdos160-MultiClassSurgery-2026-12-26"
+  }
+]

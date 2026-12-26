@@ -42,3 +42,5 @@ print(f"PASS: {len(listed)} exact file hashes, all finite replays, three PDF sig
 
 subprocess.run([sys.executable, str(root / "replay-v03.py")], check=True)
 subprocess.run([sys.executable, str(root / "replay-v03-addendum.py")], check=True)
+
+subprocess.run([sys.executable, str(root / "research" / "mobility-multiclass" / "replay.py")], check=True)

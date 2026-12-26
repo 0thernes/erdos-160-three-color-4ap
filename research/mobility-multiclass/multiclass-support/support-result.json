@@ -1,0 +1,77 @@
+{
+  "all_271_target_blockers": 271,
+  "both_individual_bad_AP": [
+    1524,
+    5297,
+    9070,
+    12843
+  ],
+  "initial_frozen_atom": 8979,
+  "product_support_checks": [
+    {
+      "D": 1,
+      "mode": "singleton",
+      "pairwise_disjoint_blocker_APs": 16,
+      "targets": 14
+    },
+    {
+      "D": 2,
+      "mode": "singleton",
+      "pairwise_disjoint_blocker_APs": 288,
+      "targets": 224
+    },
+    {
+      "D": 3,
+      "mode": "singleton",
+      "pairwise_disjoint_blocker_APs": 4912,
+      "targets": 3374
+    },
+    {
+      "D": 1,
+      "mode": "whole_zero_class",
+      "pairwise_disjoint_blocker_APs": 18,
+      "targets": 14
+    },
+    {
+      "D": 2,
+      "mode": "whole_zero_class",
+      "pairwise_disjoint_blocker_APs": 468,
+      "targets": 224
+    },
+    {
+      "D": 3,
+      "mode": "whole_zero_class",
+      "pairwise_disjoint_blocker_APs": 10584,
+      "targets": 3374
+    }
+  ],
+  "target_39_complete_blockers": [
+    [
+      1524,
+      3773
+    ],
+    [
+      1524,
+      8572
+    ]
+  ],
+  "universal_base_witnesses": 46,
+  "universal_cyclic_APs": 16002,
+  "universal_product": [
+    {
+      "D": 1,
+      "blockers": 46,
+      "targets": 23
+    },
+    {
+      "D": 2,
+      "blockers": 2300,
+      "targets": 575
+    },
+    {
+      "D": 3,
+      "blockers": 110584,
+      "targets": 13823
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "original_public_candidate_manifest": "6a7fefe10f90b68ed01ba908a403d1387117f513b8b5907b12300d4143489d27",
+  "original_public_candidate_members": 48,
+  "independent_normalized_replay": "REPLAY-RECEIPT.json",
+  "original_historical_receipt": "ORIGINAL-REPLAY-RECEIPT.json",
+  "scope": "Own witness bytes; no new Lean, no global or novel record"
+}

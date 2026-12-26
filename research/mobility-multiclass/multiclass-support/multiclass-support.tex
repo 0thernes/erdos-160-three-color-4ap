@@ -1,0 +1,121 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\setlength{\emergencystretch}{3em}
+\title{Coordinated atom exchanges and exponential support barriers in Erd\H{o}s 160 colorings}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+Simultaneous atom exchanges can escape the frozen-class obstruction to isolated evacuation. We prove an exact new-equality-pair verifier for arbitrary coordinated recolorings and exhibit a swap of two original source atoms that is valid simultaneously, although neither individual move is valid; the first atom was frozen against every alternative color. Bounded multi-class search reduces existing finite palettes from 140 to 139 and from 272 to 265. In the opposite direction, initial blocker progressions give a necessary hitting-set condition on every coordinated support. An explicit cyclic 24-color gadget on prime radix 127 gives, at every dimension, a good product coloring with one source atom whose move to \emph{any} other existing color requires at least $2^D$ changed outside singleton atoms. These are exact finite constructions and scoped all-dimensional support obstructions, not new global chromatic or Tao 4c bounds.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 05C15.\quad\textbf{Keywords:} arithmetic progressions, coordinated swaps, hitting sets, frozen atoms, digit products.
+\section{Exact coordinated recoloring}
+A good coloring of $[0,N-1]$ gives at least three distinct colors on every proper ordinary integer 4AP. Equivalently at most one of the six vertex pairs on any such AP has equal colors. Fix a source atom partition and good current quotient $c$; a coordinated update changes the colors of some whole atoms, obtaining $c'$. A newly equal pair is a pair of distinct actual vertices $u,v$ satisfying $c(u)\ne c(v)$ and $c'(u)=c'(v)$.
+\begin{theorem}[Exact new-pair test]
+The updated coloring $c'$ is good if and only if every proper 4AP containing a newly equal pair is good under $c'$. Enumerating all six possible positions of every newly equal pair is a complete test.
+\end{theorem}
+\begin{proof}
+A bad new AP must have at least two equal-color pairs. If none were newly equal, the same two pairs were equal originally, contradicting original goodness. Conversely if every AP containing a newly equal pair is good, no bad AP can arise. For a pair of ordered actual vertices $u<v$ assigned positions $i<j$, the possible step is $(v-u)/(j-i)$ with start $u-i(v-u)/(j-i)$, yielding at most one legal proper AP. This enumerates all possibilities.
+\end{proof}
+In particular, for distinct atoms $T,U$ of colors $a,b$ simultaneously exchanging $a\leftrightarrow b$, the only newly equal pairs are between $T$ and stationary vertices of old class $b$ outside $U$, or between $U$ and stationary vertices of old class $a$ outside $T$. The algorithm must evaluate the whole simultaneous exchange on each candidate AP. A swap need not be decomposable into legal single-atom moves; applying it again reverses it.
+
+\begin{theorem}[Robust batch compatibility]
+Suppose finitely many coordinated operations have disjoint source atom supports and each is good by itself from the same initial state. A proper AP touches at most four such operations. For each AP, record every inclusion-minimal subset of its touched operations that would make it bad when exactly that subset is applied. These forbidden subsets have sizes between two and four. A set of operations contains no forbidden subset if and only if \emph{every subset} of it is good when applied from the initial state.
+\end{theorem}
+\begin{proof}
+An AP's colors depend only on the touched operations that are applied, as supports are disjoint. If any subset of the selected operations gives a bad AP, restrict to its touching operations and choose a minimal bad subset; it is recorded and contained in the selected set. Conversely containing a recorded bad subset directly violates the all-subsets property. The empty subset and all singleton subsets are good by hypothesis, and an AP has four vertices.
+\end{proof}
+Thus a rank-at-most-four conflict hypergraph on disjoint operations gives a precise sufficient batch criterion allowing every prefix and partial reversal. It is necessary for this robust all-subsets guarantee, not for merely simultaneous final goodness: additional operations can sometimes repair a bad intermediate AP. A low-degree or low-independence-cost estimate on this hypergraph might yield larger coordinated batches, but none is established here.
+
+\section{A necessary hitting set for unfreezing}
+For an atom $T$ currently color $a$ and prospective alternative existing color $b$, each blocker AP is a proper AP $A$ touching $T$ whose vertices outside $T$ have exactly two colors including $b$. Original goodness excludes $a$ among those two. Form the family of outside-atom sets $\mathcal H_{T,b}$ from all these blockers.
+\begin{theorem}[Support transversal bound]
+For any final good reassignment moving $T$ to $b$, the set of outside source atoms whose final colors differ from their initial colors meets every set in $\mathcal H_{T,b}$. In particular, a family of $m$ blockers with mutually disjoint outside-atom sets requires at least $m$ distinct outside atoms to have changed colors. The bound concerns net changes, regardless of any temporary sequence or ordering.
+\end{theorem}
+\begin{proof}
+If every outside atom of a blocker retained its old color, that AP after the move of $T$ to $b$ would have exactly its two original outside colors, which include $b$. It would be bad. Thus every blocker has at least one outside atom with changed final color. Disjoint outside-atom sets require distinct changed atoms.
+\end{proof}
+For a two-atom swap moving frozen $T$ to $b$, the atom exchanged from color $b$ must belong to the intersection of all blocker outside-atom sets for that target. This is only necessary: breaking these old blockers does not automatically exclude other newly bad APs, so the exact new-pair test is still needed.
+
+\section{Actual multi-class escape on prior source-style quotients}
+At $N=66049$, our previous exact 272-color palette has a frozen source atom in every class, ruling out every isolated evacuation \cite{frozen}. Take source atom $T=8979$ (actual vertices $9070,10096$) in color 2 and source atom $U=1523$ (actual vertex $1524$) in color 39. The independent frozen-atom certificate stores all 271 alternative target blockers for $T$. Its two blocker APs for target 39 are
+\[
+\begin{array}{rrrr|rrrr}
+\multicolumn{4}{c|}{\text{Actual vertices}}&\multicolumn{4}{c}{\text{Original colors}}\\\hline
+1524&5297&9070&12843&39&184&2&184\\
+1524&10096&18668&27240&39&2&41&41
+\end{array}
+\]
+Both outside sets contain $U$. Moving $T$ to 39 alone or $U$ to 2 alone makes the first AP bad. Exchanging their colors simultaneously is good; the explicit resulting assignment passes all 727,045,376 ordinary APs and complete independent pair-role checks. The reverse swap is also certified. Thus a genuinely frozen atom can move via coordinated surgery while preserving the source partition.
+
+A bounded seeded heuristic attempts simultaneous swaps, legal mixing moves involving different current classes, and then retries isolated evacuation on the reconfigured palette. It gives:
+\[
+\begin{array}{rrrrr}
+N&\text{Initial colors}&\text{Final colors}&\text{Valid swaps}&\text{Both single moves bad}\\\hline
+16641&140&139&534&4\\
+66049&272&265&379&1
+\end{array}
+\]
+The independent log verifier reconstructs every accepted operation and checks its exact new-pair condition, all individual-swap flags and reverse swaps. It checks 4,097 accepted operations (1,288,574 AP-role tests) at $N=16641$ and 4,902 (2,842,963 tests) at $N=66049$. The separate targeted frozen swap uses 2,188 role tests. Both final reduced palettes are certified by full enumeration of 46,145,493 and 727,045,376 APs respectively, plus an independent equal-pair role path. Neither an optimum nor a global record is asserted. The smaller improvements show escape from the earlier exact isolated-class obstruction, not a scalable asymptotic mechanism.
+\section{All-dimensional support obstruction}
+For the prior radix-61 cyclic-good gadget \cite{frozen}, the singleton anchor at digit 30 has two blocker witnesses each for targets 1 and 14 with outside digit sets disjoint between the two witnesses:
+\[
+\begin{array}{c|rrr|rrr}
+ b&\multicolumn{3}{c|}{\text{Outside digits, choice 1}}&\multicolumn{3}{c}{\text{Outside digits, choice 2}}\\\hline
+ 1&38&22&14&17&43&56\\
+14&19&41&52&16&44&58
+\end{array}
+\]
+The omitted anchor position is position 1. For any product destination containing $m$ coordinates in $\{1,14\}$ one obtains $2^m$ disjoint outside singleton triples by independently choosing these alternatives at each such coordinate. In the other nonzero coordinates use a fixed existing witness; in zero coordinates use constant anchor digit. Same-role words differ whenever a choice differs; cross-role words are distinct at any nonzero coordinate (each witness's outside digits distinct, and at a varying coordinate the two sets disjoint). Hence the support theorem applies. A uniformly chosen destination tuple of length $D$ has $m$ of mean $2D/15$ and variance at most $2D/15$, so by Chebyshev at least a fraction $1-30/D$ of all tuples have $m\ge D/15$ (a nontrivial statement for $D>30$); these destinations need at least $2^{D/15}$ outside changes. This leaves other targets unrestricted by that numerical bound.
+
+We now give a stronger gadget that covers \emph{every} target. Let $q=127$, prime, and color digits in increasing order by the following exact 24-label vector:
+\[
+\begin{gathered}
+1,2,8,6,20,11,11,14,10,23,15,7,9,13,16,2,1,3,10,12,\\
+19,20,23,20,18,4,15,1,3,1,10,15,6,18,19,3,7,21,18,7,\\
+17,17,0,23,10,4,10,19,9,5,6,22,19,5,9,14,3,21,6,19,\\
+7,18,3,16,5,21,16,6,21,9,14,7,21,3,11,1,13,15,4,11,\\
+12,4,12,23,0,22,22,17,21,19,16,14,6,9,19,10,16,2,14,14,\\
+7,20,9,12,0,20,10,9,5,18,2,17,13,0,4,8,8,22,12,5,\\
+6,13,12,8,23,22,20.
+\end{gathered}
+\]
+Every directed nonzero cyclic AP is good (all $127\cdot126=16002$ exact cases tested). The two anchor digits 42 and 84 both have color zero. For each target $b=1,\ldots,23$, the following pair of signed steps at anchors 42 and 84 gives ordinary APs of the form $(x-d,x,x+d,x+2d)$ with colors $(b,0,r,r)$, $r$ distinct from 0 and $b$. For each row the two outside triples are disjoint as sets of actual digits.
+\[
+\begin{array}{r|rr@{\quad}r|rr@{\quad}r|rr}
+b&d_{42}&d_{84}&b&d_{42}&d_{84}&b&d_{42}&d_{84}\\\hline
+1&15&9&9&-12&-23&17&2&-3\\
+2&41&-26&10&24&-11&18&-19&-25\\
+3&25&11&11&36&5&19&8&-5\\
+4&-3&6&12&23&-38&20&38&-17\\
+5&-7&-24&13&29&-28&21&5&19\\
+6&-16&-36&14&-13&-15&22&-9&-2\\
+7&6&13&15&11&7&23&-1&1\\
+8&40&-32&16&28&21&&&
+\end{array}
+\]
+The proof uses the explicit verified data, found by bounded SAT search with two anchors, not solver completeness or numerical optimization.
+\begin{theorem}[Exponential required support for every target]
+For every $D\ge1$, there is a source atom partition and a good current quotient on $[0,127^D-1]$ using exactly $24^D$ colors, with a designated atom $T$ such that moving $T$ to any other existing color in any final good quotient requires at least $2^D$ distinct additional source atoms to have net color changes.
+\end{theorem}
+\begin{proof}
+Use the radix product coloring with the displayed cyclic-good digit palette. Every color tuple occurs. As in \cite{frozen}, any proper integer AP has a least radix digit where its step is nonzero modulo the radix after division by the appropriate power, so that digit forms a nonzero cyclic AP and provides at least three product colors. Let $T$ be the entire class of the zero color tuple, and choose the original source partition consisting of $T$ as one atom and every other vertex as a singleton. It is a good refinement of the product coloring.
+
+Fix any nonzero color tuple $b=(b_i)$. Independently for each coordinate with $b_i\ne0$ choose one of its two ordinary witnesses, with anchor digit 42 or 84. If $b_i=0$, choose constant digit 42 or constant digit 84 for all four words in that coordinate. These $2^D$ choices give actual coordinatewise APs, which remain ordinary APs after mapping to radix integers. They are proper because some coordinate step is nonzero and radix injectivity rules out equality of the integer words. Their color tuples have form $(b,0,r,r)$ with $r$ distinct from both $b$ and 0 by any nonzero coordinate. The vertex of color 0 lies in $T$, and all three other vertices are outside it and hence singleton source atoms.
+
+For distinct choices, the outside word at any fixed role differs at a coordinate where their choices differ: constant anchor choices are distinct in a zero coordinate, and at a nonzero coordinate the outside triples from the choices are disjoint. For different outside roles, use any nonzero coordinate. If its choices coincide the three outside digits of the proper digit AP are distinct; if they differ, its two outside digit sets are disjoint. Thus no outside word of any one blocker equals an outside word of any other (and outside words within one blocker are distinct). We have $2^D$ blockers with mutually disjoint outside singleton-atom sets. The support transversal theorem forces at least $2^D$ changed outside atoms for that target. The construction works for every nonzero target tuple.
+\end{proof}
+Since $N=127^D$, this gives a polynomial-in-$N$ support lower bound $2^D=N^{\log_{127}2}$ for every alternative destination of this designated atom, even allowing arbitrary temporary operations. The bound does not constrain moves that leave $T$ in place, a different source atom partition, use of additional new palette labels, or arbitrary recolorings that need not preserve $T$ as an atom. In particular it is not a lower bound on $h(N)$ or on the optimum quotient palette. It rules out uniformly bounded-support surgery as a method to move this atom in this explicit family.
+
+For completeness, the radix-61 gadget also permits a whole-zero-class atom variant: for zero target coordinates choose any of the four zero-color digits $10,23,28,30$; for targets $1,3,8,14$ there are two disjoint outside witnesses verified in the attached data. If $z$ coordinates are zero and $m$ have one of those four labels, the same proof gives $4^z2^m$ disjoint blockers on any nonzero target tuple. The new radix-127 family is stronger because it gives at least two choices for every coordinate of every target.
+\section{Verification and boundaries}
+The independent support verifier rechecks the 271 actual blockers for frozen atom 8979, the two individual failed moves, all base modular APs and 46 witnesses for the radix-127 gadget, and all 23, 575 and 13,823 alternative product tuples in dimensions 1, 2 and 3, with 46, 2,300 and 110,584 disjoint-blocker constructions respectively. The general support theorem is analytical. The finite assignments, source atom partitions, complete accepted-operation logs and separate replay programs are supplied. No new Lean or official Palomar verification, global $h(N)$ improvement, or Tao 4c improvement is claimed. AI assistance supported mathematical development, computation and typesetting; the registered upper-bound author remains Danil Pokulevskii.
+\begin{thebibliography}{9}
+\bibitem{frozen} A. S. Donahue, \emph{Frozen atoms and exact class-evacuation constraints in Erd\H{o}s 160 colorings}, December 26, 2026, source packet SHA-256 manifest 2234d65c09dc483de20e731a0beeb44b6c4ab4a56ff74ec0de8e95c6e7609b31.
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}.
+\end{thebibliography}
+\end{document}

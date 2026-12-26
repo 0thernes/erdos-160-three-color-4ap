@@ -1,0 +1,45 @@
+{
+  "python": "3.12.10",
+  "results": [
+    {
+      "provenance_members": 41
+    },
+    {
+      "matches": true,
+      "packet": "uniform-mobility",
+      "python": "verify.py",
+      "result_sha256": "1f161cf9b033f9aee2a384233cf1c148b3dd0b5f056922f85a7dec01806dbba1"
+    },
+    {
+      "matches": true,
+      "packet": "multiclass-support",
+      "python": "verify-support.py",
+      "result_sha256": "78b40271ae9d7d1380c16ca9de7993c884a6e864a1b06253bb694af362cc8187"
+    },
+    {
+      "blocker_result": "N=16641 chosen_atoms=139 blocker_rows=19321 AP_incidence_tests=2301160",
+      "certificate_sha256": "05a4032f8b51024ec4d6541b8062cb181c4c3f4bacd98bc63e390e37943f391a",
+      "frozen_census": "N=16641 source_atoms=16475 palette=140 AP3=1945937 AP4=44199556 maxF=139 frozen_atoms=559 frozen_vertices=685 colors_with_frozen=139 fully_frozen_classes=0 frozen_example=Some(15055)",
+      "q": 129
+    },
+    {
+      "blocker_result": "N=66049 chosen_atoms=272 blocker_rows=73712 AP_incidence_tests=24420393",
+      "certificate_sha256": "1db7efdccff8c6f9449501ca61722b1f44a38ac863c7eb829fce91fdca046621",
+      "frozen_census": "N=66049 source_atoms=64961 palette=272 AP3=15906040 AP4=711139336 maxF=271 frozen_atoms=959 frozen_vertices=1683 colors_with_frozen=272 fully_frozen_classes=0 frozen_example=Some(61371)",
+      "q": 257
+    },
+    {
+      "accepted_operation_replays": [
+        "N=16641 initial_palette=140 final_palette=139 log_operations=4097 swaps=534 moves=3563 both_blocked=4 one_blocked=19 exact_AP_role_tests=1288574",
+        "N=66049 initial_palette=272 final_palette=265 log_operations=4902 swaps=379 moves=4523 both_blocked=1 one_blocked=7 exact_AP_role_tests=2842963",
+        "N=66049 initial_palette=272 final_palette=272 log_operations=1 swaps=1 moves=0 both_blocked=1 one_blocked=0 exact_AP_role_tests=2188"
+      ],
+      "full_and_role_replays": [
+        "file=multi-129.txt N=16641 palette=139 max_class=136 AP3=1960414 AP4=44185079 total=46145493 mandatory_edges=9591 possible_edges=9591 pair_count=989141 role_tests=5934846 independently_valid_APs=1960414",
+        "file=multi-257.txt N=66049 palette=265 max_class=266 AP3=16327622 AP4=710717754 total=727045376 mandatory_edges=34980 possible_edges=34980 pair_count=8203074 role_tests=49218444 independently_valid_APs=16327622",
+        "file=frozen-swap-257.txt N=66049 palette=272 max_class=263 AP3=15906061 AP4=711139315 total=727045376 mandatory_edges=36856 possible_edges=36856 pair_count=7991315 role_tests=47947890 independently_valid_APs=15906061"
+      ]
+    }
+  ],
+  "rustc": "rustc 1.94.1 (e408947bf 2026-03-25)"
+}

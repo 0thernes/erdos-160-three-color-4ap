@@ -1,0 +1,3 @@
+file=multi-129.txt N=16641 palette=139 max_class=136 AP3=1960414 AP4=44185079 total=46145493 mandatory_edges=9591 possible_edges=9591 pair_count=989141 role_tests=5934846 independently_valid_APs=1960414
+file=multi-257.txt N=66049 palette=265 max_class=266 AP3=16327622 AP4=710717754 total=727045376 mandatory_edges=34980 possible_edges=34980 pair_count=8203074 role_tests=49218444 independently_valid_APs=16327622
+file=frozen-swap-257.txt N=66049 palette=272 max_class=263 AP3=15906061 AP4=711139315 total=727045376 mandatory_edges=36856 possible_edges=36856 pair_count=7991315 role_tests=47947890 independently_valid_APs=15906061

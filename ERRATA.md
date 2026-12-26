@@ -17,3 +17,7 @@
 ## Addendum attribution and byte normalization
 
 The previously sealed private reflection-syndrome and projection-gate manuscripts cited A. Pokulevskii; the primary Palomar registry identifies Danil Pokulevskii. Public TeX and recompiled PDFs now carry the correct full name, with original hashes preserved in each source-provenance record. The higher-polynomial r3 already incorporates this correction and the valid prime-3 degree sharpening. Original frozen release papers remain unchanged. Source and derived witness text files are LF-normalized with exact before/after hashes; the affected result source-digest fields are recomputed for LF only, not mathematical values. The private atom packet manifest included debugger PDB files and raw registry JSON; these are excluded from the staged packet, with original fingerprints recorded. No new publication or DOI is asserted.
+
+## Coordinated recoloring scope update
+
+The earlier 140/272 atom-surgery bounds and isolated frozen-class obstruction remain valid historical exact statements. Coordinated operations not limited to one original color class now give 139/265 finite upper witnesses, so the isolated obstruction must never be read as global irreducibility or optimality. Earlier source packets and theorem proofs remain unchanged. LF-normalized derived text retains original exact fingerprints and regenerated result digest metadata; papers are frozen unchanged. No global improvement or new Lean/DOI.

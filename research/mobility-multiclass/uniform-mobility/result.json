@@ -1,0 +1,36 @@
+{
+  "base_ordinary_witnesses": 14,
+  "cyclic_directed_APs": 3660,
+  "local_evacuation_patterns": 2880,
+  "local_valid_prefixes": 3600,
+  "product_frozen_target_checks": {
+    "1": 14,
+    "2": 224,
+    "3": 3374,
+    "4": 50624
+  },
+  "source_blockers": [
+    {
+      "N": 16641,
+      "P": 140,
+      "all_class_evacuations_blocked": false,
+      "base_sha": "0593a3e7be90e22dd8e460225922d47f9ec1e0f0ef573a211dc8c85bd8ba7fc9",
+      "blocker_rows": 19321,
+      "colors_with_frozen": 139,
+      "final_sha": "7a0c1fb4bd8fdb34db6aa539678398105442f185cce51d6d5596582212c98117",
+      "q": 129,
+      "selected_frozen_atoms": 139
+    },
+    {
+      "N": 66049,
+      "P": 272,
+      "all_class_evacuations_blocked": true,
+      "base_sha": "777a041a8a5d58ec0ca945266abad043d607e1a05b9843f02f074df8fe9815c0",
+      "blocker_rows": 73712,
+      "colors_with_frozen": 272,
+      "final_sha": "7f2a1256a18169b504cabeef8c94edae00fdcc5c36f3ccc3c77bf439be9052f3",
+      "q": 257,
+      "selected_frozen_atoms": 272
+    }
+  ]
+}

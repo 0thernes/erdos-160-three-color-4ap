@@ -44,3 +44,11 @@ Exact h asymptotics and sub-sqrtlog construction remain open. No new release or 
 - Projection: exact forbidden line/plane characterization and conditional-expectation existence guarantee, finite witnesses 4096/8191 labels, no optimum.
 - Atom surgery: exact merge and mobility rules, conditional uniform incidence transfer, independently verified actual finite h(16641)≤140, h(66049)≤272. No best-known or asymptotic claim.
 - New exact finite controls and independent reviews are distinct from the prior hosted Lean receipts. None of these analytical claims is a new formal Lean theorem.
+
+## Coordinated recoloring addendum
+
+- Exact frozen-atom persistence and list-CSP equivalence for isolated chosen-class evacuation, sufficient Hall-capacity criterion, one frozen singleton at every radix-61 product dimension. Scoped only.
+- The prior 140/272 witnesses have 139/140 and 272/272 frozen-containing classes. Coordinated multi-class surgery gives valid internal finite witnesses h(16641)<=139 and h(66049)<=265. No claim of optimality or best known.
+- Exact simultaneous new-equality-pair test and all-subsets compatibility hypergraph, necessary blocker transversal; a frozen atom participates in a valid two-atom swap although either individual move is invalid.
+- Explicit radix-127 24-color product, stipulated whole-zero atom: moving it to another existing product color needs at least 2^D outside net changes; not an h(N) lower or arbitrary recoloring barrier.
+- Independent mathematical and exact Rust/Python replays; no new Lean, global h/4c closure, DOI or external acceptance. Evidence research/mobility-multiclass/.

@@ -1,0 +1,106 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\setlength{\emergencystretch}{3em}
+\title{Frozen atoms and exact class-evacuation constraints in Erd\H{o}s 160 colorings}
+\author{Alexander Stephen Donahue\\Independent Researcher, Spokane, Washington\\\href{https://orcid.org/0009-0006-8168-9648}{ORCID 0009-0006-8168-9648}}
+\date{December 26, 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We sharpen atom mobility into an exact isolated class-evacuation criterion, prove an obstruction by persistent frozen atoms, and present an infinite family of explicit frozen-atom colorings. A cyclic 15-color witness on $\mathbb Z/61\mathbb Z$ has an anchored family of ordinary digit progressions; its radix products give a frozen singleton atom on every interval $[0,61^D-1]$. On the prior source-style 272-color witness at $N=66049$, every current class contains a frozen source atom, so no isolated class evacuation is possible in any order. We formulate a positive list-CSP and orientation gate for evacuable classes. Neither the frozen examples nor the conditional compression criterion improve the unrestricted asymptotic bound.
+\end{abstract}
+\noindent\textbf{MSC2020:} 05D10, 11B25, 05C15.\quad\textbf{Keywords:} four-term arithmetic progressions, frozen atoms, recoloring, digit products, list constraints.
+\section{Preliminaries}
+A good coloring of $[0,N-1]$ assigns at least three colors to every ordinary proper four-term arithmetic progression (4AP). A source atom is a nonempty original label class. A good current quotient assigns each whole source atom one color, with no splitting. For an atom $T$ of color $a$, define the forbidden destinations
+\[
+ F_c(T)=\bigcup_{\substack{A\text{ proper 4AP},\ A\cap T\ne\varnothing,\ |c(A\setminus T)|=2}} c(A\setminus T).
+\]
+Goodness forces $a\notin F_c(T)$; on any recorded AP the vertices outside $T$ use two colors distinct from $a$. Moving all vertices of $T$ to an existing different color $b$ is good if and only if $b\notin F_c(T)$, as in the previous atom-surgery paper \cite{surgery}. Call $T$ frozen if every other currently present color is in $F_c(T)$.
+
+An isolated evacuation of a chosen class $a$ reassigns some or all of its original atoms to other presently used classes, without reassigning any original atom of a different class and without introducing new colors. The following statement concerns this operation only.
+\begin{theorem}[Persistence of blockers]
+For an atom $T$ still in class $a$, every initial blocker AP witnessing a color in $F_c(T)$ remains such a blocker throughout an isolated evacuation of other atoms of $a$. In particular, if $a$ initially contains a frozen atom, no isolated evacuation of $a$ can eliminate that class, regardless of assignment order or backtracking.
+\end{theorem}
+\begin{proof}
+A blocker AP has outside-$T$ colors exactly two and neither equals $a$, since otherwise the original AP has at most two colors. Every vertex of $a$ on that AP belongs to $T$. The isolated evacuation never moves any outside vertex in this blocker, so the witness remains unchanged until $T$ moves. If initially frozen, every candidate destination remains forbidden. Any valid sequence preserves this condition; reversing moves of other atoms makes no difference. Even a simultaneous assignment of all atoms of class $a$ cannot remove the frozen atom because its blocker uses no other atom of $a$.
+\end{proof}
+This is stronger than failure of the uniform all-atoms mobility premise. It prohibits an entire isolated evacuation, but does not prohibit a sequence that first changes atoms of other classes.
+
+\section{Exact infinite frozen family}
+Call a digit coloring on $\{0,\ldots,q-1\}$ cyclic-good if all modular APs $a,a+d,a+2d,a+3d$ modulo $q$, $d\not\equiv0$, have at least three colors. For prime $q=61$, consider the following exact digit coloring in increasing digit order:
+\[
+\begin{gathered}
+14,3,14,9,1,2,10,7,6,6,0,8,4,5,6,14,14,1,9,14,\\
+12,4,6,0,9,12,11,13,0,3,0,12,12,8,1,10,8,11,1,7,\\
+13,3,10,5,2,6,4,2,7,7,13,4,3,11,10,12,5,5,2,9,4 .
+\end{gathered}
+\]
+We independently test all $61\cdot60=3660$ directed cyclic APs; every one has at least three colors. It uses all 15 labels $0,\ldots,14$. The anchor digit is $30$, color 0, in position 1 (positions numbered 0 to 3). For each alternative target label $b$, the table gives an ordinary signed-step AP with colors $(b,0,r,r)$, $r\notin\{0,b\}$.
+\[
+\begin{array}{r|rrrr@{\qquad}r|rrrr}
+ b&\multicolumn{4}{c}{\text{digit AP}}&b&\multicolumn{4}{c}{\text{digit AP}}\\\hline
+ 1&17&30&43&56&8&36&30&24&18\\
+ 2&44&30&16&2&9&18&30&42&54\\
+ 3&29&30&31&32&10&35&30&25&20\\
+ 4&21&30&39&48&11&26&30&34&38\\
+ 5&43&30&17&4&12&20&30&40&50\\
+ 6&45&30&15&0&13&27&30&33&36\\
+ 7&39&30&21&12&14&16&30&44&58
+\end{array}
+\]
+The witness was found by a finite SAT search motivated by the fixed-role requirement; the proof uses the explicit witness, not a claim of optimality or unsatisfiability of other instances.
+\begin{theorem}[Radix-product frozen anchor]
+For every positive integer $D$ there exists a good coloring of $[0,61^D-1]$ using exactly $15^D$ colors, with a frozen singleton source atom. Its own isolated color class cannot be evacuated.
+\end{theorem}
+\begin{proof}
+Use the digitwise product coloring: each integer with radix-61 digits $a_i$ has color tuple $(c(a_i))_{i=0}^{D-1}$. Every tuple is realized since each digit color is. For any ordinary proper integer 4AP with positive step $d$, write $61^r\mid d$ and $61^{r+1}\nmid d$. Since $d<61^D$, $r<D$. Modulo $61$ the digits at position $r$ of the four integers are a nonzero cyclic AP: division by $61^r$ leaves the lower-digit remainder unchanged and adds the successive integer quotients of the step. Hence at least three distinct digit colors occur, and so at least three distinct tuples.
+
+Take the singleton atom of the integer with every digit 30, using the identity coloring as original source atom partition (which is good). Its color tuple is all zero. For any alternative color tuple $b$, in coordinates with $b_i=0$ choose the constant four digit words $(30,30,30,30)$; otherwise use the tabulated ordinary AP for target $b_i$. Combining coordinatewise gives four legal radix vectors in an actual ordinary integer AP, since the digit differences are equal coordinatewise; negative integer step is allowed by reversal. At least one digit step is nonzero and the four-word integer step cannot vanish by radix injectivity. Their color tuples are $(b,0,r,r)$ with $r$ distinct from both $0$ and $b$, thanks to any coordinate with $b_i\ne0$. The anchor occurs only at position 1, so moving its singleton atom to $b$ gives exactly two colors. This works for every alternative tuple and proves freezing. The persistence lemma gives the last assertion.
+\end{proof}
+The all-scale obstruction disproves an unconditional claim that every atom of every good coloring with sufficiently many colors must have some destination. It is not a statement about the true minimum palette or all source-stamp-derived colorings. It proves one frozen class per product, not that all product classes are frozen.
+
+\section{Actual source-atom obstruction}
+On the exact prior source-style finite quotients from \cite{surgery}, we compute $F_c(T)$ for every original refined source atom by a full scan of all proper integer APs. The source atoms remain intact. For each three-label AP, a source atom contributes its two outside colors if and only if it contains all occurrences of its current color on the AP. Four-label APs contribute none. This rule follows directly from the definition of $F_c(T)$.
+\[
+\begin{array}{r|rrrrr}
+N&\text{Atoms}&\text{Colors}&\text{Frozen atoms}&\text{Frozen vertices}&\text{Blocked classes}\\\hline
+16641&16475&140&559&685&139\\
+66049&64961&272&959&1683&272
+\end{array}
+\]
+The full scans cover 46,145,493 and 727,045,376 actual APs; none has fewer than three colors. A smaller completely independent witness certificate selects one frozen atom per frozen-containing class and provides one explicit blocker AP for every alternative target: 19,321 rows and 73,712 rows, respectively. The independent checker validates each actual AP, its outside pair of distinct colors, absence of the old color outside the chosen atom, and completeness of target coverage. Thus for the exact $272$-color assignment, \emph{every isolated class evacuation is impossible} on the original source atom partition. This says more than pairwise merging irreducibility, but it says nothing about arbitrary multi-class reassignment or a different initial quotient. No class is entirely frozen in either finite output. The $140$-color output has one class not blocked by this initial frozen-atom argument; its actual evacuability is not settled by the counts.
+
+\section{Positive structure: an exact isolated evacuation CSP}
+For a chosen class $a$, write $\mathcal T_a$ for its source atoms and give each atom its available initial list
+\[
+ L_T=(\text{current palette}\setminus\{a\})\setminus F_c(T).
+\]
+For every proper AP containing exactly two occurrences of $a$ in two distinct source atoms $T,U$, let $b,c$ be the two outside colors, necessarily distinct from each other and from $a$. Record one binary constraint $(T,U;\{b,c\})$, deduplicating identical constraints if desired. It states that the two assigned new colors cannot both lie in $\{b,c\}$.
+\begin{theorem}[Exact list criterion and order independence]
+An isolated evacuation of $a$ exists if and only if one can choose a destination $d_T\in L_T$ for every $T\in\mathcal T_a$ satisfying all binary constraints. Whenever such a choice exists, its atom moves can be performed in any order while preserving goodness.
+\end{theorem}
+\begin{proof}
+A good original AP has at most two occurrences of $a$. If none, it is fixed. If all its occurrences of $a$ belong to a single atom $T$, its final goodness is exactly the unary list condition (three outside colors are automatically safe). If there are two occurrences in different atoms, there are two outside colors $b,c$ distinct from each other and from $a$. Its final color set is $\{b,c,d_T,d_U\}$, with at least three exactly under the displayed binary constraint. This exhausts all APs and proves equivalence. During a partial chosen assignment, an AP involving only one moved atom that covers all occurrences of $a$ is already in its final state. In the two-distinct-atom case, after moving exactly one, $a,b,c$ still occur, so the AP remains good. After both, use the final constraint. Thus all prefixes of any order are good.
+\end{proof}
+Equivalently, orient each binary constraint to one of its atom endpoints, requiring that endpoint to choose a destination outside its two outside colors. A satisfying assignment yields such an orientation by selecting an avoiding endpoint for each edge. Conversely an orientation for which each atom has at least one list color not banned by the union of its assigned edge-pairs gives a valid assignment. Parallel constraints with the same endpoints but different outside pairs may remain as separate edges.
+
+\begin{corollary}[Hall-capacity sufficient gate]
+Suppose every list is nonempty. For each atom put $k_T=\lfloor(|L_T|-1)/2\rfloor$. If every subset $S$ of atoms induces at most $\sum_{T\in S} k_T$ binary constraints (including parallel constraints), then the class can be evacuated.
+\end{corollary}
+\begin{proof}
+Form a bipartite graph from constraint edges to available endpoint slots, $k_T$ slots at $T$. Any collection of edges has endpoint set $S$, and its cardinality is no greater than the number of edges induced by $S$, hence no greater than the number of adjacent slots. Hall's matching theorem matches every edge to a slot at one of its endpoints. This orients at most $k_T$ constraints to atom $T$. Their pairs ban at most $2k_T<|L_T|$ colors, so a remaining destination exists. Apply the exact list criterion.
+\end{proof}
+This gives a positive sufficient structure even without a uniform per-step mobility assumption, because simultaneous assignment and any-order execution are equivalent. Repeatedly proving this gate (or directly solving the exact list-CSP) on some chosen class until reaching $K_0$ colors is sufficient for compression. The attached finite verifier checks all local color/atom patterns over four candidate colors and all valid move prefixes.
+
+If on increasing scales $N_j$ with bounded consecutive logarithmic ratios this evacuation process can actually reach palette target $K_j$ with $\log K_j=o(\sqrt{\log N_j})$, then $r_3(N)\ge N\exp(-o(\sqrt{\log N}))$ by the standard first-half class extraction and dense-log interpolation from \cite{surgery}. That would establish zero Tao 4c coefficient. Neither such a sequence nor an appropriate Hall, list or multi-class mobility bound has been proved. The actual frozen certificates show why single-class evacuation alone can stop at much larger palettes; further progress needs simultaneous or sequential changes involving other color classes.
+
+\section{Reproducibility and attribution}
+The analytical theorems are separate from finite exact SAT witness checks, full source scans, selected blocker certificates, and exhaustive local pattern tests (2,880 assignments and 3,600 valid prefixes). The verifier also checks every alternative product target for $D=1,2,3,4$ (14, 224, 3,374, 50,624 targets respectively). No Lean or new Palomar verification is claimed. AI assistance supported mathematical development, SAT search, typesetting and exact computation. The previous registered asymptotic upper bound belongs to Danil Pokulevskii \cite{registered}; it is unaffected by these local obstructions.
+\begin{thebibliography}{9}
+\bibitem{surgery} A. S. Donahue, \emph{Exact atom-preserving recoloring surgery for Erd\H{o}s 160 palette compression}, December 26, 2026, source packet SHA-256 manifest ecb01ee35821b09e28bc568732a902c8284d6a6967982716bb472af9127e3289.
+\bibitem{registered} Danil Pokulevskii, registered Erd\H{o}s 160 upper bound, \href{https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json}{PALOMAR-2026-12-18-000083-v1}, immutable source commit 3bba89d23510420d35233921c1bc1a0ac5fd8077.
+\end{thebibliography}
+\end{document}

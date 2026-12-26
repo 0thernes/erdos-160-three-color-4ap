@@ -1,0 +1,3 @@
+N=16641 initial_palette=140 final_palette=139 log_operations=4097 swaps=534 moves=3563 both_blocked=4 one_blocked=19 exact_AP_role_tests=1288574
+N=66049 initial_palette=272 final_palette=265 log_operations=4902 swaps=379 moves=4523 both_blocked=1 one_blocked=7 exact_AP_role_tests=2842963
+N=66049 initial_palette=272 final_palette=272 log_operations=1 swaps=1 moves=0 both_blocked=1 one_blocked=0 exact_AP_role_tests=2188

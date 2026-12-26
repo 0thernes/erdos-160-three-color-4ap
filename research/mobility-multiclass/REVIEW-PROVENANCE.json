@@ -1,0 +1,6 @@
+{
+  "source_review_manifest_sha256": "d423c07846f2e3f15081448589251766dd1987ec1daa5c95f2eea14d7ea4b0db",
+  "review_exact_readme_sha256": "fbca8225301d5e5240410cbf33e079de131f64c66bfd27f6ad262a8e820bc528",
+  "review_exact_result_sha256": "1668d130a530608ad21456da8f8818fb0cd8eb2b6d0dd6edf46f0270678fb57a",
+  "scope": "Independent mathematical review and standard-library finite replay of both original source packets; complete Rust replay is separate in REPLAY-RECEIPT.json. Review generator omitted."
+}
