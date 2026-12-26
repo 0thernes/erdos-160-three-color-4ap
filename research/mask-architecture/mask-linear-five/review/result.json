@@ -1,0 +1,12 @@
+{
+  "primary": "ce85e6fc33dae6f7c1065a897f546065369a68acddd987d030ef0c146f92477a",
+  "members": 3,
+  "replay": true,
+  "comparable_pairs": 211,
+  "direct": 6752,
+  "composite": 86526,
+  "independent_composite": 5386,
+  "direction_only": false,
+  "all_D_bound": "2^ceil(D/5)",
+  "scope": "paired-word subfamily only, no optimality or global claim"
+}

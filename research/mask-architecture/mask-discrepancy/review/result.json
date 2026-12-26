@@ -1,0 +1,13 @@
+{
+  "primary": "c611cd4e8abd3e6205f8a5e4d1fa81c3b6338b2815840549aa985f70a0d49498",
+  "members": 3,
+  "rectangles": 15,
+  "corners": 29,
+  "replay": true,
+  "strong_controls": 50526,
+  "actual_controls": 50526,
+  "independent_high_dimension_controls": 10400,
+  "root_approx": 0.1733089116098402,
+  "exact_rank_lower_D1000": 175,
+  "scope": "paired subfamily, exact restricted direction-only discrepancy and affine baseline costs; no unrestricted OR or global bound"
+}

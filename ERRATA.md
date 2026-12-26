@@ -33,3 +33,6 @@ The absorbed chi3 palettes need not satisfy the original good4 predicate. The ne
 ## Norm-pair conflict scope clarification
 
 The scale-chain structure by itself does not bound the chromatic costs of classwise pair cuts. The exponential bounds in the new packet are not bounds for unrestricted mask-dependent nonlinear refinements, nonseparable lookup, or selected proper norm subfibers. The Hales–Jewett result is unbounded auxiliary count only, not an exponential lower bound. This additive scope clarification leaves all earlier releases unchanged.
+
+## Mask architecture scope clarification
+The former direction-only cubic bound does not exclude general mask-dependent labels; the five-coordinate sign-linear example escapes that interface. The present bounded-degree and factorized-block lower bounds are scoped method obstructions, not unrestricted mask-dependent or global lower bounds. No conclusion extends to arbitrary growing-degree global nonlinear labels. No prior frozen publication changes.

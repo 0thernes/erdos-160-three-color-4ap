@@ -12,3 +12,9 @@ research/reverse-refinement/** -text whitespace=cr-at-eol,-blank-at-eof
 
 # Preserve exact reviewed norm-pair conflict packet bytes.
 research/norm-pair-conflict/** -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve exact reviewed mask-architecture packet bytes.
+research/mask-architecture/** -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve one reviewed source bibliography trailing space.
+research/mask-architecture/mask-linear-five/source/README.md whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

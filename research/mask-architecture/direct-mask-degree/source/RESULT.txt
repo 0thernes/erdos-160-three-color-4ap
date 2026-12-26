@@ -1,0 +1,5 @@
+degree 1 [1, 1, 0] table [4, 7, 6, 5, 4, 7, 6, 5]
+degree 2 [2, 2, 2, 2] table [7, 6, 12, 9, 8, 3, 2, 13, 12, 9, 7, 6, 2, 13, 8, 3]
+degree 3 [3, 3, 3, 3, 3] table [4, 25, 15, 30, 1, 21, 14, 3, 28, 3, 18, 21, 28, 31, 23, 25, 23, 30, 20, 5, 19, 25, 21, 18, 13, 18, 27, 8, 13, 4, 31, 15]
+{'base_comparable_pairs': 295, 'composite_comparable_pairs': 259578, 'implication_edges': 8}
+PASS exact degree and witness certificates; structural theorem analytic, no unrestricted optimum

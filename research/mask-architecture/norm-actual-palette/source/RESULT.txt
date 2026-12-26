@@ -1,0 +1,2 @@
+{'filler_controls': 13605, 'corrected_norm_controls': 18391, 'endpoint_count_controls': 168}
+PASS exact finite arithmetic controls; analytic full-box score scope only

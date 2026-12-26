@@ -1,0 +1,2 @@
+{'ordered_binary_tuple_witnesses': 1302, 'singleton_comparable_pairs': 3025, 'finite_group_subset_collision': (2, 5, (0, 1))}
+PASS exact controls; general statements proved analytically; no global claim

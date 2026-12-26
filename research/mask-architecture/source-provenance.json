@@ -1,0 +1,102 @@
+[
+  {
+    "dir": "mask-discrepancy/source",
+    "exact_source_and_copy_replay": "PASS",
+    "manifest_sha256": "c611cd4e8abd3e6205f8a5e4d1fa81c3b6338b2815840549aa985f70a0d49498",
+    "members": {
+      "README.md": "88b89bf5cfa79237c6d654315b65dea7d282ba1eff56420fd6897f9d6cdcadee",
+      "RESULT.txt": "5c4fa3bd5f3e77ce2e09a9c59c01ba57e877827ec1789b3e5d318d2c4baffa67",
+      "check.py": "c5713f97ee85f6b699ef748113cfea5c62ed0f46e7cb3f43220e5bd449bd2ba2"
+    },
+    "packet": "Dot-Erdos160-MaskDependentDiscrepancy-2026-12-26"
+  },
+  {
+    "dir": "mask-discrepancy/review",
+    "manifest_sha256": "cb78f64ebce0cc33ebec202787ae57ab1aadf724437d617bde479bd8ba0068be",
+    "members": {
+      "README.md": "6d5769d8bfccaa18585fada2d12b4f03a0ce5fc608bce469c45c72086eca6b39",
+      "result.json": "48066c90a6026bd3ccb28298a311c485fab3e27ebcdc33f10f8c31ca4161d47d"
+    },
+    "packet": "Dot-Erdos160-MaskDependentDiscrepancy-IndependentReview-2026-12-26"
+  },
+  {
+    "dir": "mask-linear-five/source",
+    "exact_source_and_copy_replay": "PASS",
+    "manifest_sha256": "ce85e6fc33dae6f7c1065a897f546065369a68acddd987d030ef0c146f92477a",
+    "members": {
+      "README.md": "efdff3bd00c2117a4ee61cc6bb9023be2ff40208a7adb4fc6083ff2ac276d181",
+      "RESULT.txt": "96e81e92df0340618ed441fc1a77839838620255fb5c3b46c150313ff7f6c544",
+      "verify.py": "b627eeb6e25b2ad1e8b9f1960819322f075d89fdce170cc5ef4a5f3e2c9df1f4"
+    },
+    "packet": "Dot-Erdos160-MaskLinearFive-2026-12-26"
+  },
+  {
+    "dir": "mask-linear-five/review",
+    "manifest_sha256": "3500530ed6868d7180eeb5d63cb4ae27c34e784b8b0e4ea3aff1ed18545c232f",
+    "members": {
+      "README.md": "3d785d98f08e38d5649e8a1526389e01a3d64958240396d9c5e329587efd89ff",
+      "result.json": "cf43009821798fa92628de35bdf3e5b9a5902bbd227c8604aa959087cd1db19b"
+    },
+    "packet": "Dot-Erdos160-MaskLinearFive-IndependentReview-2026-12-26"
+  },
+  {
+    "dir": "block-aggregation/source",
+    "exact_source_and_copy_replay": "PASS",
+    "manifest_sha256": "d1043f1616e0dbedf2c12bc71ddc528004590ec6ad1b00ed49dcd5c9df94cdc1",
+    "members": {
+      "README.md": "f4d82008ee8bada2631271f64e71967e46492965d49662f2038715e51902cd3d",
+      "RESULT.txt": "d13f0f33fcdd454431003e7750a414e9821b1a8f8b1a948608360f623a637623",
+      "verify.py": "e03fb3cad3df8ab97f0858673d28a8b7d07072bacd1875d089d31ceeb344bced"
+    },
+    "packet": "Dot-Erdos160-BlockAggregationObstruction-2026-12-26"
+  },
+  {
+    "dir": "block-aggregation/review",
+    "manifest_sha256": "aac8e4d90743fca25f987351a458aeb10821c93b94b115a800d85209e5f311a0",
+    "members": {
+      "README.md": "247dd6520396e1466bb221c595722868d1463279d458e46d6c93ff4161638225",
+      "result.json": "d6bfc1f90810759d1770c7b09ecf161b55c0a342062eea54d8696cde42edf8a7"
+    },
+    "packet": "Dot-Erdos160-BlockAggregationObstruction-IndependentReview-2026-12-26"
+  },
+  {
+    "dir": "norm-actual-palette/source",
+    "exact_source_and_copy_replay": "PASS",
+    "manifest_sha256": "4375f09715a4453d7542dfed814494c46fa923ac7656d36ea01c2341e64ec624",
+    "members": {
+      "README.md": "1e64974e7f9927ed3519f47146e3119c70dd0f738f5083a235fd645e7827cbe2",
+      "RESULT.txt": "8a618bcea9c6dedb3e3e7138966290a6901d5cce0906bea3109892b8e2502cd2",
+      "verify.py": "f4222409e60349a2855d1de614e818a7c2bad1ceeddbbd3db99bc5a1b71e8b72"
+    },
+    "packet": "Dot-Erdos160-NormActualPalette-2026-12-26"
+  },
+  {
+    "dir": "norm-actual-palette/review",
+    "manifest_sha256": "ee84a00159cb04ad5fbce1f373ab1c1b4e069c4cf2e2c369ea5991761b2c2bd3",
+    "members": {
+      "README.md": "7250083e2de4d21845405bbe70a81de414d1d07f99e7e0d740954a4cc3fa7c5a",
+      "result.json": "e8fbdff5e5fc1520238afec52c5c8861510845ab317cdb8cf7218dcfa7a6f095"
+    },
+    "packet": "Dot-Erdos160-NormActualPalette-IndependentReview-2026-12-26"
+  },
+  {
+    "dir": "direct-mask-degree/source",
+    "exact_source_and_copy_replay": "PASS",
+    "manifest_sha256": "fd9ff0126d28a3c0be322b3d7be4fa960d4dcd7aa9c3a22313604a6c70508fb4",
+    "members": {
+      "README.md": "ea1632baa805787116e0a6f93d2ee06aedb93bc81a2bf4047859ece9cfe7ee2a",
+      "RESULT.txt": "c30c3839ecda3044046010b1dd9d766884e356bce203100f44e0fe4d6688f223",
+      "verify.py": "597d2dcde63b6516b37f85532f31ac26995e28df88fec077214f3652d0bd8e27"
+    },
+    "packet": "Dot-Erdos160-DirectMaskDegree-2026-12-26"
+  },
+  {
+    "dir": "direct-mask-degree/review",
+    "manifest_sha256": "2576927ff6ffde148f01b15ed3a9c9b69f7f3e3e8376d9e3c1f8757582bfaac9",
+    "members": {
+      "README.md": "869282beb23526126417e19fa6b52f7060b5eb6b2902fad04b746f084f4baf4f",
+      "result.json": "3f96287712a1bce942835eb1df67009f114de0905dd261863e099253f9381c2e"
+    },
+    "packet": "Dot-Erdos160-DirectMaskDegree-IndependentReview-2026-12-26"
+  }
+]

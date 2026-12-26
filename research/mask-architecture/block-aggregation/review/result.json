@@ -1,0 +1,9 @@
+{
+  "status": "PASS scoped mathematical review",
+  "source_manifest": "d1043f1616e0dbedf2c12bc71ddc528004590ec6ad1b00ed49dcd5c9df94cdc1",
+  "source_members": 3,
+  "independent_controls": {
+    "independent_singleton_pairs": 966,
+    "primary_replay": true
+  }
+}

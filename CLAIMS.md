@@ -71,3 +71,8 @@ Exact h asymptotics and sub-sqrtlog construction remain open. No new release or 
 - Exact ABBA reduction and scale-three chain vertex-cover interface; graphical coloring consistency remains necessary.
 - Deterministic and independent-phase parity costs; sharp paired-subfamily full-coordinate projection, not arbitrary compressed projections or the full box.
 - Frankl–Wilson exponential obstruction restricted to norm-level mask-independent sign functions and norm-level separable finite-group scores under the explicit syndrome-size condition. Hales–Jewett only excludes bounded auxiliary palettes on the paired subfamily. Independent analytical and exact finite review, no global h/4c or selected-subfiber lower bound.
+
+## Mask-dependent auxiliary architecture development
+- Direction-only cubic discrepancy, five-coordinate bit construction, block-separable compression barriers, and direct bounded-degree sign-linear sharpness r=1,2,3 are restricted paired comparable-mask AP results.
+- Full-box actual palette amplification assumes norm-level separable exact/injectively recoded group scores and complete spheres; no selected subfibre or lossy-recoding claim.
+- Five reviewed exact finite certificates; no unrestricted good4, global h(N), 4c, Lean or new external acceptance.

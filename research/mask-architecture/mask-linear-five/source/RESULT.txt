@@ -1,0 +1,2 @@
+cuts {(1, 0): 91, (1, 1): 26, (0, 1): 94} direct geometry 6752 all comparable block-composition pairs 86526
+PASS: explicit five-coordinate witness and block product, no optimality or global claim

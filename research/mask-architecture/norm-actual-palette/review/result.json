@@ -1,0 +1,9 @@
+{
+  "status": "PASS scoped mathematical review",
+  "source_manifest": "4375f09715a4453d7542dfed814494c46fa923ac7656d36ea01c2341e64ec624",
+  "source_members": 3,
+  "independent_controls": {
+    "independent_filler_sums": 4215,
+    "primary_replay": true
+  }
+}
