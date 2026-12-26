@@ -1,0 +1,42 @@
+{
+  "source_manifest_members": [
+    3,
+    4,
+    8,
+    3
+  ],
+  "original_replay": "exact",
+  "arbitrary_defect_truth_controls": 2000272,
+  "strict_subquarter_rejections": 5344,
+  "quarter_pair_controls": 256,
+  "quarter_valid_pairs": 68,
+  "codim2_coset_direction_controls": 64584,
+  "nonstable_complement_controls": 50220,
+  "distinct_normal_intersections": 2376,
+  "actual_D6_defect_histogram": {
+    "16": 60,
+    "32": 4
+  },
+  "actual_D6_miss_mass_and_cut_overlap": {
+    "(16, 16, 0)": 20,
+    "(16, 32, 0)": 2,
+    "(16, 32, 32)": 1,
+    "(32, 16, 0)": 2,
+    "(32, 16, 32)": 4,
+    "(32, 32, 0)": 1
+  },
+  "actual_D6_sign_orientations": 42560,
+  "stronger_heavy_mask_representative_controls": 1000,
+  "abstract_cover_sharp_D5_D14": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ]
+}

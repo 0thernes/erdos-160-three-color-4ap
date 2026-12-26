@@ -1,0 +1,36 @@
+{
+  "manifest_members": [
+    4,
+    7
+  ],
+  "source_replay": "exact",
+  "single_row_through_D4": 521792,
+  "sampled_combined_system": 20000,
+  "rank_and_class_count": {
+    "(2, (16, 16, 32))": 14,
+    "(2, (16, 32, 16))": 32,
+    "(2, (32, 16, 16))": 4,
+    "(3, (16, 24, 24))": 14
+  },
+  "actual_comparable_edges": 665,
+  "nonweight1_edges": 38,
+  "physical_APs": [
+    {
+      "radix": 8,
+      "increasing": 21280,
+      "oriented": 42560
+    },
+    {
+      "radix": 11,
+      "increasing": 21280,
+      "oriented": 42560
+    },
+    {
+      "radix": 13,
+      "increasing": 21280,
+      "oriented": 42560
+    }
+  ],
+  "restriction_controls": 50526,
+  "D11_plus_D6_product_controls": 9000
+}

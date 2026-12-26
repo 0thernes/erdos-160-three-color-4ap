@@ -1,0 +1,22 @@
+{
+  "actual_proper_APs": 6752,
+  "conditional_only_edges": 12,
+  "constant_root_labels": [
+    0
+  ],
+  "cut_type_controls": {
+    "always": 430,
+    "conditional": 180,
+    "never": 154
+  },
+  "exact_edge_truth_controls": 71216,
+  "mask_rows": 32,
+  "nonadditive_witness": [
+    1,
+    0,
+    2
+  ],
+  "nonlinear_split_linearization_controls": 252,
+  "proper_edges": 211,
+  "three_label_rows": 31
+}

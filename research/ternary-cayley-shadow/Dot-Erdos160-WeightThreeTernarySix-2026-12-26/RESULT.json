@@ -1,0 +1,13 @@
+{
+  "D": 6,
+  "actual_AP_orientations": 42560,
+  "nonalways_equation_edges": 38,
+  "pair_edge_controls": 48000,
+  "proper_edges": 665,
+  "root_palette": 3,
+  "rows": 64,
+  "rows_rank2": 50,
+  "rows_rank3": 14,
+  "rows_three_label_palette": 64,
+  "single_row_direction_truth_controls": 30272
+}

@@ -62,3 +62,6 @@ The earlier D5 paired repair and fixed overlapping local architecture obstructio
 ### Scope clarification: stronger ternary and fixed-table readout/quotient
 
 The earlier D<=9 ternary sign-additive upper is now superseded by D<=7 **only in that architecture**; both analytic packets remain valid and separately source-pinned. D12 fixed-summary six-transform and D9 fixed-D11 disjoint-group quotient failures are distinct restricted obstructions; neither forbids arbitrary nonlinear ternary or two-bit functions. No historical theorem, release, DOI/SWH or external Lean status changed.
+### Scope clarification: nonlinear ternary constructions and shadow/defect structural constraints
+
+The D5 nonlinear half-gate constant-root construction falls outside earlier sign-additive and binary root-constant capacity4; nonconstant-root weight-three D6 escapes affine-half on fourteen rank3 rows. Neither supplies a new global palette bound. The universal always-cut shadow interaction count and the separate gate+defect D−4 heavy-mask count are lower structural necessities, not dimension ceilings. The earlier D<=7 upper remains sign-additive only. No historical release, DOI/SWH or external Lean status changed.

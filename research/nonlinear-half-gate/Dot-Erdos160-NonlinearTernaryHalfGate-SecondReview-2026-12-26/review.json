@@ -1,0 +1,31 @@
+{
+  "manifest_member_counts": [
+    4,
+    3,
+    8,
+    3
+  ],
+  "degenerate_normalization": 352,
+  "independent_pair_truth_controls_D1_D4": 3135776,
+  "arbitrary_split_half_tables_D1_D4": 7932,
+  "required_sets_with_linear_solution": 2032,
+  "required_sets_with_odd_dependency": 1934,
+  "physical_full_set_enumeration": [
+    {
+      "radix": 8,
+      "all_increasing_APs": 3376,
+      "conditional_only_APs": 192
+    },
+    {
+      "radix": 11,
+      "all_increasing_APs": 3376,
+      "conditional_only_APs": 192
+    },
+    {
+      "radix": 13,
+      "all_increasing_APs": 3376,
+      "conditional_only_APs": 192
+    }
+  ],
+  "nonadditive_under_all_label_permutations": 6
+}

@@ -1,0 +1,46 @@
+{
+  "pins": {
+    "Dot-Erdos160-TernaryAlwaysCutCayleyShadow-2026-12-26": "a24626a52882ab45a9778aff5fb5798a6d05d921c299bdd4aa818e24881c1979",
+    "Dot-Erdos160-NonlinearTernaryHalfGate-2026-12-26": "2a9d9728c002bf6437bfde5177c7a363053bd278134c7702cb473fb2da9b8158",
+    "Dot-Erdos160-WeightThreeTernarySix-2026-12-26": "75543094810589f1fc91f05eeffe21e5ca78d7c33d267f66dd427abf84905899",
+    "Dot-Erdos160-RootConstantArbitraryD5Cert-2026-12-26/sealed": "66ad0e8df97773d614b94dcc06707e524e97562995cc2cdc3390b1e0d3b95912",
+    "Dot-Erdos160-RootConstantArbitraryD5Cert-IndependentReview-2026-12-26": "6adf8d1974a776db4989ffd1bfac5c1b9a4b432392af852335410671e330ba4e"
+  },
+  "manifest_members": [
+    3,
+    4,
+    4,
+    8,
+    3
+  ],
+  "square_colorings": 18,
+  "truth_functions": 6651,
+  "generator_sets": 138,
+  "arbitrary_closed_walks": 1200,
+  "adjacent_swap_controls": 13712,
+  "odd_dependency_sets_D2_D3": 9,
+  "multiplicity_controls": 3988,
+  "conditional_lower": {
+    "5": 1,
+    "6": 2,
+    "7": 3,
+    "8": 3,
+    "9": 4,
+    "10": 5,
+    "11": 6,
+    "12": 7
+  },
+  "models": {
+    "halfgate5": {
+      "edges": 211,
+      "joint_conditional_edges": 12,
+      "chosen_shadow_failed_edges": 12
+    },
+    "weight3six": {
+      "edges": 665,
+      "joint_conditional_edges": 27,
+      "chosen_shadow_failed_edges": 24
+    }
+  },
+  "status": "PASS analytic all-D Cayley shadow and conditional-edge count; not general ternary capacity"
+}

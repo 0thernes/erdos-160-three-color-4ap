@@ -106,3 +106,23 @@ for packet_name, packet_hash, member_count in (
     subprocess.run([sys.executable, str(packet / "replay-all.py")], check=True)
     for name, expected in rows.items():
         assert hashlib.sha256((packet / name).read_bytes()).hexdigest() == expected
+# Distinct nonlinear ternary paired-family constructive and structural packets.
+for packet_name, packet_hash, member_count in (
+    ("nonlinear-half-gate", "f3c93393739d91eddff32820be34f29bd9b5ee459ceef9fcf4447e57d2392612", 30),
+    ("weight-three-six", "b8944c3ee8e4ddb9a7fe09b5de7e9c8499d135caf0e661105caac4fc15747163", 21),
+    ("ternary-cayley-shadow", "4374fcde1d465ec4cad19fb7a8e67ee273011a24b10b83123822257bc0f7ebe6", 35),
+    ("ternary-gate-defect", "21ed8146a82724c7367d454971fbac91a7f82d35c475d6bf7020ccb5da12a740", 30),
+):
+    packet = root / "research" / packet_name
+    assert hashlib.sha256((packet / "MANIFEST.sha256").read_bytes()).hexdigest() == packet_hash
+    rows = {}
+    for line in (packet / "MANIFEST.sha256").read_text(encoding="utf-8").splitlines():
+        expected, name = line.split("  ", 1)
+        path = packet / name
+        assert path.resolve().is_relative_to(packet) and name not in rows
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == expected
+        rows[name] = expected
+    assert len(rows) == member_count
+    subprocess.run([sys.executable, str(packet / "replay-all.py")], check=True)
+    for name, expected in rows.items():
+        assert hashlib.sha256((packet / name).read_bytes()).hexdigest() == expected

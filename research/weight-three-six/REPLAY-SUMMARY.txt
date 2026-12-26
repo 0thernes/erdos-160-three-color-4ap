@@ -1,0 +1,1 @@
+PASS all 14 original manifest-bound members unchanged after primary and independent D6 arithmetic. 665 edges,42560 orientations each radix8/11/13, 64 three-label rows (50 rank2,14 rank3); 521792 independent single-row cases,20000 paired cases,50526 restriction and9000 D11+D6 product controls. D6 remainder 3*4^m only, no leading-rate/global claim.

@@ -1,0 +1,7 @@
+PASS direct semantic CNF multiset 13567 edges 211 orbits 3376 physical checks 6752 D4 exact 1040
+checked 10000
+checked 20000
+EMPTY verified at line 50572: 27209 RUP additions, 23363 skipped deletions, 13567 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+PASS negative unjustified proof rejected
+PASS archived root-constant arbitrary truth-table proof exact

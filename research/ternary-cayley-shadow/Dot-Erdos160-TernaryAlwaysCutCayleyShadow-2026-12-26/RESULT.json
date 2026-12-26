@@ -1,0 +1,29 @@
+{
+  "actual_models": {
+    "halfgate5": {
+      "chosen_shadow_failed_edges": 12,
+      "edges": 211,
+      "joint_conditional_edges": 12
+    },
+    "weight3six": {
+      "chosen_shadow_failed_edges": 24,
+      "edges": 665,
+      "joint_conditional_edges": 27
+    }
+  },
+  "all_generator_sets_through_D3": 138,
+  "all_ternary_functions_through_D3": 6651,
+  "closed_walk_reordering_controls": 1200,
+  "count_multiplicity_controls": 3988,
+  "lower_conditional_bound_D5_to12": {
+    "5": 1,
+    "6": 2,
+    "7": 3,
+    "8": 3,
+    "9": 4,
+    "10": 5,
+    "11": 6,
+    "12": 7
+  },
+  "proper_square_colorings": 18
+}

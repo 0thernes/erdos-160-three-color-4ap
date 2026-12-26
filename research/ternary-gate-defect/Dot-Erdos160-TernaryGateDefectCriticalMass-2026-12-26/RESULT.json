@@ -1,0 +1,13 @@
+{
+  "affine_codim2_coset_direction_controls": 6924,
+  "critical_hyperplane_controls": 5580,
+  "gate_defect_identity_controls": 29072,
+  "heavy_mask_multiplicity_controls": 4056,
+  "weight3six_defect_size_histogram": {
+    "16": 60,
+    "32": 4
+  },
+  "weight3six_edges": 665,
+  "weight3six_gate_missed_edges": 30,
+  "weight3six_minimum_sum_defect_sizes_on_miss": 32
+}

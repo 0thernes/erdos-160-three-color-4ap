@@ -41,3 +41,9 @@ research/direct-eleven/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 research/direct-eleven-readout/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 research/ternary-selector-wall8/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
 research/nine-group-quotient/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Exact nonlinear ternary source and independent review receipts.
+research/nonlinear-half-gate/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+research/weight-three-six/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+research/ternary-cayley-shadow/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+research/ternary-gate-defect/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
