@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research dossier for its source audit and elementary bridges; cite original proofs separately."
+title: "Erdos Problem 160: three colors on every four-term arithmetic progression"
+authors:
+  - family-names: Donahue
+    given-names: Alexander S.
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+version: 0.1.0
+type: software

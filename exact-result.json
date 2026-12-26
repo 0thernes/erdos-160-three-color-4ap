@@ -1,0 +1,95 @@
+{
+  "exact_small_cases": [
+    {
+      "n": 1,
+      "h": 1,
+      "chi3": 1,
+      "r3": 1,
+      "r4": 1,
+      "good_partitions": 1
+    },
+    {
+      "n": 2,
+      "h": 1,
+      "chi3": 1,
+      "r3": 2,
+      "r4": 2,
+      "good_partitions": 2
+    },
+    {
+      "n": 3,
+      "h": 1,
+      "chi3": 2,
+      "r3": 2,
+      "r4": 3,
+      "good_partitions": 5
+    },
+    {
+      "n": 4,
+      "h": 3,
+      "chi3": 2,
+      "r3": 3,
+      "r4": 3,
+      "good_partitions": 7
+    },
+    {
+      "n": 5,
+      "h": 3,
+      "chi3": 2,
+      "r3": 4,
+      "r4": 4,
+      "good_partitions": 23
+    },
+    {
+      "n": 6,
+      "h": 3,
+      "chi3": 2,
+      "r3": 4,
+      "r4": 5,
+      "good_partitions": 84
+    },
+    {
+      "n": 7,
+      "h": 3,
+      "chi3": 2,
+      "r3": 4,
+      "r4": 5,
+      "good_partitions": 274
+    },
+    {
+      "n": 8,
+      "h": 3,
+      "chi3": 2,
+      "r3": 4,
+      "r4": 6,
+      "good_partitions": 1124
+    },
+    {
+      "n": 9,
+      "h": 3,
+      "chi3": 3,
+      "r3": 5,
+      "r4": 7,
+      "good_partitions": 5386
+    },
+    {
+      "n": 10,
+      "h": 3,
+      "chi3": 3,
+      "r3": 5,
+      "r4": 8,
+      "good_partitions": 24750
+    }
+  ],
+  "h77": {
+    "proper_4aps": 950,
+    "upper": 7,
+    "credit": "external witness; no lower recheck"
+  },
+  "h78_failed_seed": [
+    [
+      3,
+      25
+    ]
+  ]
+}

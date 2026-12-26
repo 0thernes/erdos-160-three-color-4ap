@@ -1,0 +1,177 @@
+{
+  "external_registry": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000083-v1.json",
+  "registry_sha256": "d9df5a82a5eb56ceda8109f214af92300b51066e49f38bfcedb50eaed2785fbd",
+  "archive_commit": "3bba89d23510420d35233921c1bc1a0ac5fd8077",
+  "source_base": "https://github.com/PalomarArchive/555tery--palomar-formalization--eba4f302fba2/blob/3bba89d23510420d35233921c1bc1a0ac5fd8077/",
+  "selected_source_receipts": [
+    {
+      "file": "external-BlockPalette.lean",
+      "path": "erdos160-upper/E160Upper/BlockPalette.lean",
+      "blob": "f881aa2f068deb38bed9febdb80ec270c2726865",
+      "sha256": "51b431fe56cab6b426e91dbff58732f212d046aeba310b817aedd07799e1abf2",
+      "match": true
+    },
+    {
+      "file": "external-BudgetParameters.lean",
+      "path": "erdos160-upper/E160Upper/BudgetParameters.lean",
+      "blob": "760659ca1c0d6a9fb3563775b222b6412355ea57",
+      "sha256": "a9bb9b539ccf577354c54fa8cee4db96ac35d342017e91d2da0edf4b513cc260",
+      "match": true
+    },
+    {
+      "file": "external-CentreGlue.lean",
+      "path": "erdos160-upper/E160Upper/CentreGlue.lean",
+      "blob": "bdc762bd4bcb20217a48067a1ef5f1204eda18a5",
+      "sha256": "1ae7e319667cf995185050629c1c621ed1ebb0ef23944ee49d27ec90ac12e459",
+      "match": true
+    },
+    {
+      "file": "external-Centres.lean",
+      "path": "erdos160-upper/E160Upper/Centres.lean",
+      "blob": "5337f01ea442c35a1c4aede7d6ef7bf342856e28",
+      "sha256": "1f1ca4be7603d27081d08b94d0fb489d1aaa74bb24892ec37121e0f650dae0c3",
+      "match": true
+    },
+    {
+      "file": "external-Challenge.lean",
+      "path": "erdos160-upper/Challenge.lean",
+      "blob": "d935accbdaa66fe568eebc697a9d3f4ba52fee94",
+      "sha256": "2b5a6ac18d79c8b273029d83552790e51500905743889890a55005f53687019d",
+      "match": true
+    },
+    {
+      "file": "external-Comparison.lean",
+      "path": "erdos160-upper/E160Upper/Comparison.lean",
+      "blob": "dd0aa45cd9f29126bfd1c713fe615b8029a41df5",
+      "sha256": "0c10cb5fd71ffda34b137083267afb86539e53b96ee912ea47cb64805abd2adc",
+      "match": true
+    },
+    {
+      "file": "external-DigitPalette.lean",
+      "path": "erdos160-upper/E160Upper/DigitPalette.lean",
+      "blob": "12eaeb4e644cc6b547ba046b1798eef2eeb3c85a",
+      "sha256": "5747d40ea0f1db83251b5db1935a863f25ec2c69e2dc58a394eaaee057bda652",
+      "match": true
+    },
+    {
+      "file": "external-FullProof.lean",
+      "path": "erdos160-upper/E160Upper/FullProof.lean",
+      "blob": "3d138d753bd35ee44df68dcd8d0ee44c23f083d6",
+      "sha256": "6c13b5427b0273ca5323a5d3c3e4fbbfacf9876ba1bff9d245ae9d5c69376212",
+      "match": true
+    },
+    {
+      "file": "external-GeometryGlue.lean",
+      "path": "erdos160-upper/E160Upper/GeometryGlue.lean",
+      "blob": "aa93116845c8f2789be10049fd5b7e761faa5293",
+      "sha256": "b042d3073ea4da8054d12a1f984cc23a03d607e098854ea32504c01bd0055dcb",
+      "match": true
+    },
+    {
+      "file": "external-HashCover.lean",
+      "path": "erdos160-upper/E160Upper/HashCover.lean",
+      "blob": "aedb6306ebe929e71bfab1990b1946e1f3ce89b5",
+      "sha256": "cf4f70c997ac2df8ea4b0196ea6e441c12e661b42e950d148fcc04aff4cd9b51",
+      "match": true
+    },
+    {
+      "file": "external-Interpolation.lean",
+      "path": "erdos160-upper/E160Upper/Interpolation.lean",
+      "blob": "c7e2d2b50221eceb478c87f965fb9ab709bf85be",
+      "sha256": "ecfb132e5e83c0c41726ce2767db6fa11a44d5bad18258ccbb9f224d4f27842a",
+      "match": true
+    },
+    {
+      "file": "external-LocalLabels.lean",
+      "path": "erdos160-upper/E160Upper/LocalLabels.lean",
+      "blob": "db2704e208d4fdc2078ed885c238a8a4289e05e9",
+      "sha256": "aafc02cf9732cbc9b23066a55a3471b9a9432057856e696b7455fa7f508317a6",
+      "match": true
+    },
+    {
+      "file": "external-Mixing.lean",
+      "path": "erdos160-upper/E160Upper/Mixing.lean",
+      "blob": "bb4f1b7e4d2649dae73a87c1d21a08e0f8d1bac4",
+      "sha256": "3d26fc4e06bd3786162152037b5ab1fc0a9705ac3920050d8e0efa2ea0950449",
+      "match": true
+    },
+    {
+      "file": "external-Nested.lean",
+      "path": "erdos160-upper/E160Upper/Nested.lean",
+      "blob": "1f02126fde85c3beaf68bbc57a0b517028f7abb5",
+      "sha256": "c2a9cfc1c7c13a3b51e9b3c3197c26b3f0eda8721079d4bda8dced0a49c90182",
+      "match": true
+    },
+    {
+      "file": "external-Optimization.lean",
+      "path": "erdos160-upper/E160Upper/Optimization.lean",
+      "blob": "cb3756a6ba486395d5f8712271b5d50640782a72",
+      "sha256": "f903e68f2dd13885cb75a148c3330983654b2dc813591d536299676a7e579202",
+      "match": true
+    },
+    {
+      "file": "external-Palette.lean",
+      "path": "erdos160-upper/E160Upper/Palette.lean",
+      "blob": "631933ea19f33378d11a2a05fadeaf880a435157",
+      "sha256": "806c8cb98285fe163438b370c350821581c842237f0beea546adcd77563c7cc3",
+      "match": true
+    },
+    {
+      "file": "external-Quantization.lean",
+      "path": "erdos160-upper/E160Upper/Quantization.lean",
+      "blob": "f93e548f2625ea6378247b8602c1ed4a0886a06f",
+      "sha256": "a8e14da67e5d9ea28f738ae452e1dc78e026f672635db8cf45f5adb0c75dc574",
+      "match": true
+    },
+    {
+      "file": "external-SignMoments.lean",
+      "path": "erdos160-upper/E160Upper/SignMoments.lean",
+      "blob": "6b5e8417470cd8838ed75a32381501987d885cd2",
+      "sha256": "8378a4cfdcef00c555e942f5a8b5d0aba43acf2ae24e0581c62319fa69cfc527",
+      "match": true
+    },
+    {
+      "file": "external-Solution.lean",
+      "path": "erdos160-upper/Solution.lean",
+      "blob": "3ca3989eae60b83351417483a69b41b33067f28a",
+      "sha256": "e8478406649aa1d8d7e228ab2a146ad13989df79d5d0dcb8b7d35ece5fde1268",
+      "match": true
+    },
+    {
+      "file": "external-SphereNet.lean",
+      "path": "erdos160-upper/E160Upper/SphereNet.lean",
+      "blob": "c1a7ffe74068048c350eeb578636c7665eef058b",
+      "sha256": "80aeca559b22631e029f0c64dc522093a641bb2b01e3500c0aa2ea11df92deac",
+      "match": true
+    }
+  ],
+  "own_sources": [
+    {
+      "repo": "erdos142-erdos160-upper-direct4ap",
+      "head": "1f04550f03996f35bb7157eeead2a8c8041ce66f",
+      "ci": 50676267380
+    },
+    {
+      "repo": "erdos142-subquarter-ghost-erdos160",
+      "head": "aabe4155f4710ca28cd5be540f25a90fadef84fc",
+      "ci": 50677849152
+    },
+    {
+      "repo": "erdos-142-unconditional-analytic-crowns",
+      "head": "c9108b495baa4848452c7e10135c2bf1ce915886",
+      "ci": 51302814165,
+      "file": "UncondCrowns/Erdos160SubSqrtColoring.lean",
+      "git_blob": "a03da7f37a3e3b6e1e8f107f5bb9a42ba0594fd5",
+      "sha256": "2ba12f8620f68421d3c56b9bb41f47bacd8c63c168faa05d95fed978a0a95a0e"
+    }
+  ],
+  "scope": "Source inspection and exact finite checks; not a fresh source proof build.",
+  "finite_witness_credit": {
+    "author": "Arhan Canli (Quantavane), November 2026",
+    "source_path": "160/witness/k7_N77.txt",
+    "related_lower": "https://github.com/scottschluer/erdos160",
+    "doi": "https://doi.org/10.5281/zenodo.23473523",
+    "witness_sha256": "66ae4a0577aa577529037c3626e27b41f7257d18166f74237b7c1f7a6693b497",
+    "scope": "950 4AP upper checks; no fresh lower LRAT check"
+  }
+}
