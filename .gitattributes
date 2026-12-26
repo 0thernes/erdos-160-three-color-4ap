@@ -33,3 +33,6 @@ research/degree-free-dimension/** -text whitespace=cr-at-eol,-blank-at-eof,-blan
 
 # Preserve exact reviewed overlapping local repair source/CNF/DRUP and receipts.
 research/overlap-three-local/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Preserve all reviewed direct-eleven source and nested manifest bytes.
+research/direct-eleven/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

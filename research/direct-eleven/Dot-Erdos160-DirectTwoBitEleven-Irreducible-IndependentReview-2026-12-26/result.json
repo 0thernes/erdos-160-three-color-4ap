@@ -1,0 +1,14 @@
+{
+  "primary_manifest": "070201c9ec0a08bacf4908303a491453026f2ef0ab70d949a1932ecb61412048",
+  "members": 4,
+  "upstream_manifest": "357620f80ef9eb7020a666ef7c9ce5b7974a6be2aadb300cf1672ad1aeadad17",
+  "upstream_members": 7,
+  "independent_edge_search": 175099,
+  "one_sided_directions": 6144,
+  "exact_merge_witnesses": 12288,
+  "sides": {
+    "inner": 928,
+    "outer": 11360
+  },
+  "scope": "fixed table mask-specific postprocessing only"
+}

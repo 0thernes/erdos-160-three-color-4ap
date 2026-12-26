@@ -56,3 +56,6 @@ The prior polynomial root-constant capacity4 and D63 arbitrary-mask sign-quadrat
 ## Overlap compression scope and exceptional-case correction
 
 An earlier preliminary exceptional split(4,0) solver screen improperly imposed central-private anti and perfect second-leaf constraints: these are not necessary when a leaf has private dimension1. It is excluded from evidence. Final exact unrestricted exception CNF155904 clauses and 1368 RUP additions includes no such clauses. Other five layouts have proved necessary constraints. This is not an arbitrary two-bit D11/nonlinear or relaxed-local-repair theorem, nor global h(N)/4c. Prior frozen research unaffected.
+### Scope clarification: direct D11 two-bit construction
+
+The earlier D5 paired repair and fixed overlapping local architecture obstruction remain intact. The direct D11 table uses nonlinear mask dependence outside those restricted architectures, so its existence is consistent with those negative certificates. The new 2/11 auxiliary bit rate is only an upper rate for constructing paired-subbox labels. Fixed-table noninjective quotient failure is not universal three-label impossibility. No prior source theorem, release, DOI/SWH or external Lean status changed.

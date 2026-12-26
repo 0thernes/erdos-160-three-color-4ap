@@ -1,0 +1,48 @@
+{
+  "primary_manifest": "357620f80ef9eb7020a666ef7c9ce5b7974a6be2aadb300cf1672ad1aeadad17",
+  "primary_members": 7,
+  "D5_manifest": "ce85e6fc33dae6f7c1065a897f546065369a68acddd987d030ef0c146f92477a",
+  "D5_members": 3,
+  "rank_two_rows": 2048,
+  "comparable_edges": 175099,
+  "cut_histogram": [
+    [
+      0,
+      13598,
+      12652,
+      16367
+    ],
+    [
+      13719,
+      7527,
+      13782,
+      9253
+    ],
+    [
+      12524,
+      13887,
+      7398,
+      10410
+    ],
+    [
+      16085,
+      9288,
+      10414,
+      8195
+    ]
+  ],
+  "restricted_remainder_edges": {
+    "1": 1,
+    "2": 5,
+    "3": 19,
+    "4": 65,
+    "5": 211,
+    "6": 665,
+    "7": 2059,
+    "8": 6305,
+    "9": 19171,
+    "10": 58025
+  },
+  "physical": "PASS 358602752 actual affine-encoded ordered integer APs from 175099 comparable pairs; zero failures",
+  "scope": "paired digit subbox only; no entire interval or C4c claim"
+}

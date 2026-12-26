@@ -73,3 +73,17 @@ subprocess.run([sys.executable, str(root / "research" / "quadratic-dimension" / 
 subprocess.run([sys.executable, str(root / "research" / "degree-free-dimension" / "replay.py")], check=True)
 
 subprocess.run([sys.executable, str(root / "research" / "overlap-three-local" / "replay.py")], check=True)
+# Exact direct-eleven finite construction and two independent reviews.
+packet = root / "research" / "direct-eleven"
+assert hashlib.sha256((packet / "MANIFEST.sha256").read_bytes()).hexdigest() == "44f794586e7dad47c8b328614aa5a92a82d241ca926fbd13e4064084ae2dee83"
+rows = {}
+for line in (packet / "MANIFEST.sha256").read_text(encoding="utf-8").splitlines():
+    expected, name = line.split("  ", 1)
+    path = packet / name
+    assert path.resolve().is_relative_to(packet) and name not in rows
+    assert hashlib.sha256(path.read_bytes()).hexdigest() == expected
+    rows[name] = expected
+assert len(rows) == 30
+subprocess.run([sys.executable, str(packet / "replay-all.py")], check=True)
+for name, expected in rows.items():
+    assert hashlib.sha256((packet / name).read_bytes()).hexdigest() == expected

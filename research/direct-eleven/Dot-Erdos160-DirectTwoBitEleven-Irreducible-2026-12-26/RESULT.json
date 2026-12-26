@@ -1,0 +1,8 @@
+{
+  "actual_proper_AP_merge_failures": 12288,
+  "all_mask_specific_unordered_pairs": 12288,
+  "mask_rows": 2048,
+  "merged_inner_witnesses": 928,
+  "merged_outer_witnesses": 11360,
+  "one_sided_differences": 6144
+}
