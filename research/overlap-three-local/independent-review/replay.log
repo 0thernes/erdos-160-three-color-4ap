@@ -1,0 +1,30 @@
+membership counts {'eligible': 148, 'certificate-cases': 30, 'perfect-leaf-impossible': 12, 'exclusive-obstruction': 106} case multiplicities [((2, 0), 6), ((3, 0), 6), ((3, 1), 6), ((4, 0), 3), ((4, 1), 6), ((4, 2), 3)]
+rectangle and two-bit endpoint controls PASS
+CASE 2 0 semantic exact 13875 aux IDs 103848 clauses 13656 local physical APs 40968 implications 108 global context exclusions
+CASE 3 0 semantic exact 15843 aux IDs 110576 clauses 14544 local physical APs 43632 implications 648 global context exclusions
+CASE 3 1 semantic exact 15318 aux IDs 111152 clauses 14544 local physical APs 43632 implications 648 global context exclusions
+CASE 4 0 semantic exact 28035 aux IDs 155904 clauses 20256 local physical APs 60768 implications 3888 global context exclusions
+CASE 4 1 semantic exact 24810 aux IDs 157056 clauses 20256 local physical APs 60768 implications 3888 global context exclusions
+CASE 4 2 semantic exact 24360 aux IDs 157632 clauses 20256 local physical APs 60768 implications 3888 global context exclusions
+case-2-0 checked 10000
+checked 20000
+checked 30000
+checked 40000
+checked 50000
+checked 60000
+checked 70000
+checked 80000
+EMPTY verified at line 142547: 87047 RUP additions, 55500 skipped deletions, 103848 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+case-3-0 EMPTY verified at line 3852: 1228 RUP additions, 2624 skipped deletions, 110576 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+case-3-1 EMPTY verified at line 4417: 1793 RUP additions, 2624 skipped deletions, 111152 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+case-4-0-unrestricted EMPTY verified at line 3900: 1368 RUP additions, 2532 skipped deletions, 155904 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+case-4-1 EMPTY verified at line 7196: 2092 RUP additions, 5104 skipped deletions, 157056 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+case-4-2 EMPTY verified at line 7288: 2184 RUP additions, 5104 skipped deletions, 157632 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+PASS negative unjustified proof rejected on satisfiable control
+PASS selected exact certificates: all six

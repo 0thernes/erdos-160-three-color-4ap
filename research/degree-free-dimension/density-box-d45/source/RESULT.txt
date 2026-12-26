@@ -1,0 +1,3 @@
+density rows [(8, Fraction(0, 1), Fraction(7, 30)), (3, Fraction(11, 15), Fraction(13, 300)), (2, Fraction(58, 75), Fraction(191, 151200)), (1, Fraction(1387, 4725), Fraction(1387, 2474841600))] suffix count lower 5681152/4833675
+source manifest and all source bytes exact
+convex integer controls 93660 box averaging 240 actual affine-offset five-group APs 40512 PASS

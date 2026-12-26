@@ -1,0 +1,2 @@
+membership counts {'eligible': 148, 'certificate-cases': 30, 'perfect-leaf-impossible': 12, 'exclusive-obstruction': 106} case multiplicities [((2, 0), 6), ((3, 0), 6), ((3, 1), 6), ((4, 0), 3), ((4, 1), 6), ((4, 2), 3)]
+rectangle and two-bit endpoint controls PASS

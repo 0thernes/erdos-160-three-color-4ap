@@ -27,3 +27,9 @@ research/quadratic-architecture/** -text whitespace=cr-at-eol,-blank-at-eof
 
 # Preserve exact reviewed quadratic-dimension packets and isolated finite proof receipts.
 research/quadratic-dimension/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Preserve exact verified degree-free binary source/certificate and review bytes.
+research/degree-free-dimension/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+
+# Preserve exact reviewed overlapping local repair source/CNF/DRUP and receipts.
+research/overlap-three-local/** -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

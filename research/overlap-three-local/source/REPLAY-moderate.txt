@@ -1,0 +1,12 @@
+CASE 2 0 semantic exact 13875 aux IDs 103848 clauses 13656 local physical APs 40968 implications 108 global context exclusions
+case-2-0 checked 10000
+checked 20000
+checked 30000
+checked 40000
+checked 50000
+checked 60000
+checked 70000
+checked 80000
+EMPTY verified at line 142547: 87047 RUP additions, 55500 skipped deletions, 103848 base clauses
+PASS independent standalone Rust watched-literal RUP checker, no SAT solver
+PASS selected exact certificates: case-2-0

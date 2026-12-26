@@ -95,3 +95,13 @@ Exact h asymptotics and sub-sqrtlog construction remain open. No new release or 
 - Exact capacity4 for binary sign-degree-at-most-two auxiliary on full paired comparable-mask family with constant root: D4 sign-linear witness all 1040 ordered AP checks; D5 CNF23584 clauses, 48230 RUP additions plus certified final empty, exact semantic source check. Historical D6 separate CNF96377 clauses and 78308 RUP.
 - Arbitrary mask-dependent sign-quadratic one-bit full paired-family explicit upper dimension62, no constant-root/common-radical assumption; biased D63 affine-event bound with five disjoint augmented-null groups and exact root D5 impossibility. Unbiased D64 and earlier D70/D79 retained as distinct weaker versions.
 - Gauge-screen compatible but invalid example; no new coloring. Exact proof/certificate and independent reviews, not global h(N)/4c or higher-degree/multibit/selected-subfiber bounds, no claim of optimal actual arbitrary-root ceiling, new Lean or release.
+
+## Degree-free binary dimension development
+
+- Arbitrary Boolean functions per mask and sign with constant root, full paired comparable-mask family: exact maximum dimension4. Actual D4 bit witness all1040 oriented APs, direct D5 truth-table CNF13567 clauses/1024 vars, 27209 RUP additions and certified empty; independent exact actual AP clause multiset.
+- Arbitrary binary full paired-family dimension<=44 without constant-root or degree assumption, via majority density-product-box reduction at D45 and exact D5 premise. Explicit upper wall only, no optimum or construction at44, no arbitrary multibit/full-box/selected-subfiber/global h(N)/4c.
+
+## Overlapping local compression development
+
+- Full paired comparable-mask D>=11 obstruction for three individually valid local bit repairs with width<=5, arbitrary overlaps covering all coordinates, compressed through rank-two linear kernel{000,111}; exact 148 layout classification, six semantic CNF/RUP certificates, unrestricted exception4,0.
+- Independent exhaustive physical local AP-derived exact CNF multisets; standalone solver-free RUP, negative control. No direct arbitrary two-bit/global obstruction, no new Lean.

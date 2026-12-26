@@ -1,0 +1,125 @@
+{
+  "exact_RUP_receipts": {
+    "case-2-0": {
+      "clauses": 103848,
+      "empty_line": 142547,
+      "rup_additions": 87047,
+      "skipped_deletions": 55500
+    },
+    "case-3-0": {
+      "clauses": 110576,
+      "empty_line": 3852,
+      "rup_additions": 1228,
+      "skipped_deletions": 2624
+    },
+    "case-3-1": {
+      "clauses": 111152,
+      "empty_line": 4417,
+      "rup_additions": 1793,
+      "skipped_deletions": 2624
+    },
+    "case-4-0-unrestricted": {
+      "clauses": 155904,
+      "empty_line": 3900,
+      "rup_additions": 1368,
+      "skipped_deletions": 2532
+    },
+    "case-4-1": {
+      "clauses": 157056,
+      "empty_line": 7196,
+      "rup_additions": 2092,
+      "skipped_deletions": 5104
+    },
+    "case-4-2": {
+      "clauses": 157632,
+      "empty_line": 7288,
+      "rup_additions": 2184,
+      "skipped_deletions": 5104
+    }
+  },
+  "independent_actual_local_APs": {
+    "3": 76,
+    "4": 520,
+    "5": 3376
+  },
+  "independent_full_CNF_cases": [
+    {
+      "case": "case-2-0",
+      "central_anti_units": 32,
+      "clauses": 103848,
+      "global_exclusions": 108,
+      "perfect_leaf_clauses": 1216,
+      "physical_AP_orientations": 13656,
+      "possibility_implications": 40968,
+      "variables": 15987
+    },
+    {
+      "case": "case-3-0",
+      "central_anti_units": 128,
+      "clauses": 110576,
+      "global_exclusions": 648,
+      "perfect_leaf_clauses": 640,
+      "physical_AP_orientations": 14544,
+      "possibility_implications": 43632,
+      "variables": 18147
+    },
+    {
+      "case": "case-3-1",
+      "central_anti_units": 128,
+      "clauses": 111152,
+      "global_exclusions": 648,
+      "perfect_leaf_clauses": 1216,
+      "physical_AP_orientations": 14544,
+      "possibility_implications": 43632,
+      "variables": 17622
+    },
+    {
+      "case": "case-4-0-unrestricted",
+      "central_anti_units": 0,
+      "clauses": 155904,
+      "global_exclusions": 3888,
+      "perfect_leaf_clauses": 0,
+      "physical_AP_orientations": 20256,
+      "possibility_implications": 60768,
+      "variables": 31107
+    },
+    {
+      "case": "case-4-1",
+      "central_anti_units": 512,
+      "clauses": 157056,
+      "global_exclusions": 3888,
+      "perfect_leaf_clauses": 640,
+      "physical_AP_orientations": 20256,
+      "possibility_implications": 60768,
+      "variables": 27882
+    },
+    {
+      "case": "case-4-2",
+      "central_anti_units": 512,
+      "clauses": 157632,
+      "global_exclusions": 3888,
+      "perfect_leaf_clauses": 1216,
+      "physical_AP_orientations": 20256,
+      "possibility_implications": 60768,
+      "variables": 27432
+    }
+  ],
+  "layout_counts": {
+    "eligible": 148,
+    "exclusive": 106,
+    "perfect": 12,
+    "survivors": 30
+  },
+  "negative_control": "rejected",
+  "primary_manifest": "9c25c38a18a1770673932b5081555e98fa206525cc89d67acaa03f42987a5241",
+  "primary_members": 33,
+  "scope": "three individually valid local Boolean repairs widths<=5, cover11, rank2 kernel111 only; six exact cases",
+  "star_cases": {
+    "(2, 0)": 6,
+    "(3, 0)": 6,
+    "(3, 1)": 6,
+    "(4, 0)": 3,
+    "(4, 1)": 6,
+    "(4, 2)": 3
+  }
+}

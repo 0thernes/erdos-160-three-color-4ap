@@ -1,0 +1,10 @@
+{
+  "vars": 31107,
+  "clauses": 155904,
+  "cnf_sha256": "de0ab50eaf33bec7d618e4a52df993d881c295e78c4a43e60e4b67793c13ffae",
+  "netlist_sha256": "1f436a808176c19db620df7aa21b66f40b87b2be30a28c5859b3a9ef41775dc1",
+  "archive_sha256": "038efe1c7ae7183a40b4d9bf4051a24fed16dcd5f74696d0746d02f86951b0b4",
+  "archive_bytes": 16656,
+  "raw_proof_sha256": "1a2e8493ef4b3fff9314e306327f338e43f4b9842746dc94e3bcef48822f1ab6",
+  "raw_proof_bytes": 71183
+}

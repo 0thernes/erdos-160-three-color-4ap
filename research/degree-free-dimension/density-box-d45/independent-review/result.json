@@ -1,0 +1,82 @@
+{
+  "independent_AP_pullbacks": 27008,
+  "independent_density_rows": [
+    "7/30",
+    "13/300",
+    "191/151200",
+    "1387/2474841600"
+  ],
+  "independent_exhaustive_boxes": 8192,
+  "last_suffix_lower": "5681152/4833675",
+  "primary_manifest": "4eff901bb4500efa4e642b060055238f4bffdd9486ceaf16e124bd156ee5e9e5",
+  "primary_members": 3,
+  "root_D5_manifest": "66ad0e8df97773d614b94dcc06707e524e97562995cc2cdc3390b1e0d3b95912",
+  "root_D5_review": "6adf8d1974a776db4989ffd1bfac5c1b9a4b432392af852335410671e330ba4e",
+  "scalar_optimum_schedules": [
+    [
+      4,
+      4,
+      6,
+      10,
+      21
+    ],
+    [
+      4,
+      4,
+      6,
+      11,
+      20
+    ],
+    [
+      4,
+      4,
+      7,
+      10,
+      20
+    ],
+    [
+      4,
+      5,
+      6,
+      10,
+      20
+    ],
+    [
+      4,
+      5,
+      6,
+      11,
+      19
+    ],
+    [
+      4,
+      5,
+      7,
+      10,
+      19
+    ],
+    [
+      5,
+      4,
+      6,
+      10,
+      20
+    ],
+    [
+      5,
+      5,
+      6,
+      10,
+      19
+    ]
+  ],
+  "scalar_schedule_nodes": [
+    1,
+    40,
+    741,
+    7103,
+    21790
+  ],
+  "scalar_schedule_optimum": 45,
+  "scope": "full paired comparable-mask binary dimension upper44 arbitrary degree, not exact optimum or global"
+}

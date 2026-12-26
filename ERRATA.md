@@ -48,3 +48,11 @@ Polar compatibility is necessary not sufficient; inconsistent gauge is necessary
 ## Quadratic dimension scope and strengthening
 
 The exact capacity4 applies only with constant root. D79 and D70 are valid historical weaker explicit dimension exclusions; later affine constant-one endpoint event and biased embedding establish D>=63 impossible without constant original root in the stipulated full paired-family binary sign-quadratic architecture. This does not claim attainment for any dimension between5 and62, arbitrary higher-degree/multibit auxiliaries, selected subfamilies or unrestricted good4, nor a global h(N)/4c result. Gauge compatibility/inconsistency is not sufficient for success. All prior frozen packet bytes unchanged.
+
+## Degree-free dimension scope
+
+The prior polynomial root-constant capacity4 and D63 arbitrary-mask sign-quadratic dimension wall remain true specialized results. Exact arbitrary truth-table root-constant D5 UNSAT strengthens the first to every sign degree; D45 majority product box strengthens the second to unrestricted one-bit sign and mask dependence on the full paired comparable-mask family. This does not determine arbitrary nonconstant-root optimum, rule out multibit maps, or imply global h(N)/4c. Prior sealed research and releases unchanged.
+
+## Overlap compression scope and exceptional-case correction
+
+An earlier preliminary exceptional split(4,0) solver screen improperly imposed central-private anti and perfect second-leaf constraints: these are not necessary when a leaf has private dimension1. It is excluded from evidence. Final exact unrestricted exception CNF155904 clauses and 1368 RUP additions includes no such clauses. Other five layouts have proved necessary constraints. This is not an arbitrary two-bit D11/nonlinear or relaxed-local-repair theorem, nor global h(N)/4c. Prior frozen research unaffected.

@@ -69,3 +69,7 @@ subprocess.run([sys.executable, str(root / "research" / "sequential-gluing" / "r
 subprocess.run([sys.executable, str(root / "research" / "quadratic-architecture" / "replay.py")], check=True)
 
 subprocess.run([sys.executable, str(root / "research" / "quadratic-dimension" / "replay.py")], check=True)
+
+subprocess.run([sys.executable, str(root / "research" / "degree-free-dimension" / "replay.py")], check=True)
+
+subprocess.run([sys.executable, str(root / "research" / "overlap-three-local" / "replay.py")], check=True)
