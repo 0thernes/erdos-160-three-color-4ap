@@ -21,3 +21,6 @@ research/mask-architecture/mask-linear-five/source/README.md whitespace=cr-at-eo
 
 # Preserve exact reviewed sequential-state and gluing proof bytes.
 research/sequential-gluing/** -text whitespace=cr-at-eol,-blank-at-eof
+
+# Preserve exact reviewed binary sign-quadratic packet bytes.
+research/quadratic-architecture/** -text whitespace=cr-at-eol,-blank-at-eof

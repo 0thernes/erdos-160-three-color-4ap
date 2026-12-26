@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "tag": "QuadraticPolarStructure",
+      "manifest": "f0f2bd3da5ab0c18fa529946e86018f5c15edd741a66ee411bcdf49b180e05b9",
+      "exact_replay": [
+        "{'scalar_compatible_rows': 64, 'rectangle_corners': 29, 'cubic_checks': 4096, 'conditional_counts': 810, 'rank_probability_cases': 3264}",
+        "PASS exact controls; no arbitrary label bound"
+      ]
+    },
+    {
+      "tag": "QuadraticRankTwoWall",
+      "manifest": "6b3ad2e6cb0df7cb95b5ae23fa2b68eb3c74c907b9aa5efe9e286127a2d68eaa",
+      "exact_replay": [
+        "{'seam_linear_basis_vectors': 333, 'seam_affine_checks': 18509, 'degree2_linear_pairs': 16384, 'packing_types': 10897, 'D6_special': 1, 'actual_group_AP_checks': 2592}",
+        "PASS exact controls; analytic common rank2 wall only"
+      ]
+    }
+  ],
+  "independent_affine_truth_table_pairs": 21840,
+  "independent_rank2_reserve_packings": 149660,
+  "status": "PASS scoped analytical result"
+}

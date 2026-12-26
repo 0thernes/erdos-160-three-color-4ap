@@ -1,0 +1,2 @@
+{'seam_linear_basis_vectors': 333, 'seam_affine_checks': 18509, 'degree2_linear_pairs': 16384, 'packing_types': 10897, 'D6_special': 1, 'actual_group_AP_checks': 2592}
+PASS exact controls; analytic common rank2 wall only

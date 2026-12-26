@@ -90,3 +90,7 @@ The [five reviewed mask-architecture packets](research/mask-architecture/README.
 ## v0.3 development: sequential-state and fixed-summary gluing certificates
 
 The [four reviewed sequential and gluing packets](research/sequential-gluing/README.md) establish explicit sequential-machine interface obstructions, a two-copy hedge for a local eight-clause core, and two compressed standalone RUP nonextension certificates. The latter exclude fixed two-D5-table sign-linear shifts and arbitrary nonlinear mask-aware readout receiving only the two old bits and new sign, with at most four labels across signs per fixed full mask. Neither rules out arbitrary direct D11 maps, different tables, richer summaries or any new global h(N)/4c regime. Exact encoding and proof replays need only Python and Rust; no solver, new Lean or release.
+
+## v0.3 development: binary sign-quadratic polar and gauge architecture
+
+The [three independently reviewed quadratic architecture packets](research/quadratic-architecture/README.md) establish common-radical polar rank at most two, a common rank-two wall for D>=10 and a specific D6 pattern, and a necessary inconsistent-gauge condition for advantage over every sign-linear binary map. A consistent gauge collapses to sign-linear; direct-sum image activations cannot help. An explicit compatible but gauge-inconsistent D5 family is invalid by an all-nonzero rectangle; it is not a new construction. Varying-radical rank bottleneck is an average endpoint constraint only. No unrestricted good4, global h(N)/4c, new Lean or external acceptance.

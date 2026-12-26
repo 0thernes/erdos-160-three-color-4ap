@@ -83,3 +83,9 @@ Exact h asymptotics and sub-sqrtlog construction remain open. No new release or 
 - One-copy local core UNSAT; all 64 two-copy hedge pairs pass. Tensor pruning does not imply tensor UNSAT.
 - Fixed sign-linear product gluing CNF 64765 clauses, 140562 RUP; nonlinear fixed-summary readout CNF 63189 clauses, 95842 RUP; exact empty clauses and invalid-proof controls.
 - Nonlinear readout necessity established by 23424 concrete source AP injection gadgets and independent ordered replay. No unrestricted D11, full good4, h(N) or 4c claim.
+
+## Binary sign-quadratic architecture development
+
+- Common-radical rank<=2 and unique quotient form, compatibility ANF structure; low restricted-rank probability in some endpoint law under the exact D/R conditions.
+- Common rank-two wall D>=10 and D6 four-zero pattern. Other D6 solver-only statuses not proof.
+- Linear gauge collapse of gated/direct-sum-image polar forms. D5 inconsistent gauge is not sufficient for valid coloring. Exact scoped finite enumerations and independent review. No global bound or Lean.

@@ -40,3 +40,7 @@ The former direction-only cubic bound does not exclude general mask-dependent la
 ## Sequential and gluing scope clarification
 
 The two-copy local hedge is not a full extension. Both later UNSAT proofs concern fixed D5-bit summaries only; the stronger arbitrary nonlinear readout is still denied access to other old signs and assumes at most four labels across extra signs per fixed full mask. No unrestricted D11/global lower bound is claimed. Historical prior packet statements remain unchanged.
+
+## Binary sign-quadratic scope clarification
+
+Polar compatibility is necessary not sufficient; inconsistent gauge is necessary for advantage over every sign-linear binary map, not sufficient. Common-radical rank-two wall does not apply to arbitrary varying radicals or rank zero. D6 other types solver-only. All earlier fixed-summary RUP scopes remain unchanged.

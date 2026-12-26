@@ -1,0 +1,2 @@
+{'scalar_compatible_rows': 64, 'rectangle_corners': 29, 'cubic_checks': 4096, 'conditional_counts': 810, 'rank_probability_cases': 3264}
+PASS exact controls; no arbitrary label bound

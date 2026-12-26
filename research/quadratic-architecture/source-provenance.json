@@ -1,0 +1,54 @@
+[
+  {
+    "dir": "polar-structure/source",
+    "manifest_sha256": "f0f2bd3da5ab0c18fa529946e86018f5c15edd741a66ee411bcdf49b180e05b9",
+    "members": {
+      "README.md": "94de8a28560ab9fc0e5e30a0f2e29a983edf0b0ffdeafb804d7df9507e5ec718",
+      "RESULT.txt": "acddbedc828993cf82f71163042f5fe52564ce6209f7b0ba19090b6c4615895f",
+      "verify.py": "e7f0904879e03458d77adb7a9ababcfce552716bdfbf4be5d91a7fcb986fb578"
+    }
+  },
+  {
+    "dir": "polar-structure/independent-review",
+    "manifest_sha256": "cc2654d7eced0fa209a1128e8d1a85ffcefb5a3ff3470d6b76e660542fd799ff",
+    "members": {
+      "README.md": "8e3c36fe1ae56dd339b963b8f6df46aa18d10f4351ccab1c72c3c68f91701963",
+      "result.json": "c852a26da112ff83983db34297186a7b0b82590431d3177cb472c5080667c125"
+    }
+  },
+  {
+    "dir": "rank-two-wall/source",
+    "manifest_sha256": "6b3ad2e6cb0df7cb95b5ae23fa2b68eb3c74c907b9aa5efe9e286127a2d68eaa",
+    "members": {
+      "README.md": "c006ee0b8d9d1f17e5accd102eef7abe149edcf942a7d87e6584612cea62a405",
+      "RESULT.txt": "35a896c765c3fe031e7dddc8affacb10f3cbfc80d3e142bc0458ff2090eeda42",
+      "verify.py": "44a0352f19c41534f96b1b27f2a6beef0fe0ce996e30b8ab5f8f2ac150440bf7"
+    }
+  },
+  {
+    "dir": "rank-two-wall/independent-review",
+    "manifest_sha256": "924926df3ddc00eaa666be551ce708606e575ff5b1e965f134e1a7749ede0f98",
+    "members": {
+      "README.md": "7bd380d3492f958ef4b27442d5032587436ceabd3cdb19dd24e1c7011f2854fa",
+      "result.json": "c852a26da112ff83983db34297186a7b0b82590431d3177cb472c5080667c125"
+    }
+  },
+  {
+    "dir": "gauge-collapse/source",
+    "manifest_sha256": "0ba777797c000a1b95eeafc660d905cb0ced84acfdb5dc0d580587c6fdb0c138",
+    "members": {
+      "README.md": "91e8430ae70366cac88586ff01eafec3ec51ab8f4aa760ba8ab2ba2c1c5f0c70",
+      "RESULT.txt": "9f58f7fa9c3635447953ac226488f91a84afe064ad4426efc555d503e2e1189e",
+      "verify.py": "90f9f09af211d4a01fbb89e2abd9fa9206bd332ee7c9e32572da2ffd9cd7209f"
+    }
+  },
+  {
+    "dir": "gauge-collapse/independent-review",
+    "manifest_sha256": "62bfc356a8eb4f7c73115b1e9be94398805e6b6cf4668f27a76bf356925eec49",
+    "members": {
+      "README.md": "37ba61d3da7ada8045533b7fe3c7d283244aef1ef99a8f3189ce83d155b5a864",
+      "replay.log": "fe92364191fd63b015c194a5dd39083837fe56b1d7b70e25f087c1ed99398aed",
+      "result.json": "25c0927bfadbfa3491bf5658be013b4a965272e3c0a69984c63ea54f05381882"
+    }
+  }
+]

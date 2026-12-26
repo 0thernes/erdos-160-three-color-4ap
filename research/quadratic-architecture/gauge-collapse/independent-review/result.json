@@ -1,0 +1,14 @@
+{
+  "primary": "0ba777797c000a1b95eeafc660d905cb0ced84acfdb5dc0d580587c6fdb0c138",
+  "members": 3,
+  "exact_replay": [
+    "gauge incompatible dependency 19 all-nonzero rectangle 15",
+    "affine families dimension 3 16",
+    "affine families dimension 4 1024",
+    "compatible D3 families 42670",
+    "PASS exact gauge certificate and small-scope checks; no valid F or universal claim"
+  ],
+  "independent_dependency_equations": 19,
+  "independent_direct_sum_controls": 32768,
+  "status": "PASS scope only"
+}
